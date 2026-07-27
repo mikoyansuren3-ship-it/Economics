@@ -7,15 +7,11 @@
    "v": 2,
    "skill": "m6.cs",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "Consumer surplus is:",
    "payload": {
     "options": [
-     {
-      "id": "o1",
-      "text": "What a buyer paid"
-     },
      {
       "id": "o2",
       "text": "What a buyer was willing to pay minus what they actually paid",
@@ -23,86 +19,149 @@
      },
      {
       "id": "o3",
-      "text": "Total revenue minus total cost"
+      "text": "Total revenue minus total cost for the firm making it",
+      "feedback": "That is profit, and it belongs to the seller. Consumer surplus is measured on the buyer's side of the same transaction."
      },
      {
       "id": "o4",
-      "text": "The area under the supply curve"
+      "text": "The entire area under the demand curve out to Q*",
+      "feedback": "That whole area is the total value buyers place on those units. You still have to subtract what they paid, which leaves only the part above the price line."
+     },
+     {
+      "id": "o1",
+      "text": "The total amount a buyer actually pays at the market price",
+      "feedback": "That is the buyer's spending, not the buyer's gain. Spending leaves your pocket; surplus is what you keep because you would have paid more."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "The gap between maximum willingness to pay and the actual price.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Surplus is always a difference, never a total. Ask what the buyer would have accepted and what the buyer actually got."
+     },
+     {
+      "t": "Read the demand curve in reverse: at each quantity it gives the most that buyer would have paid."
+     },
+     {
+      "t": "The market charges one price to everyone, no matter how much any of them would have paid."
+     },
+     {
+      "t": "Subtract the price from the willingness to pay. What is left over is that buyer's consumer surplus."
+     },
+     {
+      "t": "On the graph this is the region above the price line and below demand, out to Q*."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "You are being asked for a gain the buyer keeps, not an amount the buyer hands over.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Every surplus in this course is one number minus another: the best you would have accepted, minus what actually happened.",
+     "reveals": "rule"
+    },
+    {
+     "t": "For a buyer, one of those two numbers comes off the demand curve at that quantity. The other is the market price. Take the distance between them.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q126"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.cs.q127",
    "v": 2,
    "skill": "m6.cs",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "Reading the demand curve \"in reverse\" tells you:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "Quantity demanded at a given price"
+      "text": "Quantity demanded at each price, the standard reading",
+      "feedback": "That is the forward reading: price in, quantity out. Reversing it means going the other way, quantity in and price out."
      },
      {
       "id": "o2",
-      "text": "The maximum a buyer is willing to pay for a given quantity",
+      "text": "The maximum a buyer will pay for a given quantity",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Total revenue"
+      "text": "Total revenue collected at each possible price",
+      "feedback": "Revenue is price times quantity, a rectangle you build after reading the curve. The reverse read hands you a single price, not a product."
      },
      {
       "id": "o4",
-      "text": "The elasticity"
+      "text": "Elasticity of demand between two points on the curve",
+      "feedback": "Elasticity needs two points and a percentage change. The reverse read is a single point: pick a quantity, read the height."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "That reversed reading is what makes consumer surplus measurable.",
-    "steps": []
+    "steps": [
+     {
+      "t": "The forward read starts at a price on the vertical axis and moves across to find quantity demanded."
+     },
+     {
+      "t": "The reverse read starts at a quantity on the horizontal axis and moves up to the curve."
+     },
+     {
+      "t": "The height you land on is the most that buyer would have paid for that particular unit."
+     },
+     {
+      "t": "Now you have a willingness to pay for every unit, which is the number consumer surplus is measured against."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Same curve, opposite direction. Ask which axis you start from when you read it in reverse.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Reading in reverse means treating quantity as the input and price as the output.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Start at some quantity on the horizontal axis and go straight up to the demand curve. Say what the height you land on means to the buyer of that unit.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q127"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.cs.q128",
    "v": 2,
    "skill": "m6.cs",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "Graphically, consumer surplus is the area:",
    "payload": {
     "options": [
      {
+      "id": "o4",
+      "text": "Between the demand and supply intercepts on the price axis",
+      "feedback": "That is a vertical distance on one axis, not an area. Every surplus region has a base measured along the quantity axis."
+     },
+     {
       "id": "o1",
-      "text": "Below price and above the supply curve"
+      "text": "Below price and above the supply curve, out to Q*",
+      "feedback": "That is producer surplus, the mirror image. Consumers sit on the demand side, so their region has to be bounded by demand."
      },
      {
       "id": "o2",
@@ -111,28 +170,50 @@
      },
      {
       "id": "o3",
-      "text": "Under the entire demand curve"
-     },
-     {
-      "id": "o4",
-      "text": "Between the two intercepts"
+      "text": "Under the entire demand curve from zero out to Q*",
+      "feedback": "That whole region is the total value buyers place on those units. Remove the rectangle they actually paid and the remainder is consumer surplus."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "A triangle bounded above by demand, below by the equilibrium price.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Draw the horizontal price line at P*."
+     },
+     {
+      "t": "Everything below that line out to Q* is money the buyers actually spent."
+     },
+     {
+      "t": "Everything under the demand curve out to Q* is the total value those buyers placed on the good."
+     },
+     {
+      "t": "Take the second and remove the first. What remains is the wedge above the price line and under demand."
+     },
+     {
+      "t": "That wedge closes to a point where demand crosses the price line at Q*, which is why it is a triangle."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Two curves are on the graph. Decide which one belongs to buyers before you pick a region.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A surplus region is always bounded on one side by the price line and on the other by that party's own curve.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Buyers are on the demand curve. They gain wherever willingness to pay sits above the price paid, so look at the side of the price line where demand is higher.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q128"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.cs.q129",
@@ -145,38 +226,70 @@
    "payload": {
     "options": [
      {
+      "id": "o3",
+      "text": "$36,000",
+      "feedback": "That uses the $18 intercept as the full height. The height is the gap between the intercept and the price actually paid, $18 - $10."
+     },
+     {
+      "id": "o4",
+      "text": "$40,000",
+      "feedback": "That is P* x Q*, total spending. Spending is the rectangle under the price line; surplus is the triangle above it."
+     },
+     {
       "id": "o1",
-      "text": "$32,000"
+      "text": "$32,000",
+      "feedback": "That is 4,000 x $8, base times height with no one half. At equilibrium the surplus region is a triangle, so the one half is not optional."
      },
      {
       "id": "o2",
       "text": "$16,000",
       "correct": true
-     },
-     {
-      "id": "o3",
-      "text": "$40,000"
-     },
-     {
-      "id": "o4",
-      "text": "$8,000"
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Half of 4,000 times (18 minus 10), which is half of 4,000 times 8, or $16,000.",
-    "steps": []
+    "summary": "Half of 4,000 times ($18 - $10), which is $16,000.",
+    "steps": [
+     {
+      "t": "The region is the triangle above P* = $10 and below demand, out to Q* = 4,000."
+     },
+     {
+      "t": "Base is the quantity traded: 4,000 hats."
+     },
+     {
+      "t": "Height is the vertical gap at Q = 0, between the $18 demand intercept and the $10 price: $8."
+     },
+     {
+      "t": "Area = 1/2 x 4,000 x $8."
+     },
+     {
+      "t": "Half of 4,000 is 2,000, and 2,000 x $8 = $16,000."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "You want the region above the $10 price line and below demand. It reaches the price axis on one side and closes to a point at Q* on the other.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Area of a triangle is one half times base times height. Base runs along the quantity axis; height is measured on the price axis.",
+     "reveals": "rule"
+    },
+    {
+     "t": "1/2 x 4,000 x ($18 - $10).",
+     "reveals": "setup"
+    },
+    {
+     "t": "The height is $8, and half the base is 2,000.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q129"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "example": "hats"
   },
   {
@@ -184,102 +297,161 @@
    "v": 2,
    "skill": "m6.cs",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "All else equal, consumer surplus is generally larger when market price is:",
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "Higher"
-     },
-     {
       "id": "o2",
-      "text": "Lower",
+      "text": "Lower, since each buyer keeps more per unit bought",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Exactly at the demand intercept"
+      "text": "Set exactly at the demand curve's price intercept",
+      "feedback": "At the demand intercept only one buyer is even willing to trade, and that buyer's surplus is zero. Consumer surplus there is as small as it gets."
      },
      {
       "id": "o4",
-      "text": "Irrelevant to surplus"
+      "text": "Price has no bearing on consumer surplus at all",
+      "feedback": "Price is one of the two numbers in the definition, so moving it changes the answer directly."
+     },
+     {
+      "id": "o1",
+      "text": "Higher, since each buyer pays more per unit sold",
+      "feedback": "Paying more per unit shrinks the gap between willingness to pay and price, and a higher price also pushes some buyers out of the market entirely."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "A lower price widens the gap between willingness to pay and what is actually paid.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Consumer surplus for one buyer is willingness to pay minus price."
+     },
+     {
+      "t": "Willingness to pay is fixed by the demand curve and does not move when price moves."
+     },
+     {
+      "t": "So a lower price raises that difference for every buyer who was already trading."
+     },
+     {
+      "t": "A lower price also brings in buyers whose willingness to pay sat between the old price and the new one, and each adds a little more."
+     },
+     {
+      "t": "On the graph the triangle above the price line gets both taller and wider."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Only one of the two numbers in the consumer surplus definition moves when the market price moves.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Willingness to pay comes from the demand curve and stays put. Price is the thing being changed.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Picture the triangle above the price line and under demand. Slide the price line and watch whether that triangle grows or shrinks.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q130"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.cs.q131",
    "v": 2,
    "skill": "m6.cs",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
-   "prompt": "Consumer surplus for a specific good is described as:",
+   "prompt": "Consumer surplus for a specific good is:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "Objective and identical across people"
+      "text": "Objective, since every buyer faces one market price",
+      "feedback": "The price is the same for everyone, but willingness to pay is not. Surplus is the difference between the two, so it varies by person."
      },
      {
       "id": "o2",
-      "text": "Subjective and preference-based",
+      "text": "Subjective, since it depends on how much you value it",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Fixed by the government"
+      "text": "Set by the government whenever it regulates price",
+      "feedback": "Regulation can move the price and so move surplus, but the surplus itself is a measurement, not a rule anyone writes."
      },
      {
       "id": "o4",
-      "text": "Always equal to producer surplus"
+      "text": "Always equal to producer surplus in the same market",
+      "feedback": "The two came out equal in the hats market only because $18 - $10 and $10 - $2 are both $8. Shift either curve and they differ."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "Zero if you have no use for the good, large if you value it highly, regardless of price.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Willingness to pay is a fact about the buyer, not about the good."
+     },
+     {
+      "t": "Two people can stand in the same shop, face the same price, and hold very different maximum prices in mind."
+     },
+     {
+      "t": "The one who wanted it badly walks away with a large surplus; the one who would not have bought it at all gets none."
+     },
+     {
+      "t": "So the price half of the calculation is common to everyone and the willingness-to-pay half is personal."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Of the two numbers that make up consumer surplus, one is printed on a shelf label and one is in someone's head.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Anything that varies from person to person under identical market conditions is subjective in this sense.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask whether two shoppers paying the same $10 could walk out with different amounts of surplus, and what makes the difference.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q131"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.ps.q132",
    "v": 2,
    "skill": "m6.ps",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "Producer surplus is the area:",
    "payload": {
     "options": [
      {
+      "id": "o4",
+      "text": "Between the two price intercepts on the vertical axis",
+      "feedback": "That is a distance on one axis, not an area. Every surplus has a base measured in quantity."
+     },
+     {
       "id": "o1",
-      "text": "Above price and below demand"
+      "text": "Above price and below the demand curve, out to Q*",
+      "feedback": "That is consumer surplus. Producers sit on the supply curve, so their region has to be bounded by supply."
      },
      {
       "id": "o2",
@@ -288,28 +460,47 @@
      },
      {
       "id": "o3",
-      "text": "Under the supply curve"
-     },
-     {
-      "id": "o4",
-      "text": "Between the axes"
+      "text": "Under the whole supply curve from zero out to Q*",
+      "feedback": "That region is the minimum sellers had to be paid to produce those units. Producer surplus is what they collected on top of it."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "The mirror image of consumer surplus.",
-    "steps": []
+    "summary": "The mirror image of consumer surplus: what sellers received minus the least they would have accepted.",
+    "steps": [
+     {
+      "t": "Read the supply curve in reverse, the same trick used on demand: at each quantity it gives the lowest price a seller would accept for that unit."
+     },
+     {
+      "t": "Everyone who sells receives the same market price P*."
+     },
+     {
+      "t": "For each unit, subtract the minimum acceptable price from P*."
+     },
+     {
+      "t": "Stack those differences from 0 out to Q* and you get the region below the price line and above supply."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Producers are on the supply curve, and they gain when the price beats what they would have settled for.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A surplus region is bounded by the price line on one side and by that party's own curve on the other.",
+     "reveals": "rule"
+    },
+    {
+     "t": "To the left of Q*, supply lies underneath the price line. Take the region caught between them.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q132"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.ps.q133",
@@ -322,38 +513,70 @@
    "payload": {
     "options": [
      {
+      "id": "o3",
+      "text": "$32,000",
+      "feedback": "That is 4,000 x $8, base times height with no one half. The region is a triangle, so halve it."
+     },
+     {
+      "id": "o4",
+      "text": "$40,000",
+      "feedback": "That is P* x Q*, total revenue. Revenue is the whole rectangle under the price line; producer surplus is only the part above supply."
+     },
+     {
       "id": "o1",
-      "text": "$8,000"
+      "text": "$20,000",
+      "feedback": "That is 1/2 x 4,000 x $10, measuring the height from $10 all the way down to the axis. The floor of the region is the $2 supply intercept."
      },
      {
       "id": "o2",
       "text": "$16,000",
       "correct": true
-     },
-     {
-      "id": "o3",
-      "text": "$24,000"
-     },
-     {
-      "id": "o4",
-      "text": "$32,000"
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Half of 4,000 times (10 minus 2), which is $16,000. It happens to equal CS here.",
-    "steps": []
+    "summary": "Half of 4,000 times ($10 - $2), which is $16,000. It happens to equal CS here.",
+    "steps": [
+     {
+      "t": "The region is below P* = $10 and above the supply curve, out to Q* = 4,000."
+     },
+     {
+      "t": "Base is 4,000 hats."
+     },
+     {
+      "t": "Height is the gap at Q = 0 between the $10 price and the $2 supply intercept: $8."
+     },
+     {
+      "t": "Area = 1/2 x 4,000 x $8 = $16,000."
+     },
+     {
+      "t": "CS came to $16,000 too, but only because $18 - $10 and $10 - $2 are both $8. That is a property of these intercepts, not a rule."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "The region sits under the price line and above supply. Its floor at Q = 0 is the supply intercept, not the horizontal axis.",
+     "reveals": "orient"
+    },
+    {
+     "t": "One half times base times height, with the base in units and the height in dollars.",
+     "reveals": "rule"
+    },
+    {
+     "t": "1/2 x 4,000 x ($10 - $2).",
+     "reveals": "setup"
+    },
+    {
+     "t": "The height is $8, and half the base is 2,000.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q133"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "example": "hats"
   },
   {
@@ -361,88 +584,141 @@
    "v": 2,
    "skill": "m6.ps",
    "unit": "surplus",
-   "difficulty": 3,
+   "difficulty": 1,
    "type": "choice",
-   "prompt": "The formula used for both consumer and producer surplus is:",
+   "prompt": "At equilibrium, the area formula used for both consumer and producer surplus is:",
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "Base times height"
-     },
-     {
       "id": "o2",
-      "text": "One half times base times height",
+      "text": "One half times base times height, a triangle",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Price times quantity"
+      "text": "Price times quantity, the total spent in the market",
+      "feedback": "P x Q is the rectangle of spending under the price line. Surplus is what is left once that rectangle is accounted for."
      },
      {
       "id": "o4",
-      "text": "Total revenue minus total cost"
+      "text": "Total revenue minus total cost, the firm's profit",
+      "feedback": "That is accounting profit for a single firm. Producer surplus is a market-wide area on the supply-and-demand diagram."
+     },
+     {
+      "id": "o1",
+      "text": "Base times height, since the region is a rectangle",
+      "feedback": "That doubles the answer. At equilibrium the region tapers to a point at Q*, which makes it a triangle rather than a rectangle."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Both are triangles, and the base is always the equilibrium quantity.",
-    "steps": []
+    "summary": "Both are triangles at equilibrium, and the base is the equilibrium quantity.",
+    "steps": [
+     {
+      "t": "At equilibrium, demand and supply meet at the single point (Q*, P*)."
+     },
+     {
+      "t": "The consumer surplus region is pinched shut at that point: flat along the price axis, narrowing to zero at Q*."
+     },
+     {
+      "t": "That shape is a triangle, base Q* and height measured on the price axis from P* to the relevant intercept."
+     },
+     {
+      "t": "Producer surplus is the same shape reflected below the price line."
+     },
+     {
+      "t": "The one half only survives while trade reaches Q*. Under a ceiling trade stops early, the region is cut off vertically, and it becomes a trapezoid instead."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Look at the shape of the region, not at any accounting definition.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The area formula follows the shape. Rectangle, triangle and trapezoid are the only three this course needs.",
+     "reveals": "rule"
+    },
+    {
+     "t": "At equilibrium the two curves meet, so the surplus region comes to a point at Q*. Name the shape with a flat side and a point, then use its area formula.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q134"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.soc.q135",
    "v": 2,
    "skill": "m6.soc",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "Social surplus equals:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "CS minus PS"
+      "text": "Consumer surplus minus producer surplus",
+      "feedback": "Subtracting treats the two sides as opponents. Both are real gains to real people, so they add."
      },
      {
       "id": "o2",
-      "text": "CS plus PS",
+      "text": "Consumer surplus plus producer surplus",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "CS times PS"
+      "text": "The revenue sellers collect, price times quantity",
+      "feedback": "Revenue is money changing hands, not net gain. Most of that rectangle is the buyers' outlay and the sellers' cost."
      },
      {
       "id": "o4",
-      "text": "Total revenue"
+      "text": "Producer surplus alone, since firms create value",
+      "feedback": "Buyers gain too, every time they pay less than the good was worth to them. Leaving them out drops half the surplus."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "Also called total surplus or economic surplus.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Consumer surplus is the gain to buyers, measured above the price line."
+     },
+     {
+      "t": "Producer surplus is the gain to sellers, measured below the price line."
+     },
+     {
+      "t": "Both are gains, so society's total gain is the two stacked together."
+     },
+     {
+      "t": "Geometrically the price line vanishes and you are left with the whole region between demand and supply, out to Q*."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Two groups both come out ahead in a voluntary trade. Ask what you do with two gains.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Total surplus counts every gain in the market, whichever side it lands on.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Stack the two triangles. The price line they share cancels out and leaves one region between demand and supply.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q135"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.soc.q136",
@@ -456,11 +732,13 @@
     "options": [
      {
       "id": "o1",
-      "text": "$16,000"
+      "text": "$16,000",
+      "feedback": "That is one side only. Consumer surplus and producer surplus are each $16,000, and both count."
      },
      {
       "id": "o2",
-      "text": "$24,000"
+      "text": "$24,000",
+      "feedback": "That is total surplus under the $6 ceiling, not at equilibrium. The gap between the two figures is the whole point of the comparison."
      },
      {
       "id": "o3",
@@ -469,24 +747,51 @@
      },
      {
       "id": "o4",
-      "text": "$48,000"
+      "text": "$40,000",
+      "feedback": "That is P* x Q* = $10 x 4,000, total spending. Spending is not net gain."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "$16,000 of consumer surplus plus $16,000 of producer surplus.",
-    "steps": []
+    "steps": [
+     {
+      "t": "CS = 1/2 x 4,000 x ($18 - $10) = $16,000."
+     },
+     {
+      "t": "PS = 1/2 x 4,000 x ($10 - $2) = $16,000."
+     },
+     {
+      "t": "Total surplus = CS + PS = $32,000."
+     },
+     {
+      "t": "The same number falls out of the whole triangle between the two intercepts: 1/2 x 4,000 x ($18 - $2). The $10 price line cancels out of the total."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "You need both sides of the market, and both are triangles standing on the same base.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Total surplus is consumer surplus plus producer surplus.",
+     "reveals": "rule"
+    },
+    {
+     "t": "1/2 x 4,000 x ($18 - $10), added to 1/2 x 4,000 x ($10 - $2).",
+     "reveals": "setup"
+    },
+    {
+     "t": "Each of those two triangles comes to $16,000.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q136"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "example": "hats"
   },
   {
@@ -494,44 +799,69 @@
    "v": 2,
    "skill": "m6.soc",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "Social surplus is maximized:",
    "payload": {
     "options": [
      {
+      "id": "o3",
+      "text": "Under a binding ceiling, since buyers pay less",
+      "feedback": "A binding ceiling raises consumer surplus but cuts trade below Q*. Total surplus falls, which is the whole lesson of the $6 hats ceiling."
+     },
+     {
+      "id": "o4",
+      "text": "Where producer surplus has fallen to zero",
+      "feedback": "Wiping out one side's gain cannot maximize the sum of both. Total surplus counts producers as well as buyers."
+     },
+     {
       "id": "o1",
-      "text": "At any price above equilibrium"
+      "text": "At any price above the equilibrium price",
+      "feedback": "Above equilibrium, sellers want to supply more than buyers will take. Trade falls to the short side and surplus drops."
      },
      {
       "id": "o2",
       "text": "At the equilibrium price and quantity",
       "correct": true
-     },
-     {
-      "id": "o3",
-      "text": "Under a binding price ceiling"
-     },
-     {
-      "id": "o4",
-      "text": "When producer surplus is zero"
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "That statement is the formal definition of allocative efficiency.",
-    "steps": []
+    "steps": [
+     {
+      "t": "At any quantity below Q*, there are units buyers value above what they cost to make. Those trades are worth doing and are not happening."
+     },
+     {
+      "t": "At any quantity above Q*, each extra unit costs more to make than any buyer values it, so it subtracts from the total."
+     },
+     {
+      "t": "The only point where neither is true is where demand crosses supply."
+     },
+     {
+      "t": "So total surplus peaks at the free-market equilibrium price and quantity."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Ask where the region between demand and supply is as large as it can possibly get.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Any trade where willingness to pay exceeds cost adds surplus; any trade the other way subtracts it.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Move the quantity a little below the crossing point, then a little above, and check what happens to the total each time.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q137"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.soc.q138",
@@ -540,13 +870,9 @@
    "unit": "surplus",
    "difficulty": 1,
    "type": "choice",
-   "prompt": "Allocative efficiency is defined as the condition where:",
+   "prompt": "Allocative efficiency is the condition where:",
    "payload": {
     "options": [
-     {
-      "id": "o1",
-      "text": "Firms minimize cost"
-     },
      {
       "id": "o2",
       "text": "Social surplus is maximized",
@@ -554,28 +880,57 @@
      },
      {
       "id": "o3",
-      "text": "Consumer surplus is maximized"
+      "text": "Consumer surplus is maximized",
+      "feedback": "Maximizing the buyers' side alone means pushing price down, which destroys producer surplus faster than it creates consumer surplus."
      },
      {
       "id": "o4",
-      "text": "Profit is zero"
+      "text": "Economic profit is driven to zero",
+      "feedback": "Zero economic profit is the long-run competitive result, a separate idea. A market can be allocatively efficient with profit above zero."
+     },
+     {
+      "id": "o1",
+      "text": "Firms produce at the lowest possible cost",
+      "feedback": "That is productive efficiency, about how cheaply output is made. Allocative efficiency is about producing the right quantity."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "And it occurs at equilibrium price and quantity.",
-    "steps": []
+    "summary": "And it occurs at the equilibrium price and quantity.",
+    "steps": [
+     {
+      "t": "Efficiency in this module is about the total value created, not about who captures it."
+     },
+     {
+      "t": "That total is consumer surplus plus producer surplus."
+     },
+     {
+      "t": "Allocative efficiency names the state in which the total cannot be made any larger."
+     },
+     {
+      "t": "In a competitive market that happens at the equilibrium price and quantity, which is why any binding control moves the market off it."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "The word allocative points at how much gets produced, not at how cheaply.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Efficiency here is defined on the sum of both parties' gains, not on either one alone.",
+     "reveals": "rule"
+    },
+    {
+     "t": "There is one quantity in this module that cannot be improved on. Name the measure that peaks there.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q138"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.soc.q139",
@@ -589,257 +944,428 @@
     "options": [
      {
       "id": "o1",
-      "text": "Yes, always"
+      "text": "Yes, a lower price raises consumer surplus at no cost",
+      "feedback": "A lower price does raise consumer surplus, but every dollar of it comes off producer surplus, and more surplus vanishes on top of that."
      },
      {
       "id": "o2",
-      "text": "No, and both are maximized simultaneously only at that point",
+      "text": "No, at that point any gain to one side comes from the other",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Yes, but only for consumers"
+      "text": "Yes, but only for consumers, never for producers",
+      "feedback": "The situation is symmetric. Pushing price up would raise producer surplus and cut consumer surplus by at least as much."
      },
      {
       "id": "o4",
-      "text": "Only under a price floor"
+      "text": "Only under a price floor, which protects sellers",
+      "feedback": "A binding floor raises the price sellers get but cuts the quantity sold, so even producer surplus is not guaranteed to rise. Consumer surplus definitely falls."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "That is what makes equilibrium the efficient point.",
-    "steps": []
+    "steps": [
+     {
+      "t": "At equilibrium the total, CS + PS, is already as large as it can be."
+     },
+     {
+      "t": "If some change raised one side while leaving the other untouched, the total would go up."
+     },
+     {
+      "t": "The total cannot go up, so no such change exists."
+     },
+     {
+      "t": "Every move away from equilibrium either transfers surplus between the sides, destroys some outright, or both."
+     },
+     {
+      "t": "The $6 hats ceiling is the standard case: consumers gain $4,000, producers lose $12,000, and $8,000 disappears."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "This is a question about the total, not about either side taken separately.",
+     "reveals": "orient"
+    },
+    {
+     "t": "At equilibrium the sum of consumer and producer surplus is already at its maximum.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Suppose one side could gain with the other unchanged. Then the sum would have to rise above its maximum.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Follow that contradiction through and decide what it rules out.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q139"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.cf.q140",
    "v": 2,
    "skill": "m6.cf",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "A price ceiling is:",
    "payload": {
     "options": [
      {
+      "id": "o4",
+      "text": "Subsidy paid to buyers so they can afford more",
+      "feedback": "A subsidy hands buyers money and increases the quantity traded. A binding ceiling reduces it."
+     },
+     {
       "id": "o1",
-      "text": "A legal minimum price"
+      "text": "The legal minimum price, as with the minimum wage",
+      "feedback": "That is a floor. A ceiling caps how high the price may go; a floor sets how low it may go."
      },
      {
       "id": "o2",
-      "text": "A legal maximum price",
+      "text": "A legal maximum price, as with rent control",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "A tax on sellers"
-     },
-     {
-      "id": "o4",
-      "text": "A subsidy to buyers"
+      "text": "Per-unit tax collected from sellers at the register",
+      "feedback": "A tax raises the price buyers face and sends money to the government. A ceiling collects nothing and holds the price down."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "Rent control is the standard example.",
-    "steps": []
+    "steps": [
+     {
+      "t": "The word ceiling tells you which way the limit points: nothing above it."
+     },
+     {
+      "t": "So the law names a price the market price may not exceed."
+     },
+     {
+      "t": "Rent control caps what a landlord may charge, which is exactly that."
+     },
+     {
+      "t": "It only matters when the market price would otherwise have been higher, which is the binding case."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Take the word literally. A ceiling is above you and stops you going up.",
+     "reveals": "orient"
+    },
+    {
+     "t": "One control caps the price from above and the other props it up from below. Match the word to the direction.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Decide whether the law is stopping the price from rising or from falling, then pick the everyday example that fits.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q140"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.cf.q141",
    "v": 2,
    "skill": "m6.cf",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "A price ceiling is only binding if it is set:",
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "Above equilibrium"
-     },
-     {
-      "id": "o2",
-      "text": "Below equilibrium",
-      "correct": true
-     },
-     {
       "id": "o3",
-      "text": "Exactly at equilibrium"
+      "text": "Exactly at equilibrium, matching the market price",
+      "feedback": "A cap at P* permits the market to do what it was already doing. No shortage, no deadweight loss, no effect."
      },
      {
       "id": "o4",
-      "text": "At zero"
+      "text": "At zero, which is the strictest legal maximum",
+      "feedback": "A cap of zero would bind, but it is not the condition for binding. Any cap under the equilibrium price binds."
+     },
+     {
+      "id": "o1",
+      "text": "Above equilibrium, where there is room to spare",
+      "feedback": "A cap above the market price is never reached, so nothing changes. That is exactly the non-binding case."
+     },
+     {
+      "id": "o2",
+      "text": "Below equilibrium, so the market cannot reach it",
+      "correct": true
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "A ceiling above the market price would never be reached, so it does nothing.",
-    "steps": []
+    "steps": [
+     {
+      "t": "A ceiling makes prices above the cap illegal and says nothing about prices below it."
+     },
+     {
+      "t": "If the equilibrium price already sits under the cap, the market settles there legally and the law is irrelevant."
+     },
+     {
+      "t": "If the cap sits under the equilibrium price, the market cannot settle where it wants to."
+     },
+     {
+      "t": "It is that second case that produces a shortage and deadweight loss, and binding is the name for it."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "A law only changes behaviour if it forbids what the market was about to do anyway.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A ceiling forbids prices above the cap. Ask when the equilibrium price is one of the forbidden ones.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Put the cap above P* and check whether anything changes. Then put it below P* and check again.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q141"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.cf.q142",
    "v": 2,
    "skill": "m6.cf",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "A binding price ceiling causes:",
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "A surplus"
-     },
-     {
       "id": "o2",
-      "text": "A shortage",
+      "text": "A shortage, since buyers want more than sellers offer",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Equilibrium"
+      "text": "No change, because the market clears at the cap",
+      "feedback": "At a price below P*, quantity demanded and quantity supplied are not equal, so the market does not clear."
      },
      {
       "id": "o4",
-      "text": "Higher producer surplus"
+      "text": "Higher producer surplus, since more units get sold",
+      "feedback": "Fewer units get sold, not more, and each fetches a lower price. In the hats market producer surplus falls from $16,000 to $4,000."
+     },
+     {
+      "id": "o1",
+      "text": "A surplus, since sellers cannot sell all they make",
+      "feedback": "A surplus is the price floor result. A ceiling holds the price down, which encourages buying and discourages producing."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "Quantity demanded exceeds quantity supplied at the artificially low price.",
-    "steps": []
+    "steps": [
+     {
+      "t": "A binding ceiling sits below P*, so the legal price is lower than the market price."
+     },
+     {
+      "t": "At a lower price buyers want more units: quantity demanded rises."
+     },
+     {
+      "t": "At a lower price sellers want to make fewer: quantity supplied falls."
+     },
+     {
+      "t": "QD now exceeds QS, and the gap between them is the shortage."
+     },
+     {
+      "t": "Only the smaller of the two actually trades, because you cannot buy a unit nobody made."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Work out which direction the ceiling moves the price first, then apply the law of demand and the law of supply separately.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A shortage is QD greater than QS. A surplus is QS greater than QD.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The legal price is below P*. Ask what a lower price does to QD, and what it does to QS.",
+     "reveals": "setup"
+    },
+    {
+     "t": "One of those two quantities went up and the other went down. Compare them and name the result.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q142"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.cf.q143",
    "v": 2,
    "skill": "m6.cf",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "A price floor is:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "A legal maximum price"
+      "text": "A legal maximum price, binding only below equilibrium",
+      "feedback": "Those are the ceiling's two properties. A floor works in the opposite direction on both counts."
      },
      {
       "id": "o2",
-      "text": "A legal minimum price, binding only if set above equilibrium",
+      "text": "A legal minimum price, binding only above equilibrium",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Always non-binding"
+      "text": "Never binding, since sellers can always charge more",
+      "feedback": "A floor stops the price from falling, which is precisely what a market with a surplus wants to do. Set above P*, it binds."
      },
      {
       "id": "o4",
-      "text": "A form of subsidy"
+      "text": "Government money paid to sellers per unit produced",
+      "feedback": "That is a subsidy. A floor is a legal restriction on price and moves no money at all."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "The minimum wage is the standard example.",
-    "steps": []
+    "steps": [
+     {
+      "t": "A floor is a lower limit: the price may not legally go below it."
+     },
+     {
+      "t": "If the floor sits below P*, the market price is already legal and nothing changes."
+     },
+     {
+      "t": "So a floor binds only when it is set above the equilibrium price."
+     },
+     {
+      "t": "Held above P*, quantity supplied exceeds quantity demanded and the market runs a surplus."
+     },
+     {
+      "t": "The minimum wage is a floor in the labour market, holding the wage above what would otherwise clear it."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "The answer has two parts: which direction the limit points, and where it has to sit to matter.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A ceiling is a maximum and binds below equilibrium. A floor is the mirror image on both counts.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Fix the direction from the word floor, then work out which side of P* the limit has to sit on for the market to bump into it.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q143"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.cf.q144",
    "v": 2,
    "skill": "m6.cf",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "A binding price floor causes:",
    "payload": {
     "options": [
      {
+      "id": "o4",
+      "text": "Lower prices, since supply expands at the floor",
+      "feedback": "Supply does expand, but the price cannot legally fall to absorb it. That is exactly why the extra output goes unsold."
+     },
+     {
       "id": "o1",
-      "text": "A shortage"
+      "text": "A shortage, because the price is held too low",
+      "feedback": "A floor holds the price up, not down. A shortage is the ceiling result."
      },
      {
       "id": "o2",
-      "text": "A surplus",
+      "text": "A surplus, since sellers offer more than buyers want",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "No change"
-     },
-     {
-      "id": "o4",
-      "text": "Lower prices"
+      "text": "No change, because sellers ignore the legal minimum",
+      "feedback": "A binding floor is above the price the market would set, so the higher price is real and both sides respond to it."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "In labor markets that surplus appears as unemployment, since quantity of labor supplied exceeds quantity demanded.",
-    "steps": []
+    "summary": "In labour markets that surplus appears as unemployment: labour supplied exceeds labour demanded.",
+    "steps": [
+     {
+      "t": "A binding floor sits above P*, so the legal price is higher than the market price."
+     },
+     {
+      "t": "At a higher price sellers want to supply more."
+     },
+     {
+      "t": "At a higher price buyers want to buy less."
+     },
+     {
+      "t": "QS exceeds QD, and the gap is the surplus: unsold output with no legal way to clear."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Decide which way a floor moves the price, then apply the law of supply and the law of demand separately.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Surplus means QS greater than QD; shortage means QD greater than QS.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The legal price is above P*. Ask what a higher price does to QS, and what it does to QD.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Sellers went one way and buyers went the other. Compare the two quantities.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q144"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.cf.q145",
@@ -848,86 +1374,146 @@
    "unit": "surplus",
    "difficulty": 2,
    "type": "choice",
-   "prompt": "In labor markets, the surplus created by a binding minimum wage shows up as:",
+   "prompt": "In labour markets, the surplus created by a binding minimum wage shows up as:",
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "Inflation"
-     },
-     {
-      "id": "o2",
-      "text": "Unemployment",
-      "correct": true
-     },
-     {
       "id": "o3",
-      "text": "A shortage of workers"
+      "text": "A shortage of workers that employers cannot fill",
+      "feedback": "That reverses it. A wage floor raises the wage, which draws more people into the labour market, not fewer."
      },
      {
       "id": "o4",
-      "text": "Higher productivity"
+      "text": "Higher productivity, since better pay motivates staff",
+      "feedback": "Whatever pay does to effort, it is not the surplus. The surplus is the gap between labour supplied and labour demanded at that wage."
+     },
+     {
+      "id": "o1",
+      "text": "Inflation, as firms pass the wage cost to buyers",
+      "feedback": "Prices in the goods market may rise, but that is not the surplus. The surplus is measured in the labour market, in workers."
+     },
+     {
+      "id": "o2",
+      "text": "Unemployment, with more job seekers than openings",
+      "correct": true
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "More people want to work at that wage than employers want to hire.",
-    "steps": []
+    "steps": [
+     {
+      "t": "In the labour market the price is the wage, the sellers are workers and the buyers are employers."
+     },
+     {
+      "t": "A minimum wage is a price floor, so it binds when it is set above the market-clearing wage."
+     },
+     {
+      "t": "At a higher wage more people offer to work: quantity of labour supplied rises."
+     },
+     {
+      "t": "At a higher wage employers want fewer hours: quantity of labour demanded falls."
+     },
+     {
+      "t": "The gap is a surplus of labour, and a person who wants a job at the going wage and cannot get one is unemployed."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Translate the market first. Who is the seller here, and what plays the role of the price?",
+     "reveals": "orient"
+    },
+    {
+     "t": "A binding floor produces a surplus, meaning quantity supplied exceeds quantity demanded.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Sellers are workers offering labour; buyers are employers hiring it. Apply the surplus result to those two groups.",
+     "reveals": "setup"
+    },
+    {
+     "t": "More people are offering labour than employers will hire. Give the standard name for that condition.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q145"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.dwl.q146",
    "v": 2,
    "skill": "m6.dwl",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "Deadweight loss represents value that is:",
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "Transferred from producers to consumers"
-     },
-     {
       "id": "o2",
-      "text": "Destroyed rather than transferred",
+      "text": "Destroyed outright, not moved from one party to another",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Collected by government"
+      "text": "Collected by the government as revenue from the policy",
+      "feedback": "A price ceiling collects no money at all. Even with a tax, the revenue is a transfer and sits apart from the deadweight loss triangle."
      },
      {
       "id": "o4",
-      "text": "Saved for later"
+      "text": "Delayed, so the same trades happen in a later period",
+      "feedback": "The trades in the triangle do not happen later. They do not happen at all, and the value they would have created is gone."
+     },
+     {
+      "id": "o1",
+      "text": "Transferred from producers to consumers by the control",
+      "feedback": "Transfers do happen alongside deadweight loss, but they are a separate line. Under the $6 hats ceiling $4,000 was transferred and a further $8,000 disappeared."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "That is the crucial distinction. Transfers move surplus around; deadweight loss eliminates it.",
-    "steps": []
+    "summary": "Transfers move surplus around; deadweight loss eliminates it.",
+    "steps": [
+     {
+      "t": "Add up surplus before the intervention and after it."
+     },
+     {
+      "t": "Some of the difference shows up in someone else's column: producers lost it, consumers gained it. That part is a transfer."
+     },
+     {
+      "t": "The rest shows up in nobody's column."
+     },
+     {
+      "t": "In the hats market producers lost $12,000 and consumers gained $4,000, so $8,000 is unaccounted for."
+     },
+     {
+      "t": "It is unaccounted for because 2,000 hats that a buyer valued above their cost were never made."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Some surplus changes hands under a price control and some stops existing. Deadweight loss is only one of those two.",
+     "reveals": "orient"
+    },
+    {
+     "t": "If a dollar of surplus ends up in another party's column it is a transfer, not a loss to society.",
+     "reveals": "rule"
+    },
+    {
+     "t": "In the hats market producers lost $12,000 but consumers gained only $4,000. Account for the difference.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q146"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.dwl.q147",
@@ -940,38 +1526,70 @@
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "6,000"
-     },
-     {
       "id": "o2",
-      "text": "4,000"
+      "text": "4,000 hats",
+      "feedback": "That is the equilibrium quantity, what traded before the ceiling. A binding ceiling is precisely what stops trade reaching Q*."
      },
      {
       "id": "o3",
-      "text": "2,000",
+      "text": "2,000 hats",
       "correct": true
      },
      {
       "id": "o4",
-      "text": "0"
+      "text": "8,000 hats",
+      "feedback": "That adds QD and QS together. They are two competing claims about the same market, not two separate batches of hats."
+     },
+     {
+      "id": "o1",
+      "text": "6,000 hats",
+      "feedback": "That is quantity demanded at $6. Buyers wanting 6,000 hats does not cause 6,000 hats to exist."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "Quantity supplied at $6 is 2,000, and the short side of the market determines what trades.",
-    "steps": []
+    "steps": [
+     {
+      "t": "At the $6 ceiling, quantity demanded is 6,000 and quantity supplied is 2,000."
+     },
+     {
+      "t": "A trade needs both a willing buyer and a hat that exists."
+     },
+     {
+      "t": "Only 2,000 hats get made at that price, so at most 2,000 can be bought."
+     },
+     {
+      "t": "The smaller of QD and QS is the short side, and it sets the quantity traded."
+     },
+     {
+      "t": "The other 4,000 hats buyers wanted are the shortage, not trades."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Two different quantities exist at $6, one for buyers and one for sellers. Only one of them can describe hats that change hands.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The short side of the market rules: quantity traded is the smaller of QD and QS.",
+     "reveals": "rule"
+    },
+    {
+     "t": "At $6, QD = 6,000 and QS = 2,000. Compare them.",
+     "reveals": "setup"
+    },
+    {
+     "t": "One of those two numbers is smaller, and it is the one on the sellers' side.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q147"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "example": "hats"
   },
   {
@@ -985,8 +1603,14 @@
    "payload": {
     "options": [
      {
+      "id": "o4",
+      "text": "$5,000",
+      "feedback": "This is the figure the deadweight loss screencast gives, and it is wrong twice over. The arithmetic gives 4,000, and a shortage is a count of hats, not a dollar amount."
+     },
+     {
       "id": "o1",
-      "text": "2,000"
+      "text": "2,000",
+      "feedback": "That is quantity supplied, which is also the amount that trades. The shortage is the unmet demand sitting on top of it."
      },
      {
       "id": "o2",
@@ -995,29 +1619,55 @@
      },
      {
       "id": "o3",
-      "text": "6,000"
-     },
-     {
-      "id": "o4",
-      "text": "$5,000"
+      "text": "6,000",
+      "feedback": "That is quantity demanded on its own. A shortage is the gap between two quantities, not one of them."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "6,000 minus 2,000 = 4,000 units. Note the screencast misstates this as \"$5,000.\"",
-    "steps": []
+    "summary": "6,000 - 2,000 = 4,000 hats. The screencast states this as \"$5,000,\" which is wrong in both the number and the units.",
+    "steps": [
+     {
+      "t": "A shortage is quantity demanded minus quantity supplied at the controlled price."
+     },
+     {
+      "t": "At $6: QD = 6,000 and QS = 2,000."
+     },
+     {
+      "t": "6,000 - 2,000 = 4,000."
+     },
+     {
+      "t": "The unit is hats. A shortage counts goods that buyers cannot get, so it never carries a dollar sign."
+     },
+     {
+      "t": "Source error to keep in view: the deadweight loss screencast reports this shortage as \"$5,000.\" Both the figure and the dollar sign are wrong. Use 4,000 hats."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "You have two quantities at the same price. The shortage is one arithmetic step away from them.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Shortage = quantity demanded - quantity supplied, and the result is measured in units of the good.",
+     "reveals": "rule"
+    },
+    {
+     "t": "6,000 - 2,000.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Check the units before you check the number. If your answer carries a dollar sign, it is not a shortage.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "correction",
     "legacy": "Q148",
     "correction": "X4"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.dwl.q149",
@@ -1030,53 +1680,81 @@
    "payload": {
     "options": [
      {
+      "id": "o3",
+      "text": "$20,000",
+      "feedback": "That is consumer surplus alone. Producers still capture $4,000, and total surplus counts both sides."
+     },
+     {
+      "id": "o4",
+      "text": "$16,000",
+      "feedback": "That is $20,000 - $4,000. Both figures are gains to somebody, so they add rather than subtract."
+     },
+     {
       "id": "o1",
-      "text": "$32,000"
+      "text": "$32,000",
+      "feedback": "That is total surplus at equilibrium, before the ceiling. The comparison between the two figures is the point of the exercise."
      },
      {
       "id": "o2",
       "text": "$24,000",
       "correct": true
-     },
-     {
-      "id": "o3",
-      "text": "$16,000"
-     },
-     {
-      "id": "o4",
-      "text": "$8,000"
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "And that is $8,000 less than the $32,000 available at equilibrium.",
-    "steps": []
+    "summary": "CS + PS = $24,000, which is $8,000 less than the $32,000 available at equilibrium.",
+    "steps": [
+     {
+      "t": "Total surplus is consumer surplus plus producer surplus, ceiling or no ceiling."
+     },
+     {
+      "t": "$20,000 + $4,000 = $24,000."
+     },
+     {
+      "t": "At equilibrium the same market produced $32,000."
+     },
+     {
+      "t": "So the market lost $8,000 of total surplus even though consumers individually did better."
+     },
+     {
+      "t": "Worth noting where the $20,000 came from: with trade cut off at 2,000 hats the consumer region is a trapezoid, not a triangle. Using 1/2 x 2,000 x ($18 - $6) would have given $12,000 and been wrong by $8,000."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Both pieces are handed to you. The only question is what you do with them.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Total surplus = CS + PS, in every situation, not only at equilibrium.",
+     "reveals": "rule"
+    },
+    {
+     "t": "$20,000 + $4,000.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Sanity check against the $32,000 the market produced at equilibrium: your total has to be smaller than that.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q149"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.dwl.q150",
    "v": 2,
    "skill": "m6.dwl",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 3,
    "type": "choice",
-   "prompt": "The deadweight loss from the $6 ceiling is:",
+   "prompt": "The deadweight loss from the $6 ceiling in the hats market is:",
    "payload": {
     "options": [
-     {
-      "id": "o1",
-      "text": "$4,000"
-     },
      {
       "id": "o2",
       "text": "$8,000",
@@ -1084,72 +1762,157 @@
      },
      {
       "id": "o3",
-      "text": "$20,000"
+      "text": "$12,000",
+      "feedback": "That is how far producer surplus fell. A third of it landed with consumers, so the loss to society is smaller than the loss to producers."
      },
      {
       "id": "o4",
-      "text": "$24,000"
+      "text": "$24,000",
+      "feedback": "That is total surplus under the ceiling, not the amount lost. Deadweight loss is the difference between two totals, not one of them."
+     },
+     {
+      "id": "o1",
+      "text": "$4,000",
+      "feedback": "That is the transfer, the amount consumer surplus rose by. Transferred surplus still exists in somebody's hands; deadweight loss does not."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "$32,000 at equilibrium minus $24,000 under the ceiling.",
-    "steps": []
+    "steps": [
+     {
+      "t": "At equilibrium: CS = $16,000, PS = $16,000, total = $32,000."
+     },
+     {
+      "t": "Under the $6 ceiling: CS = $20,000, PS = $4,000, total = $24,000."
+     },
+     {
+      "t": "DWL = $32,000 - $24,000 = $8,000."
+     },
+     {
+      "t": "Now get the same number without subtracting totals. Trade stops at 2,000 hats instead of reaching 4,000."
+     },
+     {
+      "t": "At Q = 2,000 the demand curve is at $14 and the supply curve is at $6, a gap of $8 per hat, and the gap closes to zero at Q = 4,000."
+     },
+     {
+      "t": "DWL = 1/2 x (4,000 - 2,000) x ($14 - $6) = 1/2 x 2,000 x $8 = $8,000."
+     },
+     {
+      "t": "The second route tells you what the $8,000 actually is: 2,000 hats somebody wanted more than they cost to make, never made."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Deadweight loss is a difference between two states of the same market, not a feature of either state on its own.",
+     "reveals": "orient"
+    },
+    {
+     "t": "DWL = total surplus at equilibrium - total surplus after the intervention. Equivalently it is the triangle between demand and supply over the units that stopped trading.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Route one: $32,000 minus total surplus under the ceiling. Route two: 1/2 x (4,000 - 2,000) x (demand height at 2,000 - supply height at 2,000).",
+     "reveals": "setup"
+    },
+    {
+     "t": "Under the ceiling CS = $20,000 and PS = $4,000. On the other route, at Q = 2,000 demand sits at $14 and supply sits at $6.",
+     "reveals": "arith"
+    },
+    {
+     "t": "Both routes now come down to a single subtraction or a single multiplication. Carry it out.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q150"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.dwl.q151",
    "v": 2,
    "skill": "m6.dwl",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 3,
    "type": "choice",
    "prompt": "Under the ceiling, consumer surplus rose from $16,000 to $20,000. Does this mean the market is more efficient?",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "Yes, consumers are better off"
+      "text": "Yes, consumers are better off, so the market improved",
+      "feedback": "Consumers being better off and the market being efficient are two different claims. Efficiency is measured on CS + PS, and that total fell."
      },
      {
       "id": "o2",
-      "text": "No, because total surplus fell by $8,000",
+      "text": "No, total surplus fell by $8,000 despite the higher CS",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Yes, because price is lower"
+      "text": "Yes, since a lower price always improves the outcome",
+      "feedback": "A lower price does raise surplus per unit for buyers, but it also cuts trade from 4,000 hats to 2,000. The lost trades outweigh the gain."
      },
      {
       "id": "o4",
-      "text": "Only if producers agree"
+      "text": "Only if producers agree to accept the lower price",
+      "feedback": "Efficiency is not settled by consent. The $8,000 is gone whether or not producers agree to anything."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "The screencast makes this point twice. Higher CS does not mean greater efficiency.",
-    "steps": []
+    "summary": "Higher consumer surplus does not mean greater efficiency. Total surplus fell by $8,000.",
+    "steps": [
+     {
+      "t": "Write the ledger. CS: $16,000 to $20,000, up $4,000. PS: $16,000 to $4,000, down $12,000."
+     },
+     {
+      "t": "Producers lost $12,000 but consumers gained only $4,000."
+     },
+     {
+      "t": "$4,000 of the producers' loss was transferred to consumers. The other $8,000 went nowhere."
+     },
+     {
+      "t": "Total surplus: $32,000 to $24,000, a fall of exactly that missing $8,000."
+     },
+     {
+      "t": "Efficiency is defined on the total, so the market got less efficient even though one group did better."
+     },
+     {
+      "t": "One caveat the arithmetic hides: $20,000 assumes the 2,000 hats reach the buyers who value them most. Ration by queue or luck and consumer surplus is lower still."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Two different questions are being blurred here: are consumers better off, and is the market more efficient. Answer them separately.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Efficiency is measured on total surplus, CS + PS. One party's surplus rising says nothing on its own.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Consumer surplus went $16,000 to $20,000. Producer surplus went $16,000 to $4,000. Work out both changes.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Consumers gained $4,000 and producers lost $12,000. Those two do not cancel.",
+     "reveals": "arith"
+    },
+    {
+     "t": "Compare the total before against the total after, and let the sign of the difference settle the question.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q151"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.dwl.q152",
@@ -1158,130 +1921,215 @@
    "unit": "surplus",
    "difficulty": 2,
    "type": "choice",
-   "prompt": "The deadweight loss triangle sits between:",
+   "prompt": "The deadweight loss triangle sits:",
    "payload": {
     "options": [
      {
+      "id": "o4",
+      "text": "In the band between the ceiling price and the market price",
+      "feedback": "That band is where the transfer happens, surplus moving from producers to consumers. Transferred surplus still exists."
+     },
+     {
       "id": "o1",
-      "text": "The two price intercepts"
+      "text": "In the vertical gap between the two price intercepts",
+      "feedback": "That gap is a distance on the price axis with no width. Deadweight loss is an area and needs a base measured in units."
      },
      {
       "id": "o2",
-      "text": "The restricted quantity and the equilibrium quantity, between the demand and supply curves",
+      "text": "Between the restricted quantity and Q*, from supply to demand",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "The origin and equilibrium"
-     },
-     {
-      "id": "o4",
-      "text": "The ceiling and the floor"
+      "text": "Everything from the origin out to the equilibrium point",
+      "feedback": "That covers the whole market, including all the trades that still happen. Deadweight loss covers only the trades that stopped."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "It represents the mutually beneficial trades that no longer happen.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Trade stops at the restricted quantity instead of continuing out to Q*."
+     },
+     {
+      "t": "For every unit in between, demand is above supply: a buyer values it more than it costs to make."
+     },
+     {
+      "t": "Each of those units would have created surplus equal to that vertical gap."
+     },
+     {
+      "t": "None of them happen, so none of that surplus is created."
+     },
+     {
+      "t": "Stack the gaps from the restricted quantity out to Q* and you get a triangle whose point sits at the equilibrium, where the gap closes to zero."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Deadweight loss is about trades that did not happen, so look at the range of quantities where trade stopped.",
+     "reveals": "orient"
+    },
+    {
+     "t": "For any unit, the surplus it would have created is the height of demand minus the height of supply at that quantity.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The base runs from the restricted quantity out to Q*. Ask what bounds the region above and below over that stretch.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Sweep from the restricted quantity out to Q* and shade the space caught between the two curves.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q152"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.cs.q153",
    "v": 2,
    "skill": "m6.cs",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
-   "prompt": "Which statement about the demand curve is used to define consumer surplus?",
+   "prompt": "Which reading of the demand curve is the one consumer surplus is built on?",
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "It shows what sellers will accept"
-     },
-     {
-      "id": "o2",
-      "text": "It shows maximum willingness to pay at each quantity",
-      "correct": true
-     },
-     {
       "id": "o3",
-      "text": "It shows total revenue"
+      "text": "Total revenue collected at each possible price",
+      "feedback": "Revenue is a rectangle built from price and quantity together. The reading behind consumer surplus produces a single price per unit."
      },
      {
       "id": "o4",
-      "text": "It shows marginal cost"
+      "text": "Marginal cost of producing each additional unit",
+      "feedback": "Marginal cost sits on the supply side. The demand curve says nothing about what a unit cost to make."
+     },
+     {
+      "id": "o1",
+      "text": "The lowest price a seller will accept per unit",
+      "feedback": "That is the supply curve read in reverse, which gives producer surplus. Demand belongs to buyers."
+     },
+     {
+      "id": "o2",
+      "text": "It gives maximum willingness to pay at each quantity",
+      "correct": true
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "That reversed reading is the key move in the whole module.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Consumer surplus is willingness to pay minus price, one unit at a time."
+     },
+     {
+      "t": "The price is easy: it is the same market price on every unit."
+     },
+     {
+      "t": "The willingness to pay has to come from somewhere, and the only buyer-side information on the graph is the demand curve."
+     },
+     {
+      "t": "Read at a given quantity, the height of demand is the most that buyer would have paid for that unit."
+     },
+     {
+      "t": "Stacking those heights above the price line, out to Q*, is exactly the consumer surplus region."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Consumer surplus needs a buyer-side number. Only one curve on the graph carries buyer information.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Read a curve in reverse and it hands you a price for a given quantity, rather than a quantity for a given price.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Pick a quantity, go up to the demand curve, and say what the height means to the buyer of that unit.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q153"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.soc.q154",
    "v": 2,
    "skill": "m6.soc",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "Social surplus represents:",
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "Government revenue"
-     },
-     {
       "id": "o2",
-      "text": "The net gain to society from market transactions",
+      "text": "The net gain to society from the trades that happen",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Firm profit only"
+      "text": "The profit firms earn, with buyers left out of it",
+      "feedback": "That is the producer side alone. Buyers gain too, and social surplus counts both."
      },
      {
       "id": "o4",
-      "text": "Consumer spending"
+      "text": "Total consumer spending on the good each period",
+      "feedback": "Spending is money changing hands, not net gain. Most of that rectangle covers production cost and the buyers' own outlay."
+     },
+     {
+      "id": "o1",
+      "text": "Government revenue raised from taxing the market",
+      "feedback": "No government appears anywhere in this calculation. Social surplus is measured on a free market with no tax."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "The total value created between the supply and demand curves.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Every voluntary trade creates value on both sides: the buyer paid less than the good was worth to them, the seller got more than it cost."
+     },
+     {
+      "t": "Add up the buyer side and you have consumer surplus; add up the seller side and you have producer surplus."
+     },
+     {
+      "t": "Social surplus is the two together, so it measures the whole gain the market produced."
+     },
+     {
+      "t": "On the graph it is the region between the demand curve and the supply curve, out to Q*."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "The word social means both sides of the market, not one side and not the government.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Social surplus is consumer surplus plus producer surplus, and both are net gains rather than gross amounts.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Stack the two surplus triangles. Describe the single region you are left with, in terms of who gains from it.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q154"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.cf.q155",
@@ -1295,37 +2143,66 @@
     "options": [
      {
       "id": "o1",
-      "text": "Ceiling causes surplus, floor causes shortage"
+      "text": "Ceiling causes a surplus, floor causes a shortage",
+      "feedback": "Both halves are backwards. A ceiling holds price down, and a low price is the condition that produces excess demand."
      },
      {
       "id": "o2",
-      "text": "Ceiling causes shortage, floor causes surplus",
+      "text": "Ceiling causes a shortage, floor causes a surplus",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Both cause shortages"
+      "text": "Both controls cause shortages when they bind",
+      "feedback": "They push price in opposite directions, so they cannot produce the same imbalance. A binding floor holds price up and leaves goods unsold."
      },
      {
       "id": "o4",
-      "text": "Both cause surpluses"
+      "text": "Both controls cause surpluses when they bind",
+      "feedback": "The same problem in reverse. A binding ceiling holds price down, so buyers want more than sellers will make."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "Ceilings hold price down, so buyers want more than sellers supply. Floors hold price up, so sellers supply more than buyers want.",
-    "steps": []
+    "steps": [
+     {
+      "t": "A binding ceiling sits below P*. Lower price means QD rises and QS falls, so QD > QS: a shortage."
+     },
+     {
+      "t": "A binding floor sits above P*. Higher price means QS rises and QD falls, so QS > QD: a surplus."
+     },
+     {
+      "t": "The two words point in opposite directions and so do the two results."
+     },
+     {
+      "t": "A hook that survives shuffling: under a ceiling goods are short, under a floor goods pile up."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Handle the two controls one at a time. Fix which way each one moves the price before naming any outcome.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A lower price raises QD and lowers QS. A higher price does the reverse.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ceiling: legal price below P*. Floor: legal price above P*. Apply the rule to each in turn.",
+     "reveals": "setup"
+    },
+    {
+     "t": "You now have QD against QS in each case. Label the larger one and give the imbalance its name.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q155"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.dwl.q326",
@@ -1338,82 +2215,139 @@
    "payload": {
     "options": [
      {
+      "id": "o3",
+      "text": "Only below the efficient quantity, from underproduction",
+      "feedback": "Underproduction is the case the course teaches first, but it is not the only one. Units produced past Q* cost more to make than buyers value them."
+     },
+     {
+      "id": "o4",
+      "text": "To exactly the efficient quantity, where trade is capped",
+      "feedback": "At the efficient quantity total surplus is at its maximum, so nothing is lost. That is the benchmark deadweight loss is measured against."
+     },
+     {
       "id": "o1",
-      "text": "Above or below the efficient quantity",
+      "text": "Above or below the efficient quantity, in either direction",
       "correct": true
      },
      {
       "id": "o2",
-      "text": "Only above the efficient quantity"
-     },
-     {
-      "id": "o3",
-      "text": "Only below the efficient quantity"
-     },
-     {
-      "id": "o4",
-      "text": "To exactly the efficient quantity"
+      "text": "Only above the efficient quantity, from overproduction",
+      "feedback": "Overproduction does destroy surplus, but so does the opposite. The $6 hats ceiling cuts output to 2,000 and destroys $8,000."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Any deviation from the allocatively efficient quantity destroys surplus, whether from a ceiling, a floor, or monopoly.",
-    "steps": []
+    "summary": "Any deviation from the allocatively efficient quantity destroys surplus, whether from a ceiling, a floor, or a monopoly.",
+    "steps": [
+     {
+      "t": "At the efficient quantity the last unit is worth exactly what it cost to make: demand meets supply."
+     },
+     {
+      "t": "Below that quantity there are units buyers value above their cost, and not making them forgoes real surplus."
+     },
+     {
+      "t": "Above that quantity each extra unit costs more to make than any buyer values it, so producing it subtracts surplus."
+     },
+     {
+      "t": "Either way total surplus sits below its maximum, and the shortfall is the deadweight loss."
+     },
+     {
+      "t": "The mechanism varies: a ceiling, a floor, a tax, a monopolist holding back output, a cost nobody is paying. The triangle looks the same."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "The course shows one mechanism, a ceiling that cuts output. Ask whether the definition depends on the mechanism.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Deadweight loss is the shortfall of total surplus below its maximum, and the maximum sits at the efficient quantity.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Take a quantity a bit below Q* and one a bit above, and evaluate total surplus at each.",
+     "reveals": "setup"
+    },
+    {
+     "t": "One direction forgoes worthwhile trades; the other forces through trades that are not worth making. Compare both against the maximum.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q326"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m6.read.q371",
    "v": 2,
    "skill": "m6.read",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
-   "prompt": "On this graph, area A represents:",
+   "prompt": "On this practice graph, area A represents:",
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "Producer surplus"
-     },
-     {
-      "id": "o2",
-      "text": "Consumer surplus",
-      "correct": true
-     },
-     {
       "id": "o3",
-      "text": "Deadweight loss"
+      "text": "Deadweight loss, the trades that never take place",
+      "feedback": "There is no deadweight loss on this graph. The market sits at equilibrium, so every worthwhile trade happens."
      },
      {
       "id": "o4",
-      "text": "Total revenue"
+      "text": "Total revenue, price multiplied by quantity sold",
+      "feedback": "Revenue is the rectangle under the price line out to Q*. Area A is the triangle above that line."
+     },
+     {
+      "id": "o1",
+      "text": "Producer surplus, below price and above supply",
+      "feedback": "Producer surplus is the region below the price line. Area A sits above it, on the buyers' side."
+     },
+     {
+      "id": "o2",
+      "text": "Consumer surplus, above price and below demand",
+      "correct": true
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "Above the price line and below demand, out to the equilibrium quantity.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Find the horizontal price line at P* = $10."
+     },
+     {
+      "t": "Area A sits above that line and is capped by the demand curve, which runs down from $16 to the crossing point."
+     },
+     {
+      "t": "That is the region where buyers' willingness to pay exceeds the price they actually paid."
+     },
+     {
+      "t": "By definition that is consumer surplus."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Start by locating the price line, then ask which side of it the region sits on.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Surplus above the price line belongs to buyers; surplus below it belongs to sellers.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Area A is bounded above by one of the two curves. Identify which curve, and which group that curve describes.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q371"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gsurplus",
     "constructed": true
@@ -1426,42 +2360,71 @@
    "unit": "surplus",
    "difficulty": 2,
    "type": "choice",
-   "prompt": "What is the value of consumer surplus?",
+   "prompt": "What is the value of consumer surplus, area A?",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "$1,200"
-     },
-     {
-      "id": "o2",
       "text": "$1,800",
       "correct": true
      },
      {
+      "id": "o2",
+      "text": "$3,600",
+      "feedback": "That is 600 x $6, base times height with no one half. It is also total surplus on this graph, which is a coincidence of the intercepts."
+     },
+     {
       "id": "o3",
-      "text": "$3,600"
+      "text": "$4,800",
+      "feedback": "That is 1/2 x 600 x $16, using the demand intercept as the whole height. The height is the gap down to the $10 price, not down to the axis."
      },
      {
       "id": "o4",
-      "text": "$6,000"
+      "text": "$6,000",
+      "feedback": "That is $10 x 600, what buyers spent. Spending is the rectangle under the price line, not the triangle above it."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Half of 600 times ($16 - $10), which is half of 600 times 6.",
-    "steps": []
+    "summary": "Half of 600 times ($16 - $10), which is $1,800.",
+    "steps": [
+     {
+      "t": "Base is the equilibrium quantity, Q* = 600."
+     },
+     {
+      "t": "Height is the gap at Q = 0 between the $16 demand intercept and the $10 equilibrium price: $6."
+     },
+     {
+      "t": "Area of the triangle = 1/2 x 600 x $6."
+     },
+     {
+      "t": "Half of 600 is 300, and 300 x $6 = $1,800."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Area A is a triangle: flat along the price axis, tapering to a point where demand crosses the price line at Q* = 600.",
+     "reveals": "orient"
+    },
+    {
+     "t": "One half times base times height. Base in units along the quantity axis, height in dollars on the price axis.",
+     "reveals": "rule"
+    },
+    {
+     "t": "1/2 x 600 x ($16 - $10).",
+     "reveals": "setup"
+    },
+    {
+     "t": "The height is $6 and half the base is 300.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q372"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gsurplus",
     "constructed": true
@@ -1478,38 +2441,70 @@
    "payload": {
     "options": [
      {
+      "id": "o4",
+      "text": "$3,600",
+      "feedback": "That is 600 x $6, base times height without halving. It also happens to be total surplus here."
+     },
+     {
       "id": "o1",
       "text": "$1,800",
       "correct": true
      },
      {
       "id": "o2",
-      "text": "$2,400"
+      "text": "$1,200",
+      "feedback": "That is 1/2 x 600 x $4, using the $4 supply intercept as the height. The height is the gap from that intercept up to the $10 price."
      },
      {
       "id": "o3",
-      "text": "$3,600"
-     },
-     {
-      "id": "o4",
-      "text": "$600"
+      "text": "$2,400",
+      "feedback": "That is 600 x $4: the wrong height and no one half, two errors that partly cancel."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "Half of 600 times ($10 - $4). It happens to equal consumer surplus here.",
-    "steps": []
+    "steps": [
+     {
+      "t": "The region is below the $10 price line and above the supply curve, out to Q* = 600."
+     },
+     {
+      "t": "Base is 600 units."
+     },
+     {
+      "t": "Height is the gap at Q = 0 between the $10 price and the $4 supply intercept: $6."
+     },
+     {
+      "t": "1/2 x 600 x $6 = $1,800."
+     },
+     {
+      "t": "It matches consumer surplus only because $16 - $10 and $10 - $4 are both $6 on this constructed graph. Move either intercept and they part company."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "This region is under the price line, and its floor is the supply curve rather than the horizontal axis.",
+     "reveals": "orient"
+    },
+    {
+     "t": "One half times base times height, with the height measured between the price line and the supply intercept.",
+     "reveals": "rule"
+    },
+    {
+     "t": "1/2 x 600 x ($10 - $4).",
+     "reveals": "setup"
+    },
+    {
+     "t": "The height is $6 and half the base is 300.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q373"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gsurplus",
     "constructed": true
@@ -1526,8 +2521,14 @@
    "payload": {
     "options": [
      {
+      "id": "o4",
+      "text": "$7,200",
+      "feedback": "That is 600 x ($16 - $4), the full rectangle between the two intercepts. The region between the curves is a triangle, so halve it."
+     },
+     {
       "id": "o1",
-      "text": "$1,800"
+      "text": "$1,800",
+      "feedback": "That is one side only. Consumer and producer surplus are each $1,800 here, and the total counts both."
      },
      {
       "id": "o2",
@@ -1536,28 +2537,51 @@
      },
      {
       "id": "o3",
-      "text": "$6,000"
-     },
-     {
-      "id": "o4",
-      "text": "$600"
+      "text": "$6,000",
+      "feedback": "That is $10 x 600, total spending. Money changing hands is not net gain."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "Consumer surplus plus producer surplus, $1,800 + $1,800.",
-    "steps": []
+    "steps": [
+     {
+      "t": "CS = 1/2 x 600 x ($16 - $10) = $1,800."
+     },
+     {
+      "t": "PS = 1/2 x 600 x ($10 - $4) = $1,800."
+     },
+     {
+      "t": "Total surplus = $1,800 + $1,800."
+     },
+     {
+      "t": "Same number in one step from the whole region between the curves: 1/2 x 600 x ($16 - $4). The $10 price line cancels out of the total."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "The price line separates the two surplus regions, but it does not appear anywhere in their sum.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Total surplus = CS + PS, which is the whole area between demand and supply out to Q*.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Either 1/2 x 600 x $6 twice, or 1/2 x 600 x ($16 - $4) once.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Each of the two triangles comes to $1,800.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q374"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gsurplus",
     "constructed": true
@@ -1574,38 +2598,70 @@
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "No, consumer surplus is too small"
-     },
-     {
-      "id": "o2",
-      "text": "Yes, social surplus is maximized at the equilibrium price and quantity",
-      "correct": true
-     },
-     {
       "id": "o3",
-      "text": "No, the two surpluses should not be equal"
+      "text": "No, the two surpluses should not come out equal",
+      "feedback": "They came out equal because $16 - $10 and $10 - $4 are both $6 on this graph. That is an accident of the intercepts, not a defect."
      },
      {
       "id": "o4",
-      "text": "Only if there is no deadweight loss triangle"
+      "text": "Only if no deadweight loss triangle is drawn anywhere",
+      "feedback": "There is no deadweight loss here because trade reaches Q* = 600. The absence of the triangle is a consequence of efficiency, not an extra condition."
+     },
+     {
+      "id": "o1",
+      "text": "No, consumers should capture more than half the surplus",
+      "feedback": "Efficiency says nothing about the split between buyers and sellers. It asks only whether the total is as large as it can be."
+     },
+     {
+      "id": "o2",
+      "text": "Yes, social surplus is at its maximum at this equilibrium",
+      "correct": true
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "That is the definition. Equal CS and PS is a coincidence of these particular intercepts, not a requirement.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Allocative efficiency means total surplus is maximized."
+     },
+     {
+      "t": "The market is drawn at the crossing point of demand and supply, P* = $10 and Q* = 600."
+     },
+     {
+      "t": "Every unit up to 600 is worth more to a buyer than it costs to make, and all of them trade."
+     },
+     {
+      "t": "No unit past 600 is worth its cost, and none of them trade."
+     },
+     {
+      "t": "There is nothing left to gain in either direction, so total surplus is at its maximum and the market is efficient."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Check the definition of efficiency, not the fairness of the split.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Allocative efficiency holds when total surplus cannot be made larger, which happens at the equilibrium quantity.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The graph shows trade at Q* = 600, where demand crosses supply. Test that against the definition.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Ask whether any extra unit, or any forgone unit, would push CS + PS above $3,600.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q375"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gsurplus",
     "constructed": true
@@ -1622,38 +2678,70 @@
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "The producer's markup"
-     },
-     {
       "id": "o2",
-      "text": "The surplus of the buyer who valued the good most highly",
+      "text": "The surplus of the buyer who valued the good most",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Marginal cost"
+      "text": "Marginal cost of producing the very first unit",
+      "feedback": "Marginal cost of the first unit is the supply intercept, $4. This distance starts at the demand intercept, $16."
      },
      {
       "id": "o4",
-      "text": "The deadweight loss"
+      "text": "Deadweight loss created at this equilibrium price",
+      "feedback": "There is no deadweight loss at equilibrium, and deadweight loss is an area rather than a single height."
+     },
+     {
+      "id": "o1",
+      "text": "The markup a seller charges over marginal cost",
+      "feedback": "Markup lives on the supply side. This distance is measured against the demand curve, which is about buyers."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Reading the demand curve in reverse gives maximum willingness to pay, and the first buyer was willing to pay $16.",
-    "steps": []
+    "summary": "Read in reverse, the demand curve says the first buyer was willing to pay $16, and that buyer paid $10.",
+    "steps": [
+     {
+      "t": "Read the demand curve in reverse at a quantity close to zero: the height is $16."
+     },
+     {
+      "t": "That is the most the very first buyer would have paid."
+     },
+     {
+      "t": "Everyone in this market pays the same $10."
+     },
+     {
+      "t": "$16 - $10 = $6, which is that one buyer's own consumer surplus."
+     },
+     {
+      "t": "Move right along the base and the gap narrows, reaching zero at Q* = 600 where willingness to pay equals the price."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "This is a single vertical distance, not an area, so it belongs to one unit rather than to the whole market.",
+     "reveals": "orient"
+    },
+    {
+     "t": "For any one unit, surplus is the height of the demand curve at that quantity minus the price paid.",
+     "reveals": "rule"
+    },
+    {
+     "t": "$16 is demand's height at the left edge and $10 is the price. Ask whose unit sits at the left edge.",
+     "reveals": "setup"
+    },
+    {
+     "t": "The left edge is the first unit sold, bought by whoever was prepared to pay the most. Say what the $6 gap is to that person.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q376"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gsurplus",
     "constructed": true
@@ -1666,42 +2754,74 @@
    "unit": "surplus",
    "difficulty": 2,
    "type": "choice",
-   "prompt": "With the $7 price ceiling in place, how many units actually get traded?",
+   "prompt": "With the $7 price ceiling in place on this practice graph, how many units actually get traded?",
    "payload": {
     "options": [
      {
+      "id": "o4",
+      "text": "1,200 units",
+      "feedback": "That adds QD and QS. They are two competing claims about the same market, not two separate batches."
+     },
+     {
       "id": "o1",
-      "text": "300",
+      "text": "300 units",
       "correct": true
      },
      {
       "id": "o2",
-      "text": "600"
+      "text": "600 units",
+      "feedback": "That is the equilibrium quantity, what traded before the ceiling. A binding ceiling is what stops trade reaching Q*."
      },
      {
       "id": "o3",
-      "text": "900"
-     },
-     {
-      "id": "o4",
-      "text": "1,200"
+      "text": "900 units",
+      "feedback": "That is quantity demanded at $7. Buyers wanting 900 units does not cause 900 units to exist."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Sellers will only supply 300 at that price, and the short side of the market determines what trades.",
-    "steps": []
+    "summary": "Sellers supply only 300 at $7, and the short side of the market determines what trades.",
+    "steps": [
+     {
+      "t": "Follow the $7 line across to the supply curve: quantity supplied is 300."
+     },
+     {
+      "t": "Follow it across to the demand curve: quantity demanded is 900."
+     },
+     {
+      "t": "A trade needs both a willing buyer and a unit that exists."
+     },
+     {
+      "t": "Only 300 exist, so only 300 trade. The short side rules."
+     },
+     {
+      "t": "The other 600 units buyers wanted are the shortage, not trades."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Two quantities sit on the $7 line, one on each curve. Only one of them describes units that exist.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Quantity traded is the smaller of QD and QS: the short side of the market.",
+     "reveals": "rule"
+    },
+    {
+     "t": "At $7, read QS off the supply curve and QD off the demand curve, then compare them.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Supply rises to the right, so at any price below $10 it gives the smaller of the two readings.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q377"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gceiling",
     "constructed": true
@@ -1718,38 +2838,67 @@
    "payload": {
     "options": [
      {
+      "id": "o4",
+      "text": "1,200 units",
+      "feedback": "That adds QD and QS instead of subtracting. A shortage is a difference."
+     },
+     {
       "id": "o1",
-      "text": "300"
+      "text": "300 units",
+      "feedback": "That is quantity supplied, which is also the amount that trades. The shortage is the unmet demand on top of it."
      },
      {
       "id": "o2",
-      "text": "600",
+      "text": "600 units",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "900"
-     },
-     {
-      "id": "o4",
-      "text": "0"
+      "text": "900 units",
+      "feedback": "That is quantity demanded alone. A shortage is the gap between two quantities, not one of them."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "Quantity demanded of 900 minus quantity supplied of 300.",
-    "steps": []
+    "steps": [
+     {
+      "t": "At the $7 ceiling, quantity demanded is 900 and quantity supplied is 300."
+     },
+     {
+      "t": "Shortage = QD - QS."
+     },
+     {
+      "t": "900 - 300 = 600 units."
+     },
+     {
+      "t": "Those 600 are buyers who want the good at $7 and cannot get it. The unit is goods, never dollars."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "You need two readings off the $7 line, one from each curve, and then one subtraction.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Shortage = quantity demanded - quantity supplied, measured in units of the good.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Read QD off demand at $7 and QS off supply at $7, then subtract the second from the first.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Demand reaches $7 at 900 units. Subtract whatever supply gives at that same price.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q378"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gceiling",
     "constructed": true
@@ -1760,44 +2909,72 @@
    "v": 2,
    "skill": "m6.read",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "Area C on this graph represents:",
    "payload": {
     "options": [
      {
+      "id": "o4",
+      "text": "Revenue the government collects from the control",
+      "feedback": "A price ceiling raises no revenue. Nobody collects the value in area C: it is destroyed."
+     },
+     {
       "id": "o1",
-      "text": "Consumer surplus"
+      "text": "Consumer surplus remaining under the ceiling",
+      "feedback": "Consumer surplus is what buyers still capture on the units that do trade. Area C covers units that never trade at all."
      },
      {
       "id": "o2",
-      "text": "Producer surplus"
+      "text": "Producer surplus remaining under the ceiling",
+      "feedback": "Producer surplus sits below the $7 price line and above supply, out to 300 units. Area C lies to the right of that."
      },
      {
       "id": "o3",
-      "text": "Deadweight loss",
+      "text": "Deadweight loss, the trades the ceiling prevents",
       "correct": true
-     },
-     {
-      "id": "o4",
-      "text": "Government revenue"
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "The mutually beneficial trades between 300 and 600 units that no longer happen.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Trade stops at 300 units, but the efficient quantity is 600."
+     },
+     {
+      "t": "Over that stretch demand is above supply: buyers value each unit more than it costs to make."
+     },
+     {
+      "t": "At 300 units the gap is $13 - $7 = $6, and it narrows to zero at 600."
+     },
+     {
+      "t": "Every one of those trades was worth doing and none of them happens."
+     },
+     {
+      "t": "The triangle holding all that forgone value is the deadweight loss."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Look at which quantities area C spans. It starts where trade stops, not where trade happens.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Surplus regions cover units that trade. The region over units that do not trade is the loss.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Area C lies between the two curves over the range 300 to 600, where no trade occurs. Name what that value is.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q379"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gceiling",
     "constructed": true
@@ -1814,38 +2991,70 @@
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "$1,800"
-     },
-     {
       "id": "o2",
       "text": "$450",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "$2,250"
+      "text": "$1,350",
+      "feedback": "That is how far producer surplus fell, from $1,800 down, not what is left standing."
      },
      {
       "id": "o4",
-      "text": "$900"
+      "text": "$900",
+      "feedback": "That is 300 x $3, base times height with no one half. Area B is still a triangle."
+     },
+     {
+      "id": "o1",
+      "text": "$1,800",
+      "feedback": "That is producer surplus at the $10 equilibrium. The ceiling cut it to a quarter of that."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "Half of 300 times ($7 - $4). It has collapsed from $1,800 at equilibrium.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Sellers receive the ceiling price, $7, on every unit they sell."
+     },
+     {
+      "t": "Only 300 units are sold, so the base is 300."
+     },
+     {
+      "t": "The supply intercept is $4, so the height at Q = 0 is $7 - $4 = $3, closing to zero at 300 where supply reaches $7."
+     },
+     {
+      "t": "1/2 x 300 x $3 = $450."
+     },
+     {
+      "t": "This region is still a triangle because supply meets the price line exactly where trade stops. The consumer side is not: cut off at 300 with demand still at $13, it is a trapezoid."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Producers get the ceiling price, not the old equilibrium price, and they only sell the units that actually trade.",
+     "reveals": "orient"
+    },
+    {
+     "t": "One half times base times height, with the base the traded quantity and the height measured from the supply intercept up to the price.",
+     "reveals": "rule"
+    },
+    {
+     "t": "1/2 x 300 x ($7 - $4).",
+     "reveals": "setup"
+    },
+    {
+     "t": "The height is $3 and half the base is 150.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q380"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gceiling",
     "constructed": true
@@ -1863,7 +3072,8 @@
     "options": [
      {
       "id": "o1",
-      "text": "$450"
+      "text": "$450",
+      "feedback": "That is producer surplus under the ceiling, one of the pieces making up the $2,700. Deadweight loss is the difference between two totals."
      },
      {
       "id": "o2",
@@ -1872,28 +3082,59 @@
      },
      {
       "id": "o3",
-      "text": "$2,250"
+      "text": "$2,250",
+      "feedback": "That is consumer surplus under the ceiling. It went up, which is exactly why it cannot be the loss."
      },
      {
       "id": "o4",
-      "text": "$2,700"
+      "text": "$2,700",
+      "feedback": "That is total surplus after the ceiling, not the amount destroyed. The loss is what separates $3,600 from it."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "$3,600 - $2,700. That is value destroyed, not transferred.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Deadweight loss is total surplus at equilibrium minus total surplus after the intervention."
+     },
+     {
+      "t": "$3,600 - $2,700 = $900."
+     },
+     {
+      "t": "Check it the other way, from the units that stopped trading: trade falls from 600 to 300."
+     },
+     {
+      "t": "At 300 units demand is at $13 and supply is at $7, a gap of $6 that closes to zero at 600."
+     },
+     {
+      "t": "1/2 x (600 - 300) x $6 = $900. Same answer, and now you know it is 300 units nobody made that somebody wanted."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Both totals are handed to you, so one subtraction settles it. The route through the missing units is worth doing as a check.",
+     "reveals": "orient"
+    },
+    {
+     "t": "DWL = total surplus at equilibrium - total surplus after the intervention. Equivalently, one half times the units lost times the demand-supply gap where trade stopped.",
+     "reveals": "rule"
+    },
+    {
+     "t": "$3,600 - $2,700, or 1/2 x (600 - 300) x ($13 - $7).",
+     "reveals": "setup"
+    },
+    {
+     "t": "The gap between the curves at 300 units is $6, and 300 units stopped trading.",
+     "reveals": "arith"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q381"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gceiling",
     "constructed": true
@@ -1904,44 +3145,83 @@
    "v": 2,
    "skill": "m6.read",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 3,
    "type": "choice",
    "prompt": "Consumer surplus rose from $1,800 to $2,250 under this ceiling. Does that make the outcome more efficient?",
    "payload": {
     "options": [
      {
+      "id": "o4",
+      "text": "Only if producers get compensated for their loss",
+      "feedback": "Compensation would change who holds the surplus, not how much of it exists. The $900 is gone either way."
+     },
+     {
       "id": "o1",
-      "text": "Yes, buyers are better off"
+      "text": "Yes, buyers are better off, so the market improved",
+      "feedback": "Buyers being better off is a fact about distribution. Efficiency is measured on the sum of both sides, and that sum fell."
      },
      {
       "id": "o2",
-      "text": "No, total surplus fell by $900",
+      "text": "No, total surplus fell by $900 even as CS rose",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Yes, since price is lower"
-     },
-     {
-      "id": "o4",
-      "text": "Only if producers are compensated"
+      "text": "Yes, since the price consumers pay is now lower",
+      "feedback": "The price fell from $10 to $7, but the quantity traded fell from 600 to 300. The forgone trades cost more than the price cut is worth."
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "Part of producer surplus transferred to consumers, but a larger piece was destroyed outright.",
-    "steps": []
+    "steps": [
+     {
+      "t": "Consumer surplus: $1,800 to $2,250, up $450."
+     },
+     {
+      "t": "Producer surplus: $1,800 to $450, down $1,350."
+     },
+     {
+      "t": "Of the producers' $1,350 loss, $450 landed in consumers' pockets. That part is a transfer."
+     },
+     {
+      "t": "The remaining $900 landed nowhere: total surplus went from $3,600 to $2,700."
+     },
+     {
+      "t": "Efficiency is defined on the total, so the market is less efficient even though buyers gained."
+     },
+     {
+      "t": "Where the $2,250 comes from is worth noting: trade stops at 300, so the consumer region is cut off vertically and is a trapezoid, 1/2 x ($9 + $6) x 300, not a triangle."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Separate two questions: did buyers gain, and did the market get more efficient. The first does not settle the second.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Efficiency is measured on total surplus, CS + PS. A rise on one side proves nothing on its own.",
+     "reveals": "rule"
+    },
+    {
+     "t": "CS goes $1,800 to $2,250. PS goes $1,800 to $450. Work out both changes.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Consumers gained $450 and producers lost $1,350. Those two do not cancel.",
+     "reveals": "arith"
+    },
+    {
+     "t": "Take the difference between the two changes and decide what that residual means for the total.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q382"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gceiling",
     "constructed": true
@@ -1952,44 +3232,69 @@
    "v": 2,
    "skill": "m6.read",
    "unit": "surplus",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "For this ceiling to have any effect at all, it had to be set:",
    "payload": {
     "options": [
      {
-      "id": "o1",
-      "text": "Above the equilibrium price"
-     },
-     {
-      "id": "o2",
-      "text": "Below the equilibrium price",
-      "correct": true
-     },
-     {
       "id": "o3",
-      "text": "Exactly at equilibrium"
+      "text": "Exactly at the equilibrium price",
+      "feedback": "A cap at $10 permits exactly what the market was already doing. No shortage, no deadweight loss."
      },
      {
       "id": "o4",
-      "text": "At the demand intercept"
+      "text": "At the demand intercept of $16",
+      "feedback": "A cap at $16 sits far above the market price and binds on nothing. This graph's ceiling is $7, well under $10."
+     },
+     {
+      "id": "o1",
+      "text": "Above the equilibrium price of $10",
+      "feedback": "A cap above $10 is never reached, so the market carries on at $10 and nothing changes."
+     },
+     {
+      "id": "o2",
+      "text": "Below the equilibrium price of $10",
+      "correct": true
      }
     ],
     "shuffle": true
    },
    "solution": {
     "summary": "A ceiling above $10 would never be reached and would change nothing.",
-    "steps": []
+    "steps": [
+     {
+      "t": "A ceiling makes prices above the cap illegal and permits anything below it."
+     },
+     {
+      "t": "Equilibrium on this graph is $10."
+     },
+     {
+      "t": "A cap at or above $10 leaves the equilibrium price legal, so the market settles where it always would."
+     },
+     {
+      "t": "The cap here is $7, under $10, so the market cannot reach its equilibrium price and a shortage appears."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "A law only changes anything if it forbids the thing the market was going to do.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A ceiling binds when the equilibrium price is one of the prices it makes illegal.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Equilibrium on this graph is $10. Ask where the cap has to sit for $10 to be off limits.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "construction",
     "legacy": "Q383"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "figure": {
     "ref": "gceiling",
     "constructed": true

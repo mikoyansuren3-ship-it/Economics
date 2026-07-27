@@ -14,37 +14,65 @@
     "options": [
      {
       "id": "o1",
-      "text": "A business goes bankrupt"
-     },
-     {
-      "id": "o2",
-      "text": "A market does not operate efficiently",
+      "text": "A market left alone does not reach the efficient outcome",
       "correct": true
      },
      {
+      "id": "o2",
+      "text": "A business goes bankrupt, so its owners lose the money they invested",
+      "correct": false,
+      "feedback": "Bankruptcy is one firm failing, not the market failing. A market can be perfectly efficient and still let weak firms go under — that is the market working, not breaking."
+     },
+     {
       "id": "o3",
-      "text": "Prices fall to zero"
+      "text": "Prices fall to zero because sellers run out of paying customers",
+      "correct": false,
+      "feedback": "Nothing here drives price to zero. In a market failure the price is wrong, not absent: it fails to reflect the full cost or benefit of the activity."
      },
      {
       "id": "o4",
-      "text": "Government takes over an industry"
+      "text": "Government takes over an industry and runs it in place of firms",
+      "correct": false,
+      "feedback": "Government provision is a response to some market failures, not the definition of one. The failure comes first; the intervention is the remedy."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "The efficiency results from earlier modules stop holding.",
-    "steps": []
+    "summary": "Market failure is a statement about the outcome of the whole market, not about one firm going under.",
+    "steps": [
+     {
+      "t": "Read the phrase carefully. It is about a market, not about a business."
+     },
+     {
+      "t": "Modules 4 and 6 gave you a result: a competitive equilibrium maximises total surplus. That result rests on assumptions."
+     },
+     {
+      "t": "Market failure is the name for what happens when one of those assumptions breaks. The market still clears, but it clears at the wrong quantity."
+     },
+     {
+      "t": "So the definition is: the market does not operate efficiently. The course names four causes — externalities, public goods, asymmetric information, and the free rider problem."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "The word \"failure\" is misleading. Ask what is failing here: one business, or the outcome the whole market produces?",
+     "reveals": "orient"
+    },
+    {
+     "t": "Everything in Module 6 said a competitive equilibrium maximises total surplus. Market failure is the label for the case where that result does not hold.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options describe something happening to a firm, to a price, or to an industry. One describes the quality of the outcome the market reaches.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q293"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.def.q294",
@@ -53,12 +81,14 @@
    "unit": "failure",
    "difficulty": 2,
    "type": "choice",
-   "prompt": "The assumption that market efficiency rests on is that:",
+   "prompt": "The efficiency of a competitive market rests on one quiet assumption:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "All firms are identical"
+      "text": "All firms are identical, so none of them has a cost advantage",
+      "correct": false,
+      "feedback": "Identical products is an assumption of perfect competition, not a condition for efficiency in general. Firms with different costs still trade efficiently as long as nobody outside the deal is affected."
      },
      {
       "id": "o2",
@@ -67,72 +97,126 @@
      },
      {
       "id": "o3",
-      "text": "Prices never change"
+      "text": "Prices never change once the market has settled at equilibrium",
+      "correct": false,
+      "feedback": "Prices move constantly in a working market, and that movement is how it clears. Efficiency is about whether the price reflects the full cost, not whether it holds still."
      },
      {
       "id": "o4",
-      "text": "Information is costly"
+      "text": "Information is costly, so buyers must pay to learn what they buy",
+      "correct": false,
+      "feedback": "Costly information is one of the things that breaks efficiency — asymmetric information is a named source of market failure — not something efficiency requires."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Break that assumption and third-party effects create inefficiency.",
-    "steps": []
+    "summary": "Break that assumption and third-party effects make the equilibrium inefficient.",
+    "steps": [
+     {
+      "t": "Look at the market diagram you have drawn since Module 2 and count the parties on it. There are two."
+     },
+     {
+      "t": "Demand records what the buyer is willing to pay. Supply records what the seller has to be paid. Nobody else appears in either curve."
+     },
+     {
+      "t": "That is the quiet assumption: only the buyer and the seller are affected by the transaction. Grant it, and the crossing point maximises total surplus."
+     },
+     {
+      "t": "Break it — someone outside the trade bears a cost or gets a benefit — and the two curves no longer contain everything that matters. That is an externality, and the equilibrium is no longer efficient."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Go back to the market diagram. Count how many people the two curves actually describe.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Demand records the buyer's willingness to pay; supply records the seller's cost. If those two curves hold everything relevant, the crossing point is efficient.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The assumption you want is the one whose failure produces an externality. The other three options describe conditions about firms, about prices, and about information.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q294"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.def.q295",
    "v": 2,
    "skill": "m11.def",
    "unit": "failure",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "An externality is:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "A cost paid by the seller"
+      "text": "A cost the seller pays and then passes along to the buyer in the price",
+      "correct": false,
+      "feedback": "A cost inside the price is a private cost — the seller pays it and the market already counts it. An externality is precisely the cost that never reaches anyone's price."
      },
      {
       "id": "o2",
+      "text": "Government adding a tax on top of the market price of a good",
+      "correct": false,
+      "feedback": "A corrective tax is one remedy for an externality, not the externality itself. Confusing the fix with the problem makes the tax impossible to explain."
+     },
+     {
+      "id": "o3",
       "text": "The effect of a market exchange on a third party outside the exchange",
       "correct": true
      },
      {
-      "id": "o3",
-      "text": "A tax"
-     },
-     {
       "id": "o4",
-      "text": "A type of subsidy"
+      "text": "Money paid to producers so they can charge buyers a lower price",
+      "correct": false,
+      "feedback": "That is a subsidy, the standard remedy for a positive externality. Again, the response rather than the spillover."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Also called a spillover.",
-    "steps": []
+    "summary": "An externality — the course also calls it a spillover — lands on someone who is not party to the trade.",
+    "steps": [
+     {
+      "t": "Name the parties to a trade: the buyer and the seller. Both agreed to it, and both are counted in the price."
+     },
+     {
+      "t": "An externality is the effect that lands on somebody else — a third party who never agreed to anything."
+     },
+     {
+      "t": "It runs in both directions. A cost on a third party is a negative externality; a benefit is a positive one."
+     },
+     {
+      "t": "The course's other name for it, spillover, is the more literal word: the effect spills past the two people in the deal."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "The word to focus on is \"external\". External to what?",
+     "reveals": "orient"
+    },
+    {
+     "t": "A trade has two parties. Anything the trade does to a person who is not one of those two is the externality.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options describe government tools and one describes a cost already inside the price. Only one describes an effect landing outside the deal.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q295"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.def.q296",
@@ -146,37 +230,68 @@
     "options": [
      {
       "id": "o1",
-      "text": "Too much"
+      "text": "Too much, because the spillover benefit adds to what buyers will pay",
+      "correct": false,
+      "feedback": "The sign is backwards. Buyers pay only for the benefit they capture themselves, so demand sits below the true social benefit and the market stops short."
      },
      {
       "id": "o2",
-      "text": "Too little",
-      "correct": true
+      "text": "The efficient amount, because costs and benefits still balance at the margin",
+      "correct": false,
+      "feedback": "They balance for the buyer and the seller only. The third party's benefit appears in neither curve, so the private balance point is not the social one."
      },
      {
       "id": "o3",
-      "text": "Exactly the right amount"
+      "text": "Nothing at all, because no firm can charge for a benefit that spills out",
+      "correct": false,
+      "feedback": "Underproduction is not zero production. Education and vaccination are both supplied privately — just in smaller quantities than would be efficient."
      },
      {
       "id": "o4",
-      "text": "Nothing at all"
+      "text": "Too little, because buyers pay only for the benefit they get themselves",
+      "correct": true
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Education is the standard example.",
-    "steps": []
+    "summary": "Positive externality: the market underproduces. Education is the course's standard example.",
+    "steps": [
+     {
+      "t": "With a positive externality part of the benefit goes to someone outside the trade — your neighbours gain from your education, your vaccination protects people you never meet."
+     },
+     {
+      "t": "The buyer decides how much to buy on the basis of the benefit they personally capture. That, and only that, is what the demand curve records."
+     },
+     {
+      "t": "So demand sits below the true social benefit, and the market stops at a quantity where further units would still be worth making."
+     },
+     {
+      "t": "The result is too little. The course's remedy is a subsidy, which mirrors the corrective tax used on the negative side."
+     },
+     {
+      "t": "One exception to memorise: technology spillovers are handled by patents, not subsidies, because the spillover is too hard to measure."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Ask who pays and who benefits. If part of the benefit goes to a stranger, does the buyer take that part into account when deciding how much to buy?",
+     "reveals": "orient"
+    },
+    {
+     "t": "The demand curve records only the benefit the buyer personally captures. A spillover benefit is not in it.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Demand built from private benefit lies below demand built from social benefit. Put both against the same supply curve and compare where each one crosses.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q296"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.def.q297",
@@ -190,125 +305,212 @@
     "options": [
      {
       "id": "o1",
-      "text": "Too little"
-     },
-     {
-      "id": "o2",
-      "text": "Too much",
+      "text": "Too much, because the price leaves out the cost borne by other people",
       "correct": true
      },
      {
+      "id": "o2",
+      "text": "Too little, because pollution controls raise the firm's cost of producing",
+      "correct": false,
+      "feedback": "That describes a firm already paying for its pollution — which is what a corrective tax makes it do. Before the tax nobody owns the air, so nothing raises the firm's cost."
+     },
+     {
       "id": "o3",
-      "text": "The efficient amount"
+      "text": "The efficient amount, because harmed parties can sue for their damages",
+      "correct": false,
+      "feedback": "Lawsuits are one way of supplying the missing property right. The market failure is defined for the case where no such correction exists, and there the market overshoots."
      },
      {
       "id": "o4",
-      "text": "A random amount"
+      "text": "A random amount, because pollution levels cannot be predicted in advance",
+      "correct": false,
+      "feedback": "The overshoot is systematic, not random. Private cost sits below social cost at every quantity, so the market quantity is above the efficient one every time."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Pollution is the standard example.",
-    "steps": []
+    "summary": "Negative externality: the market overproduces. Pollution is the course's standard example.",
+    "steps": [
+     {
+      "t": "A negative externality puts part of the cost on a third party. The steel mill's neighbours breathe the dirty air."
+     },
+     {
+      "t": "The firm's supply curve is built from the costs the firm actually pays. The external cost is missing from it."
+     },
+     {
+      "t": "So supply sits below the true social cost curve, and where it crosses demand is not where social cost crosses demand."
+     },
+     {
+      "t": "The result is too much. The remedy is a corrective tax equal to the external cost per unit."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Somebody is bearing a cost that never appears on the firm's books. Does that make the good look cheaper or dearer than it really is?",
+     "reveals": "orient"
+    },
+    {
+     "t": "Supply is built from the costs the firm pays. A cost that lands on a third party is not in it, so private cost sits below social cost.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Put two supply curves on one diagram: one from private cost only, one from the full social cost. The market trades on the lower of the two.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q297"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.def.q298",
    "v": 2,
    "skill": "m11.def",
    "unit": "failure",
-   "difficulty": 3,
+   "difficulty": 2,
    "type": "choice",
    "prompt": "The root cause of both positive and negative externalities is that:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "Firms are greedy"
+      "text": "Firms are greedy and will cut any corner that raises their profit",
+      "correct": false,
+      "feedback": "Greed cannot be the root cause, because the same mechanism produces positive externalities too — nobody calls a vaccinated person greedy. What both cases share is a price that misstates the truth."
      },
      {
       "id": "o2",
-      "text": "Producers and consumers receive the wrong signals",
+      "text": "Producers and consumers receive the wrong signals from prices",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Government intervenes"
+      "text": "Government intervenes in markets that would otherwise be efficient",
+      "correct": false,
+      "feedback": "Intervention is the response to a market failure, not its cause. The externality exists before any government touches the market."
      },
      {
       "id": "o4",
-      "text": "Demand is inelastic"
+      "text": "Demand is inelastic, so quantity barely responds when the price moves",
+      "correct": false,
+      "feedback": "Elasticity governs how far quantity moves, not whether the price is telling the truth. An externality distorts the market at every elasticity."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Prices fail to reflect the full costs or benefits.",
-    "steps": []
+    "summary": "Prices fail to reflect the full costs or benefits, so the signal reaching decision-makers is wrong.",
+    "steps": [
+     {
+      "t": "A price is a signal. It tells a producer what a unit costs to make and tells a consumer what a unit is worth."
+     },
+     {
+      "t": "With a negative externality the price understates the true cost, so the signal says \"make more of this\" when society wants less."
+     },
+     {
+      "t": "With a positive externality the price understates the true benefit, so the signal says \"buy less of this\" when society wants more."
+     },
+     {
+      "t": "Same defect, opposite directions: producers and consumers receive the wrong signals because prices fail to reflect the full costs or benefits."
+     },
+     {
+      "t": "That is also why every remedy in the module works on the signal. A tax adds the missing cost, a subsidy adds the missing benefit, a patent hands the inventor the missing revenue."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Whatever the answer is, it has to cover both cases at once — pollution and education. Anything that fits only one of them is wrong.",
+     "reveals": "orient"
+    },
+    {
+     "t": "In a working market the price carries all the information a decision-maker needs. Ask what happens to that information when part of the cost or benefit lands on someone else.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options name a motive, a policy, and a property of a curve. None of those flips sign between the positive and the negative case; the answer has to.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q298"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.def.q299",
    "v": 2,
    "skill": "m11.def",
    "unit": "failure",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "The four sources of market failure named in the course are:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "Taxes, subsidies, tariffs, quotas"
+      "text": "Taxes, subsidies, tariffs and quotas — the government's tools for markets",
+      "correct": false,
+      "feedback": "Those are policy instruments, and several of them are remedies for market failure rather than sources of it. A tax on pollution is the fix, not the flaw."
      },
      {
       "id": "o2",
-      "text": "Externalities, public goods, asymmetric information, free rider problem",
-      "correct": true
+      "text": "Monopoly, oligopoly, cartels and collusion — the ways competition breaks down",
+      "correct": false,
+      "feedback": "Market power is a real efficiency problem and you met it in Modules 9 and 10, but it is not on this module's list of four."
      },
      {
       "id": "o3",
-      "text": "Monopoly, oligopoly, cartels, collusion"
+      "text": "Externalities, public goods, asymmetric information, the free rider problem",
+      "correct": true
      },
      {
       "id": "o4",
-      "text": "Inflation, unemployment, recession, debt"
+      "text": "Inflation, unemployment, recession and debt — the macroeconomic problems",
+      "correct": false,
+      "feedback": "Those are macroeconomic outcomes. This course works one market and one firm at a time."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Externalities are the one developed most fully in the submitted material.",
-    "steps": []
+    "summary": "Externalities, public goods, asymmetric information, the free rider problem — and externalities is the one the submitted material develops most fully.",
+    "steps": [
+     {
+      "t": "The course names four sources of market failure: externalities, public goods, asymmetric information, and the free rider problem."
+     },
+     {
+      "t": "They overlap. A public good fails because non-payers cannot be excluded, and that is exactly what makes free riding possible. The course lists them separately anyway."
+     },
+     {
+      "t": "Externalities is the one the reading develops in depth — the steel mill, driving, the corrective tax — so expect most questions to land there."
+     },
+     {
+      "t": "Nothing on the list is a policy. Taxes, subsidies and patents are remedies, and they belong on the other side of the ledger."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "A source of market failure is a reason the market goes wrong on its own. Not a government action, and not an economy-wide problem.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The reading names four, and you have already studied one of them in detail — the one about spillovers onto third parties.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Eliminate first. One list is government policy tools, one is the market structures from Modules 9 and 10, and one is macroeconomics.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q299"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.neg.q300",
@@ -322,37 +524,68 @@
     "options": [
      {
       "id": "o1",
-      "text": "Steel is overpriced"
+      "text": "Steel is overpriced, so buyers pay more than the metal is worth",
+      "correct": false,
+      "feedback": "The mill's problem is the opposite. Steel is underpriced: the price leaves out the cost of the dirty air, so it sits below the true cost of making steel."
      },
      {
       "id": "o2",
-      "text": "No one owns the air, so the firm does not pay for using it",
-      "correct": true
+      "text": "Workers are underpaid, so labour costs the firm less than it should",
+      "correct": false,
+      "feedback": "The mill does pay for labour, at the going wage. The reading's point is that labour, capital, energy and raw materials all get paid for — air does not."
      },
      {
       "id": "o3",
-      "text": "Workers are underpaid"
+      "text": "Demand for steel is too high, so output runs past what is needed",
+      "correct": false,
+      "feedback": "Demand is not the defect. Even at modest demand the mill overproduces, because the cost it faces is below the cost society bears at every quantity."
      },
      {
       "id": "o4",
-      "text": "Demand is too high"
+      "text": "No one owns the air, so the firm never pays a bill for using it",
+      "correct": true
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Unlike labor, capital, energy and raw materials, which the firm does pay for.",
-    "steps": []
+    "summary": "Unlike labour, capital, energy and raw materials, the air arrives with no bill attached.",
+    "steps": [
+     {
+      "t": "List what the mill buys: labour, capital, energy, raw materials. Each has an owner who sends a bill, so each shows up as a private cost."
+     },
+     {
+      "t": "The mill also uses the air — it takes in clean air and returns dirty air. Nobody owns the air, so nobody sends a bill."
+     },
+     {
+      "t": "The unpaid use is still a real cost. It lands on the neighbours as disease, property damage and falling property values."
+     },
+     {
+      "t": "Because that cost is avoided, private cost is below social cost, and the mill's supply curve sits below the true social cost curve."
+     },
+     {
+      "t": "The missing bill is the whole mechanism. Almost every failure in this module is a missing property right: nobody owns the air, the fish, or the road."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "The mill pays for four inputs and uses a fifth one for nothing. Which input is the fifth?",
+     "reveals": "orient"
+    },
+    {
+     "t": "A firm's supply curve is built from the costs it gets billed for. Anything it uses without being billed is missing from that curve.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask who owns the thing the mill is using up. If the answer is \"nobody\", work out what that does to the mill's costs.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q300"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.neg.q301",
@@ -366,81 +599,140 @@
     "options": [
      {
       "id": "o1",
-      "text": "Higher than the true costs to society"
-     },
-     {
-      "id": "o2",
-      "text": "Lower than the true costs to society",
+      "text": "Lower than the true cost to society, by the size of the external cost",
       "correct": true
      },
      {
+      "id": "o2",
+      "text": "Higher than the true cost to society, because the firm pays for cleanup",
+      "correct": false,
+      "feedback": "That would be true of a firm already paying for the damage, which is what a corrective tax makes it do. Before the tax the firm avoids the cost, so its costs are too low."
+     },
+     {
       "id": "o3",
-      "text": "Equal to social costs"
+      "text": "Equal to the true cost to society, since every cost is paid by somebody",
+      "correct": false,
+      "feedback": "Somebody does bear it, but not the firm. Social cost equals private plus external, and the external part is carried by the neighbours."
      },
      {
       "id": "o4",
-      "text": "Impossible to measure"
+      "text": "Impossible to compare, because pollution damage carries no dollar value",
+      "correct": false,
+      "feedback": "Hard to measure is not the same as impossible to compare. The stated weakness of the pollution tax is that the external cost has to be estimated — estimated, not abandoned."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Which is why its supply curve sits below the true social cost curve.",
-    "steps": []
+    "summary": "Social cost = private + external, so private cost sits below social cost — which is why the supply curve sits below the social cost curve.",
+    "steps": [
+     {
+      "t": "Write down the identity this module gives you: social cost = private cost + external cost."
+     },
+     {
+      "t": "The external cost of the mill is positive: disease, property damage, falling property values."
+     },
+     {
+      "t": "Rearrange. Private cost = social cost minus something positive."
+     },
+     {
+      "t": "On the diagram the firm's supply curve is built from private cost, so it lies below the social cost curve, and the vertical gap between the two is the external cost per unit."
+     },
+     {
+      "t": "Facing the lower curve, the mill keeps producing past the point where a unit's true cost exceeds what it is worth to a buyer."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "There is a three-part identity in this module linking private, external and social cost. Write it down before you choose.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Social cost = private cost + external cost. The external term is positive whenever a third party is harmed.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Rearrange the identity so private cost is alone on one side, then read off which of the two quantities is the bigger one.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q301"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.neg.q302",
    "v": 2,
    "skill": "m11.neg",
    "unit": "failure",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "Neighbors of the steel mill suffer disease, property damage and:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "Higher wages"
+      "text": "Higher wages, since the mill competes for local workers",
+      "correct": false,
+      "feedback": "Wages are a private cost the mill pays, and the workers are inside the transaction. The externality falls on people who neither work at the mill nor buy its steel."
      },
      {
       "id": "o2",
-      "text": "Falling property values, meaning a loss of wealth",
+      "text": "Falling property values, which is a real loss of wealth",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Lower taxes"
+      "text": "Lower property taxes, since assessed house values drop",
+      "correct": false,
+      "feedback": "The assessment does fall, but a smaller tax bill is a side effect of losing wealth, not a cost of the mill. The reading names the loss itself: property values fall."
      },
      {
       "id": "o4",
-      "text": "Better air quality"
+      "text": "Better air quality, once the mill fits a taller smokestack",
+      "correct": false,
+      "feedback": "A taller stack moves the pollution, it does not price it. The reading lists what the neighbours lose, and cleaner air is not on that list."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Real costs borne by people outside the transaction.",
-    "steps": []
+    "summary": "A house worth less is money the owner no longer has — a real cost borne outside the transaction.",
+    "steps": [
+     {
+      "t": "Identify the third parties: the people living near the mill. They neither buy steel nor sell it."
+     },
+     {
+      "t": "The reading names three harms they bear — disease, property damage, and falling property values."
+     },
+     {
+      "t": "The third is easy to overlook because no cash changes hands. It is still a real loss of wealth."
+     },
+     {
+      "t": "All three are external costs: real, borne outside the transaction, and absent from the mill's supply curve."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Ask what the mill's neighbours own that could lose value even though nobody makes them write a cheque.",
+     "reveals": "orient"
+    },
+    {
+     "t": "An external cost is any real loss falling on someone outside the trade. It does not have to arrive as a payment.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options describe something the neighbours gain. Only one describes something they lose.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q302"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.neg.q303",
@@ -454,37 +746,65 @@
     "options": [
      {
       "id": "o1",
-      "text": "Smog and congestion"
+      "text": "Smog and congestion — the dirty air and delay other people face",
+      "correct": false,
+      "feedback": "Smog and congestion are the textbook external costs of driving: you cause them, other people absorb them. A private cost is one that arrives as your own bill."
      },
      {
       "id": "o2",
-      "text": "Purchase, maintenance, insurance and fuel",
-      "correct": true
+      "text": "Highway wear — the road repairs funded out of public budgets",
+      "correct": false,
+      "feedback": "Nobody bills you for the wear your car puts on the road. That cost is spread across taxpayers, which makes it external."
      },
      {
       "id": "o3",
-      "text": "Highway wear"
+      "text": "Purchase, maintenance, insurance and fuel — the bills you pay",
+      "correct": true
      },
      {
       "id": "o4",
-      "text": "Climate effects"
+      "text": "Climate effects — the warming borne by everyone, everywhere",
+      "correct": false,
+      "feedback": "Climate effects land on people who never rode in your car. That is as external as a cost gets."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "The others are external costs, borne by third parties.",
-    "steps": []
+    "summary": "Private costs arrive as bills in the driver's name; the rest of the list is borne by third parties.",
+    "steps": [
+     {
+      "t": "Ask one question of every cost on the list: does it arrive as a bill addressed to me?"
+     },
+     {
+      "t": "Purchase price, maintenance, insurance, fuel — all four are bills to the driver. Those are the private costs."
+     },
+     {
+      "t": "Smog and emissions, congestion, highway wear, climate effects — none of those is a bill to the driver. Those are the external costs."
+     },
+     {
+      "t": "The social cost of driving is the two lists added together, which is why the private decision to take a trip overstates how worthwhile the trip is."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Private versus external is a question about who pays, not about how large the cost is.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A private cost is one the transacting party actually pays. An external cost is one a third party bears.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Read each option and ask whether a bill for it ever reaches the driver's mailbox.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q303"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.neg.q304",
@@ -498,81 +818,137 @@
     "options": [
      {
       "id": "o1",
-      "text": "Your insurance premium"
+      "text": "The insurance premium billed to you every month",
+      "correct": false,
+      "feedback": "Insurance is a bill in your name, so it is private. External costs are the ones you impose without paying for them."
      },
      {
       "id": "o2",
-      "text": "Your fuel bill"
+      "text": "Fuel, paid for at the pump on every single trip you take",
+      "correct": false,
+      "feedback": "You pay for the fuel, so the fuel is private. The emissions that fuel produces are the external part, and nobody charges you for those."
      },
      {
       "id": "o3",
-      "text": "Congestion and highway wear",
-      "correct": true
+      "text": "The car payment you owe your lender each month",
+      "correct": false,
+      "feedback": "A car payment is the clearest private cost there is: a contract you signed to pay a specific lender a specific amount."
      },
      {
       "id": "o4",
-      "text": "Your car payment"
+      "text": "Congestion and highway wear, borne by other road users",
+      "correct": true
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Along with smog, emissions and climate effects.",
-    "steps": []
+    "summary": "Congestion, highway wear, smog, emissions and climate effects are all borne by people other than the driver.",
+    "steps": [
+     {
+      "t": "Sort the costs of driving into two columns by who pays them."
+     },
+     {
+      "t": "Private: purchase, maintenance, insurance, fuel. Every one of them a bill in the driver's name."
+     },
+     {
+      "t": "External: smog and emissions, congestion, highway wear, climate effects. Every one of them absorbed by somebody else."
+     },
+     {
+      "t": "Congestion is the sharpest case. Adding your car to a full road makes everyone else's trip slower, and none of that appears in what the trip costs you."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Three of these are things you write a cheque for. One is something other people absorb.",
+     "reveals": "orient"
+    },
+    {
+     "t": "External cost = borne by a third party, avoided by the person causing it.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Look for the option where the person harmed is not the person driving.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q304"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.neg.q305",
    "v": 2,
    "skill": "m11.neg",
    "unit": "failure",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "Everyday examples of negative externalities given in the reading include:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "Grocery shopping and commuting"
-     },
-     {
-      "id": "o2",
       "text": "A loud stereo at 2am, a barking dog, a 7am leaf blower",
       "correct": true
      },
      {
+      "id": "o2",
+      "text": "Grocery shopping, cooking dinner, and doing the laundry",
+      "correct": false,
+      "feedback": "Those are ordinary consumption. Nothing about them lands on a neighbour who did not choose it, so there is no third party to speak of."
+     },
+     {
       "id": "o3",
-      "text": "Paying taxes"
+      "text": "Paying your taxes on time and filing the correct forms",
+      "correct": false,
+      "feedback": "A tax is a transfer to government, set by law and known in advance. An externality is an effect on a third party who never agreed to anything."
      },
      {
       "id": "o4",
-      "text": "Buying insurance"
+      "text": "Buying insurance against risks you could not absorb",
+      "correct": false,
+      "feedback": "Insurance moves risk between two contracting parties. That is a market for risk, not a spillover onto bystanders."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Small-scale versions of the same third-party problem.",
-    "steps": []
+    "summary": "Small-scale versions of the same third-party problem the steel mill shows at industrial scale.",
+    "steps": [
+     {
+      "t": "The test for a negative externality is the same at every scale: does the activity impose a cost on someone outside the transaction?"
+     },
+     {
+      "t": "A loud stereo at 2am, a barking dog, a 7am leaf blower — each puts noise on neighbours who neither consented nor were paid."
+     },
+     {
+      "t": "The reading uses them to show the steel mill is not an industrial special case. Private benefit to you, cost to a bystander, no price attached to the difference."
+     },
+     {
+      "t": "The missing property right shows up here too. Nobody owns the quiet, so nobody bills you for using it up."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "You are looking for activities where a bystander gets something they never asked for.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Negative externality: your activity, somebody else's cost, no payment passing between you.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options describe transactions that stay between the parties involved. One describes things a neighbour has to put up with.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q305"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.neg.q306",
@@ -586,37 +962,72 @@
     "options": [
      {
       "id": "o1",
-      "text": "Below the efficient quantity"
+      "text": "Below the efficient quantity, because pollution deters some buyers",
+      "correct": false,
+      "feedback": "That reverses the sign. Underproduction is the positive-externality result. A negative externality makes the good look cheap, and cheap goods get overbought."
      },
      {
       "id": "o2",
-      "text": "Above the efficient quantity",
+      "text": "Above the efficient quantity, because the cost signal is too low",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "Equal to the efficient quantity"
+      "text": "Equal to the efficient quantity, because the two curves still cross",
+      "correct": false,
+      "feedback": "They do cross, and the market clears there. But it clears on a supply curve built from private cost alone, so the crossing point is not the efficient one."
      },
      {
       "id": "o4",
-      "text": "Zero"
+      "text": "Zero, because nobody would buy a good that harms other people",
+      "correct": false,
+      "feedback": "Overproduction means too much relative to the efficient quantity, and the efficient quantity of a polluting good is rarely zero. The tax lowers output; it does not ban the good."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Because the cost signal is too low, the market overproduces.",
-    "steps": []
+    "summary": "The firm trades on the lower supply curve, so the market lands to the right of the efficient quantity.",
+    "steps": [
+     {
+      "t": "Draw demand and two supply curves. S_private is built from the costs the firm pays; S_social adds the external cost, so it sits above S_private."
+     },
+     {
+      "t": "The market lands where demand crosses S_private, because that is the curve the firm actually faces."
+     },
+     {
+      "t": "The efficient point is where demand crosses S_social, because that curve counts every cost that the extra unit imposes."
+     },
+     {
+      "t": "S_private is the lower curve, so its crossing point lies further right. The market quantity is above the efficient quantity."
+     },
+     {
+      "t": "The units in between are units whose true cost exceeds what a buyer will pay. That is the deadweight loss of the externality, and the corrective tax erases it."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Two quantities are in play: the one the market picks and the one that would be efficient. You need their order, not their values.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The firm supplies off private cost. The efficient point uses social cost = private + external, which is the higher of the two curves.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Put both supply curves on one diagram against the same downward-sloping demand curve, with S_private below S_social.",
+     "reveals": "setup"
+    },
+    {
+     "t": "The market trades on the lower curve. Compare where a lower curve meets demand against where a higher one meets the same demand.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q306"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.rem.q307",
@@ -630,125 +1041,216 @@
     "options": [
      {
       "id": "o1",
-      "text": "Banning the activity"
+      "text": "Banning the activity outright, so the harm stops at its source",
+      "correct": false,
+      "feedback": "A ban is regulation, the module's other remedy, and a blunt one — it also stops the units whose value exceeds their true cost. The tax moves output toward the efficient level instead of to zero."
      },
      {
       "id": "o2",
-      "text": "Estimating the external cost and taxing the firm that amount, forcing it to internalize the cost",
-      "correct": true
+      "text": "Subsidizing the cleanup, so that the firm gets paid for removing what it emits",
+      "correct": false,
+      "feedback": "Paying a firm to clean up leaves the price of its output too low, so it still sells too many units. The tax works by raising the cost the firm faces, not by handing it money."
      },
      {
       "id": "o3",
-      "text": "Subsidizing cleanup"
+      "text": "Taxing the firm by the estimated external cost, forcing it to internalize",
+      "correct": true
      },
      {
       "id": "o4",
-      "text": "Setting a price ceiling"
+      "text": "Capping the price of the good, so less of it is worth producing",
+      "correct": false,
+      "feedback": "A price ceiling is a Module 6 tool aimed at a different problem, and here it makes things worse: a lower price draws more consumption of a good that is already overproduced."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "It is also called a corrective tax.",
-    "steps": []
+    "summary": "The corrective tax sets the cost the firm faces equal to the cost society bears.",
+    "steps": [
+     {
+      "t": "Start from the defect: private cost sits below social cost by the external cost per unit."
+     },
+     {
+      "t": "Estimate that external cost per unit. That number is the tax rate."
+     },
+     {
+      "t": "Charging it shifts the firm's supply curve up by exactly that amount — the parallel tax shift from Module 3 — landing S_private on top of S_social."
+     },
+     {
+      "t": "The firm still maximises its own profit. It now does so facing the true cost, so it chooses the efficient quantity on its own. The cost has been internalized."
+     },
+     {
+      "t": "Note what the tax does not do. It does not ban steel. It makes the mill pay the true price of steel and then lets the mill decide."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "The tax is not there to punish the firm or to raise money. It is there to fix one specific number the firm sees when it decides how much to make.",
+     "reveals": "orient"
+    },
+    {
+     "t": "To internalize a cost is to make the firm bear a cost it was pushing onto others. Ask which policy does that directly.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The vertical gap between S_private and S_social is the external cost per unit. Suppose the tax is set to exactly that gap.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Three options ban the activity, hand the firm money, or move the price buyers pay. One changes the firm's own cost by the amount it had been avoiding.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q307"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.rem.q308",
    "v": 2,
    "skill": "m11.rem",
    "unit": "failure",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
-   "prompt": "The weakness of the pollution tax approach is that it:",
+   "prompt": "What is the weakness of the pollution tax approach?",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "Is illegal"
+      "text": "Taxing a firm for indirect harm is not legally permitted",
+      "correct": false,
+      "feedback": "Corrective taxes are ordinary policy — fuel duties exist. The difficulty is practical rather than legal: nobody hands you the external cost figure."
      },
      {
       "id": "o2",
-      "text": "Requires knowing the exact size of the external cost",
-      "correct": true
+      "text": "Any tax at all drives the firm's output all the way to zero",
+      "correct": false,
+      "feedback": "The tax raises cost per unit; it does not confiscate the business. Output falls to the efficient quantity, which is lower than the market quantity but still positive."
      },
      {
       "id": "o3",
-      "text": "Always reduces output to zero"
+      "text": "A corrective tax raises no revenue for the government to use",
+      "correct": false,
+      "feedback": "It raises plenty. Revenue is a by-product, though — the point of the tax is the change in quantity, and getting the rate right is what makes that happen."
      },
      {
       "id": "o4",
-      "text": "Cannot raise revenue"
+      "text": "The regulator has to know the exact size of the external cost",
+      "correct": true
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "Getting the number right is the hard part.",
-    "steps": []
+    "summary": "Getting the number right is the hard part, and the whole method depends on it.",
+    "steps": [
+     {
+      "t": "The tax lands S_private exactly on S_social only if the rate equals the external cost per unit."
+     },
+     {
+      "t": "Set it too low and the firm still overproduces. Set it too high and output falls below the efficient quantity."
+     },
+     {
+      "t": "So the method depends on measuring a cost nobody was ever billed for: the dollar value of disease, property damage and lost property value."
+     },
+     {
+      "t": "That is the weakness — an estimation problem, not a legal or a revenue one. Regulation has a matching weakness: the regulator must know the best available technology for every industry."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Ask what number a policy maker has to produce before the tax can be written into law at all.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The tax works only when it equals the external cost per unit. Anything else leaves supply short of, or past, the social cost curve.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options claim the tax is unlawful, ruinous, or pointless. One points at a quantity that has to be measured before the rate can even be set.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q308"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.rem.q309",
    "v": 2,
    "skill": "m11.rem",
    "unit": "failure",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "The weakness of the regulation approach is that:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "It raises taxes"
-     },
-     {
-      "id": "o2",
-      "text": "The regulator must know the best available technology for every industry",
+      "text": "The regulator must know the best technology for every industry",
       "correct": true
      },
      {
+      "id": "o2",
+      "text": "It raises taxes on households to pay for the inspections",
+      "correct": false,
+      "feedback": "Enforcement costs money, but that is not the weakness the source names, and inspections can be funded any number of ways. The binding problem is informational."
+     },
+     {
       "id": "o3",
-      "text": "It is never enforceable"
+      "text": "No regulation can be enforced once a firm gets large enough",
+      "correct": false,
+      "feedback": "Large firms are regulated all the time. The difficulty is writing the right rule, not compelling obedience to it."
      },
      {
       "id": "o4",
-      "text": "Firms ignore it"
+      "text": "Firms ignore any rule that cuts into their profit margins",
+      "correct": false,
+      "feedback": "If firms could ignore rules at will, no regulation would ever work. The objection here is sharper: even a fully obeyed mandate is only as good as the regulator's technical knowledge."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "An enormous informational burden across the whole economy.",
-    "steps": []
+    "summary": "An enormous informational burden, industry by industry, across the whole economy.",
+    "steps": [
+     {
+      "t": "Regulation here means prohibiting the activity outright, or mandating a specific abatement technology."
+     },
+     {
+      "t": "To mandate a technology, somebody has to know which technology is best — for steel, for cement, for shipping, for every industry covered."
+     },
+     {
+      "t": "That is an enormous informational burden, and it mirrors the tax's weakness. The tax needs one number per externality; regulation needs a technical judgment per industry."
+     },
+     {
+      "t": "It also freezes at that judgment. A firm that meets the mandate has no reason to do better, which is the second reason most economists prefer the tax."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Both remedies in this module fail for the same kind of reason. The tax needs a number nobody has; ask what regulation needs.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Regulation works by mandating a specific abatement technology. Somebody has to choose that technology.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options blame money, enforceability, or how firms behave. One blames what the regulator would have to know.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "extension",
     "legacy": "Q309"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "beyond": true
   },
   {
@@ -756,44 +1258,79 @@
    "v": 2,
    "skill": "m11.rem",
    "unit": "failure",
-   "difficulty": 2,
+   "difficulty": 3,
    "type": "choice",
-   "prompt": "Most economists prefer the pollution tax because:",
+   "prompt": "Most economists prefer the corrective tax to a technology mandate. Why?",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "It is easier to pass politically"
+      "text": "A tax is easier to pass politically than a mandate on an industry",
+      "correct": false,
+      "feedback": "Politically the tax is usually the harder sell — the word \"tax\" is in it. Economists prefer it on efficiency grounds, not on ease of passage."
      },
      {
       "id": "o2",
-      "text": "It moves society toward efficient output and gives firms an ongoing incentive to innovate",
+      "text": "Output moves toward the efficient level, and cleaner methods keep paying",
       "correct": true
      },
      {
       "id": "o3",
-      "text": "It raises more revenue"
+      "text": "Tax revenue is larger than what regulation collects in penalties",
+      "correct": false,
+      "feedback": "Revenue is a by-product. A tax set to raise money and a tax set to correct an externality are different taxes, and only the second one is the remedy here."
      },
      {
       "id": "o4",
-      "text": "It eliminates pollution entirely"
+      "text": "Pollution is eliminated entirely, rather than merely being reduced",
+      "correct": false,
+      "feedback": "Neither remedy eliminates pollution, and the efficient quantity of pollution is not zero. The tax makes the firm pay the true cost of the harm and then lets it choose how much steel is still worth making."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "A fixed technology mandate gives no reason to improve beyond the mandate.",
-    "steps": []
+    "summary": "Two reasons: the tax reaches the efficient output, and it keeps paying firms to get cleaner. A mandate does neither past the line it draws.",
+    "steps": [
+     {
+      "t": "The source gives two reasons, and a complete answer needs both."
+     },
+     {
+      "t": "First, efficiency. A tax equal to the external cost lands the firm's supply curve on the social cost curve, so the firm's own profit-maximising choice becomes the efficient quantity. A mandate fixes equipment, not a quantity, so nothing steers it to that point."
+     },
+     {
+      "t": "Second, incentives over time. Under a tax, every unit of pollution avoided is a dollar of tax saved, so the firm keeps hunting for cleaner methods."
+     },
+     {
+      "t": "Under a mandate the firm installs the required equipment and stops. Beating the rule earns it nothing."
+     },
+     {
+      "t": "The weaknesses line up the same way. The tax needs one number estimated per externality; the mandate needs the regulator to know the best available technology for every industry, and to keep knowing it as technology changes."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "The source gives two reasons, not one. A complete answer says something about where output ends up and something about what the firm does next year.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A tax equal to the external cost makes the firm face society's cost and then choose for itself. A mandate specifies a technology and stops there.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask what a firm gains by cutting pollution below the required level under each policy. Under one it saves tax; under the other it saves nothing.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Three options are about politics, revenue, and wiping out pollution altogether. One is about efficiency together with an incentive that keeps working.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "extension",
     "legacy": "Q310"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "beyond": true
   },
   {
@@ -803,86 +1340,145 @@
    "unit": "failure",
    "difficulty": 1,
    "type": "choice",
-   "prompt": "To \"internalize\" a cost means:",
+   "prompt": "In this module, internalizing a cost means:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "To hide it"
+      "text": "Hiding a cost inside the price so buyers do not notice it",
+      "correct": false,
+      "feedback": "Nothing is hidden. A corrective tax makes the cost more visible, not less: it puts a number on harm that previously had no price at all."
      },
      {
       "id": "o2",
-      "text": "To make the firm bear a cost it was previously pushing onto others",
-      "correct": true
+      "text": "Moving production abroad, where the rules on firms are looser",
+      "correct": false,
+      "feedback": "Relocating moves the harm somewhere else and leaves it unpaid. Internalizing means the cost stops being external, not that it changes address."
      },
      {
       "id": "o3",
-      "text": "To move production abroad"
+      "text": "Making the firm bear a cost it was pushing onto other people",
+      "correct": true
      },
      {
       "id": "o4",
-      "text": "To insure against it"
+      "text": "Insuring against a cost instead of paying for it directly",
+      "correct": false,
+      "feedback": "Insurance shifts who writes the cheque after the harm happens. Internalizing changes the cost the firm faces before it decides how much to produce, which is what changes its output."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "That is the goal of a corrective tax.",
-    "steps": []
+    "summary": "That is the entire point of a corrective tax.",
+    "steps": [
+     {
+      "t": "Split the cost of the mill's output in two: the part the firm pays, which is private, and the part the neighbours bear, which is external."
+     },
+     {
+      "t": "To internalize is to move the external part onto the firm's own books."
+     },
+     {
+      "t": "A corrective tax does this directly. The rate equals the external cost, so the firm now pays it."
+     },
+     {
+      "t": "A patent does it on the positive side: it hands the inventor the benefit that was leaking out to imitators, restoring the incentive to invest in R&D."
+     },
+     {
+      "t": "Either way the test is the same. After the remedy, does the decision-maker face the full cost or benefit of the choice?"
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "The prefix does the work. If a cost is external to the firm, what would it mean to make it internal?",
+     "reveals": "orient"
+    },
+    {
+     "t": "External cost = borne by third parties. Internalizing moves it onto the party whose decision caused it.",
+     "reveals": "rule"
+    },
+    {
+     "t": "One option changes who bears the cost at the moment the production decision gets made. The others hide it, relocate it, or insure against it.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q311"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   },
   {
    "id": "m11.info.q312",
    "v": 2,
    "skill": "m11.info",
    "unit": "failure",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "Disclosure theory holds that sellers:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "Always lie"
+      "text": "Always lie once money is on the table in a transaction",
+      "correct": false,
+      "feedback": "Disclosure theory is more optimistic than that: it claims sellers speak up on their own. The interesting result is that even an honest seller cannot be believed, because buyers cannot tell the two types apart."
      },
      {
       "id": "o2",
-      "text": "Voluntarily disclose their superior information",
-      "correct": true
+      "text": "Hold no real information advantage over an attentive buyer",
+      "correct": false,
+      "feedback": "If the seller had no advantage there would be no asymmetric information and nothing to disclose. The topic starts from the seller knowing more."
      },
      {
       "id": "o3",
-      "text": "Have no information advantage"
+      "text": "Are legally required to stay silent about any known defect",
+      "correct": false,
+      "feedback": "It is the opposite arrangement that makes disclosure work: the seller is punished for failing to reveal exchange-relevant information."
      },
      {
       "id": "o4",
-      "text": "Are legally silent"
+      "text": "Voluntarily reveal what they know about what they are selling",
+      "correct": true
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "The problem is that voluntary truthful disclosure is not individually rational.",
-    "steps": []
+    "summary": "The claim is voluntary disclosure. The problem is that truthful disclosure is not individually rational.",
+    "steps": [
+     {
+      "t": "Start from the problem. Under asymmetric information the seller knows more about the good than the buyer does."
+     },
+     {
+      "t": "Disclosure theory is the optimistic response: sellers will voluntarily reveal their superior information, so the gap closes without anyone forcing it."
+     },
+     {
+      "t": "That is the claim on its own terms. Whether a seller has any reason to follow it is a separate question, and the answer turns out to be no."
+     },
+     {
+      "t": "Note the provenance. This comes from the course site, not from the semester notes — the notes' asymmetric-information section covers the definition, Akerlof and the lemons problem, and adverse selection."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Read the name of the theory literally. It is a claim about what sellers do before any law makes them do it.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Asymmetric information means one side knows more. Disclosure theory is the proposal that the informed side hands the information over of its own accord.",
+     "reveals": "rule"
+    },
+    {
+     "t": "One option has sellers speaking up on their own. The others have them lying, having nothing to tell, or being silenced.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "extension",
     "legacy": "Q312"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "beyond": true
   },
   {
@@ -897,37 +1493,72 @@
     "options": [
      {
       "id": "o1",
-      "text": "Buyers do not read disclosures"
-     },
-     {
-      "id": "o2",
-      "text": "It is not individually rational for the seller to disclose truthfully, and buyers know that",
+      "text": "Truthful disclosure is not in the seller's interest, and buyers know it",
       "correct": true
      },
      {
+      "id": "o2",
+      "text": "Buyers do not bother reading the disclosures sellers already give",
+      "correct": false,
+      "feedback": "A buyer who reads every word still gains nothing, because the words are not credible. Attention is not the missing ingredient; a penalty for concealment is."
+     },
+     {
       "id": "o3",
-      "text": "Disclosure is illegal"
+      "text": "Sellers are barred from commenting on the quality of their own goods",
+      "correct": false,
+      "feedback": "Sellers advertise quality constantly. The problem is not that they are prevented from speaking; it is that speaking costs them nothing and therefore proves nothing."
      },
      {
       "id": "o4",
-      "text": "Sellers lack the information"
+      "text": "Sellers do not really know more than buyers about the good",
+      "correct": false,
+      "feedback": "That would dissolve the problem entirely. Asymmetric information starts from the seller knowing more — the used car's owner has driven it and you have not."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "So the disclosure carries no credibility.",
-    "steps": []
+    "summary": "A seller who loses nothing by concealing cannot be believed, even when telling the truth.",
+    "steps": [
+     {
+      "t": "Take the seller's side first. If the good has a defect, revealing it lowers the price and withholding it costs nothing. Truthful disclosure is not individually rational."
+     },
+     {
+      "t": "Now take the buyer's side. The buyer can run that same reasoning."
+     },
+     {
+      "t": "So the buyer discounts every disclosure, honest ones included. A statement that anyone would make regardless of the truth carries no information."
+     },
+     {
+      "t": "That is the failure. Not that disclosure is absent, but that it is worthless: the statement cannot separate a good car from a lemon."
+     },
+     {
+      "t": "The fix follows from the same logic. Disclosure is only perceived as truthful if the seller is punished for failing to reveal exchange-relevant information, because the penalty is what makes silence costly."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Two people are in this problem and the answer needs both. Work out what the seller wants to say, then what the buyer makes of hearing it.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A statement is informative only if someone with something to hide would not make it. If every type of seller would say the same thing, the statement separates nothing.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask what a seller with a defect gains by mentioning it, and what a seller with no defect gains by mentioning that. Then ask what a buyer can infer from either.",
+     "reveals": "setup"
+    },
+    {
+     "t": "One option turns on the incentives of both sides at once. The others blame buyer attention, a legal ban, or a seller with nothing to disclose.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "extension",
     "legacy": "Q313"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "beyond": true
   },
   {
@@ -942,7 +1573,9 @@
     "options": [
      {
       "id": "o1",
-      "text": "Well known"
+      "text": "Well known enough that customers recognize the brand",
+      "correct": false,
+      "feedback": "Reputation makes concealment costly in repeat business, which is close to the right idea — but a familiar name is not a penalty, and the source names the penalty."
      },
      {
       "id": "o2",
@@ -951,28 +1584,57 @@
      },
      {
       "id": "o3",
-      "text": "Government owned"
+      "text": "Government owned, so profit is not the seller's objective",
+      "correct": false,
+      "feedback": "Public ownership changes who takes the profit, not whether concealment carries a cost. A seller with no penalty for hiding a defect still has nothing at stake in the statement."
      },
      {
       "id": "o4",
-      "text": "Highly profitable"
+      "text": "Highly profitable, and so under no pressure to mislead anyone",
+      "correct": false,
+      "feedback": "Profit does not manufacture honesty, and a profitable seller has more to protect, not less. Nothing about profit makes a disclosure verifiable."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "A penalty is what makes the signal credible.",
-    "steps": []
+    "summary": "A penalty for staying quiet is what makes speaking up credible.",
+    "steps": [
+     {
+      "t": "The failure of voluntary disclosure is that the seller loses nothing by staying quiet, so nothing said can be trusted."
+     },
+     {
+      "t": "To make a statement mean something, silence has to cost something."
+     },
+     {
+      "t": "So the condition is a penalty: the seller is punished for failing to reveal exchange-relevant information."
+     },
+     {
+      "t": "Now a seller who says nothing is exposed to the penalty and a seller who discloses is not. The statement finally separates the two types, and the buyer can act on it."
+     },
+     {
+      "t": "It is the same shape as every other remedy in the module — attach a cost to the behaviour that was previously free."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "You already know voluntary disclosure fails on its own. This asks what has to be added to make it work.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A statement is credible only when the alternative — staying quiet — carries a cost the seller would rather avoid.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options describe attributes of the seller: size, ownership, profitability. One describes a consequence attached to concealing.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "extension",
     "legacy": "Q314"
    },
-   "needs": [
-    "hints",
-    "steps"
-   ],
    "beyond": true
   },
   {
@@ -980,44 +1642,75 @@
    "v": 2,
    "skill": "m11.info",
    "unit": "failure",
-   "difficulty": 2,
+   "difficulty": 1,
    "type": "choice",
    "prompt": "George Akerlof won a Nobel Prize for analyzing:",
    "payload": {
     "options": [
      {
       "id": "o1",
-      "text": "Monopoly pricing"
+      "text": "Monopoly pricing, and how restricting quantity raises the price",
+      "correct": false,
+      "feedback": "Monopoly is Module 9, and no Nobel in this course attaches to it. Akerlof's subject was what buyers cannot see, not what a single seller can charge."
      },
      {
       "id": "o2",
-      "text": "Adverse selection in the used car market",
-      "correct": true
+      "text": "Price elasticity, and how substitutes make demand more responsive",
+      "correct": false,
+      "feedback": "Elasticity is Module 5. It measures responsiveness to price, which is not an information problem at all."
      },
      {
       "id": "o3",
-      "text": "Price elasticity"
+      "text": "Adverse selection in the used car market — the lemons problem",
+      "correct": true
      },
      {
       "id": "o4",
-      "text": "Deadweight loss"
+      "text": "Deadweight loss, and how a price ceiling destroys total surplus",
+      "correct": false,
+      "feedback": "Deadweight loss is Module 6, where you computed $8,000 on the hats market. Akerlof's problem is that the trade never happens, not that a policy blocks it."
      }
     ],
     "shuffle": true
    },
    "solution": {
-    "summary": "The classic asymmetric information problem.",
-    "steps": []
+    "summary": "Akerlof, the used car market, and the lemons problem: the classic case of asymmetric information.",
+    "steps": [
+     {
+      "t": "Asymmetric information means one party to a transaction knows more than the other."
+     },
+     {
+      "t": "Akerlof's case: the seller of a used car has driven it and knows whether it is a lemon. The buyer does not."
+     },
+     {
+      "t": "Buyers cannot tell good cars from lemons, so they will only pay an average price. Owners of good cars refuse that price and leave, and the average quality on offer drops."
+     },
+     {
+      "t": "That is adverse selection — the informed party's private knowledge skews who participates in the market and on what terms."
+     },
+     {
+      "t": "The analysis won a Nobel Prize, and the used car market is the example the course attaches to it."
+     }
+    ]
    },
-   "hints": [],
+   "hints": [
+    {
+     "t": "Three of the options name topics from earlier modules. Only one belongs to asymmetric information.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Asymmetric information: one side of the trade knows more than the other. Ask which listed topic is about a knowledge gap.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The example the course pairs with Akerlof involves a good whose true quality only the seller can see.",
+     "reveals": "method"
+    }
+   ],
    "provenance": {
     "level": "source",
     "legacy": "Q315"
-   },
-   "needs": [
-    "hints",
-    "steps"
-   ]
+   }
   }
  ]
 }
