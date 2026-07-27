@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Principles of Microeconomics</title>
+<meta name="description" content="An interactive course rebuilt from a semester of Principles of Microeconomics notes.">
+<meta name="color-scheme" content="light dark">
+
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="stylesheet" href="assets/css/plot.css">
+
+<!-- Loaded without blocking first paint. The metric-adjusted fallbacks in tokens.css
+     carry the layout until these arrive, so nothing shifts and the site stays legible
+     with no network at all. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+
+<div class="app">
+  <aside class="rail" id="rail">
+    <div class="brand">
+      <a class="brand-link" href="#/">
+        <b>Principles of<br>Microeconomics</b>
+        <span>Interactive course</span>
+      </a>
+    </div>
+    <nav id="nav" aria-label="Course">
+      <a class="navlink" data-nav href="#/"><em>◇</em>Course home</a>
+      <div class="rail-h">Units</div>
+      <a class="navlink" data-nav href="#/u/markets"><em>01</em>How markets work</a>
+      <a class="navlink" data-nav href="#/u/elasticity"><em>02</em>Elasticity</a>
+      <a class="navlink" data-nav href="#/u/surplus"><em>03</em>Surplus &amp; intervention</a>
+      <a class="navlink" data-nav href="#/u/costs"><em>04</em>Short-run costs</a>
+      <a class="navlink" data-nav href="#/u/structures"><em>05</em>Market structures</a>
+      <a class="navlink" data-nav href="#/u/failure"><em>06</em>Market failure</a>
+      <div class="rail-h">Reference</div>
+      <a class="navlink" data-nav href="#/progress"><em>◉</em>Your progress</a>
+      <a class="navlink" data-nav href="#/errata"><em>⚑</em>Errata</a>
+    </nav>
+  </aside>
+
+  <main class="stage">
+    <div class="topbar">
+      <div class="wrap topbar-inner">
+        <button class="railtoggle" id="railtoggle" aria-expanded="false" aria-controls="rail">Menu</button>
+        <span class="topbar-title">Principles of Microeconomics</span>
+        <button class="themetoggle" id="themetoggle" aria-label="Switch colour theme">Theme</button>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div id="view" tabindex="-1"></div>
+    </div>
+  </main>
+</div>
+
+<script type="module">
+  import { boot } from './js/app.js';
+  import './js/views.js';
+
+  // Theme: follow the OS unless the reader has chosen, then remember the choice.
+  const saved = localStorage.getItem('econ:theme');
+  if (saved) document.documentElement.dataset.theme = saved;
+  document.getElementById('themetoggle').addEventListener('click', () => {
+    const isDark = document.documentElement.dataset.theme === 'dark'
+      || (!document.documentElement.dataset.theme
+        && matchMedia('(prefers-color-scheme: dark)').matches);
+    const next = isDark ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem('econ:theme', next);
+  });
+
+  const rail = document.getElementById('rail');
+  const toggle = document.getElementById('railtoggle');
+  toggle.addEventListener('click', () => {
+    const open = rail.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  addEventListener('hashchange', () => {
+    rail.classList.remove('is-open');
+    toggle.setAttribute('aria-expanded', 'false');
+  });
+
+  boot();
+</script>
+</body>
+</html>
