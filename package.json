@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "python3 -m http.server 4173 --directory site",
     "build:offline": "node tools/build-offline.mjs",
-    "test": "node --test tools/tests/",
+    "test": "node --test \"tools/tests/*.test.mjs\"",
     "deploy": "vercel deploy --prod"
   },
   "devDependencies": {
