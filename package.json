@@ -2,6 +2,7 @@
   "name": "econ-course",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "description": "An interactive Principles of Microeconomics course site",
   "scripts": {
     "dev": "python3 -m http.server 4173 --directory site",

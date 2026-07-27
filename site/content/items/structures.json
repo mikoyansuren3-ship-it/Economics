@@ -1,0 +1,6292 @@
+{
+ "v": 2,
+ "unit": "structures",
+ "items": [
+  {
+   "id": "m8.char.q188",
+   "v": 2,
+   "skill": "m8.char",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The four market structures named in the course are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Monopoly, oligopoly, cartel, competition"
+     },
+     {
+      "id": "o2",
+      "text": "Perfect competition, monopoly, monopolistic competition, oligopoly",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Perfect, imperfect, regulated, free"
+     },
+     {
+      "id": "o4",
+      "text": "Short run, long run, competitive, protected"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Perfect competition is the first one covered and the benchmark for the rest.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q188",
+    "unverifiedAttribution": true
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.char.q189",
+   "v": 2,
+   "skill": "m8.char",
+   "unit": "structures",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which is NOT a defining characteristic of perfect competition?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Many buyers and sellers"
+     },
+     {
+      "id": "o2",
+      "text": "Homogeneous products"
+     },
+     {
+      "id": "o3",
+      "text": "High barriers to entry",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Perfect information"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Perfect competition has EASY entry and exit. Barriers are what define monopoly.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q189"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.char.q190",
+   "v": 2,
+   "skill": "m8.char",
+   "unit": "structures",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Perfect competition requires free entry and exit. That means:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "No barriers stop a new producer entering when profits are available",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Barriers are modest, so most firms can enter if they choose to"
+     },
+     {
+      "id": "o3",
+      "text": "Entry is guaranteed by government licensing of new producers"
+     },
+     {
+      "id": "o4",
+      "text": "Entry costs nothing, but leaving the market is expensive"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The course is explicit that easy does not mean zero.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q190",
+    "rewritten": "The notes list perfect competition as \"Free\" entry and monopolistic competition as \"Easy\". The legacy stem applied Module 10's word to Module 8 and then keyed it to \"modest barriers\", which contradicts the definition of perfect competition."
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.char.q191",
+   "v": 2,
+   "skill": "m8.char",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Being a price taker is described in the course as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The first defining characteristic"
+     },
+     {
+      "id": "o2",
+      "text": "Not technically a defining characteristic, but always emphasized",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Irrelevant to perfect competition"
+     },
+     {
+      "id": "o4",
+      "text": "A feature of monopoly only"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It follows from having many buyers and sellers, each too small to affect price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q191",
+    "unverifiedAttribution": true
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.char.q192",
+   "v": 2,
+   "skill": "m8.char",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A perfectly competitive firm cannot charge above the market price because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "It is illegal"
+     },
+     {
+      "id": "o2",
+      "text": "It would lose all its customers to identical competitors",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Costs would rise"
+     },
+     {
+      "id": "o4",
+      "text": "Demand is inelastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And it will not charge below, since it can already sell all it wants at the higher price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q192"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.char.q193",
+   "v": 2,
+   "skill": "m8.char",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The firm in perfect competition faces demand that is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Perfectly inelastic"
+     },
+     {
+      "id": "o2",
+      "text": "Perfectly elastic, drawn as a horizontal line",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Unit elastic"
+     },
+     {
+      "id": "o4",
+      "text": "Downward sloping and steep"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The market sets the price, and the firm simply accepts it.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q193"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.char.q194",
+   "v": 2,
+   "skill": "m8.char",
+   "unit": "structures",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Homogeneous products means:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Products are similar but branded differently"
+     },
+     {
+      "id": "o2",
+      "text": "Products are perfect substitutes across sellers with no meaningful differentiation",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "All firms have the same costs"
+     },
+     {
+      "id": "o4",
+      "text": "All firms charge the same price by agreement"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Wheat is the textbook example; milk is the video's.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q194"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.char.q195",
+   "v": 2,
+   "skill": "m8.char",
+   "unit": "structures",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "In perfect competition, why is firm-versus-firm advertising wasted money?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Advertising is banned"
+     },
+     {
+      "id": "o2",
+      "text": "The products are identical, so there is nothing to differentiate",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Firms have no revenue"
+     },
+     {
+      "id": "o4",
+      "text": "Consumers ignore all advertising"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "But industry-wide advertising works, which is why \"Got milk?\" raises demand for the whole industry.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q195",
+    "unverifiedAttribution": true
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.char.q196",
+   "v": 2,
+   "skill": "m8.char",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "\"Got milk?\" and \"Beef, it's what's for dinner\" are examples of:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Firm-level branding"
+     },
+     {
+      "id": "o2",
+      "text": "Industry-wide advertising that raises demand for the whole industry",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Price discrimination"
+     },
+     {
+      "id": "o4",
+      "text": "Product differentiation"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "They cannot help one milk producer over another, but they can grow the category.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q196",
+    "unverifiedAttribution": true
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.rev.q197",
+   "v": 2,
+   "skill": "m8.rev",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The core revenue identity for a price taker is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "P = MR = AR",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "P > MR > AR"
+     },
+     {
+      "id": "o3",
+      "text": "MR = MC = ATC"
+     },
+     {
+      "id": "o4",
+      "text": "TR = TC"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Price, marginal revenue and average revenue are all the same number.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q197"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.rev.q198",
+   "v": 2,
+   "skill": "m8.rev",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Average revenue always equals:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Marginal cost"
+     },
+     {
+      "id": "o2",
+      "text": "Price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Total cost divided by quantity"
+     },
+     {
+      "id": "o4",
+      "text": "Profit per unit"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "AR = TR / Q, and TR = P x Q, so AR = P. This makes the AR curve the demand curve.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q198"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.rev.q199",
+   "v": 2,
+   "skill": "m8.rev",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A firm sells 20 units at $10. Total revenue is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$10"
+     },
+     {
+      "id": "o2",
+      "text": "$30"
+     },
+     {
+      "id": "o3",
+      "text": "$200",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$2"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TR = P x Q.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q199"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.rev.q200",
+   "v": 2,
+   "skill": "m8.rev",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In perfect competition, marginal revenue is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Falling as output rises"
+     },
+     {
+      "id": "o2",
+      "text": "Constant and equal to price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Always above price"
+     },
+     {
+      "id": "o4",
+      "text": "Negative"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Every additional unit sells at the same market price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q200"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.rev.q201",
+   "v": 2,
+   "skill": "m8.rev",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the orange juice example the market clears at $100. The individual firm's demand curve is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Downward sloping from $100"
+     },
+     {
+      "id": "o2",
+      "text": "A horizontal line at $100",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Vertical at Q*"
+     },
+     {
+      "id": "o4",
+      "text": "Undefined"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And because price is fixed for the firm, that same line is also its marginal revenue.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q201"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.max.q202",
+   "v": 2,
+   "skill": "m8.max",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The profit-maximizing rule, called the Golden Rule in this course, is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "P = ATC"
+     },
+     {
+      "id": "o2",
+      "text": "MR = MC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "MC = ATC"
+     },
+     {
+      "id": "o4",
+      "text": "TR = TC"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And it holds in every market structure, not just perfect competition.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q202"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.max.q203",
+   "v": 2,
+   "skill": "m8.max",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In perfect competition the profit-max rule can also be written:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "P = ATC"
+     },
+     {
+      "id": "o2",
+      "text": "P = MC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "P = AVC"
+     },
+     {
+      "id": "o4",
+      "text": "MR = AR"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Because MR equals P for a price taker.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q203"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.max.q204",
+   "v": 2,
+   "skill": "m8.max",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The second, equivalent way the course states the profit-max rule is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Lowest ATC"
+     },
+     {
+      "id": "o2",
+      "text": "TR greatest over TC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Highest TR"
+     },
+     {
+      "id": "o4",
+      "text": "Lowest MC"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It gives the same answer as MR = MC, arrived at differently.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q204"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.max.q205",
+   "v": 2,
+   "skill": "m8.max",
+   "unit": "structures",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "In the worked table, profit per unit is tied at $4 for both Q = 3 and Q = 4. Which is the target output?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Q = 3, since profit is the same and costs are lower"
+     },
+     {
+      "id": "o2",
+      "text": "Q = 4, because MR = MC is the signal to stop expanding there",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Either, they are identical"
+     },
+     {
+      "id": "o4",
+      "text": "Neither"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Beyond Q = 4, marginal cost exceeds marginal revenue, so 4 is where you stop.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q205"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.max.q206",
+   "v": 2,
+   "skill": "m8.max",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Below the profit-maximizing quantity, the relationship is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "MC above the demand line, so P < MC"
+     },
+     {
+      "id": "o2",
+      "text": "MC below the demand line, so P > MC and it pays to keep producing",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "MC equals MR exactly"
+     },
+     {
+      "id": "o4",
+      "text": "Profit is negative"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Which is exactly why the firm keeps expanding until they meet.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q206"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.plb.q207",
+   "v": 2,
+   "skill": "m8.plb",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "With q* = 50, P* = $5 and ATC = $3, profit is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$250"
+     },
+     {
+      "id": "o2",
+      "text": "$150"
+     },
+     {
+      "id": "o3",
+      "text": "$100",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$0"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TR is $250, TC is $150, so profit is $100.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q207"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.plb.q208",
+   "v": 2,
+   "skill": "m8.plb",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "With q* = 50, P* = $5 and ATC = $5, the firm is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Earning $250 profit"
+     },
+     {
+      "id": "o2",
+      "text": "Breaking even with zero economic profit",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Losing $100"
+     },
+     {
+      "id": "o4",
+      "text": "Shutting down"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TR equals TC at $250 each.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q208"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.plb.q209",
+   "v": 2,
+   "skill": "m8.plb",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "With q* = 50, P* = $5 and ATC = $7, the result is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Profit of $100"
+     },
+     {
+      "id": "o2",
+      "text": "A loss of $100",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Breakeven"
+     },
+     {
+      "id": "o4",
+      "text": "Profit of $350"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TC is $350 against TR of $250. The rectangle is the same size as the profit case but means the opposite.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q209"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.plb.q210",
+   "v": 2,
+   "skill": "m8.plb",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The shortcut for testing profit or loss is to compare:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "TR with TC"
+     },
+     {
+      "id": "o2",
+      "text": "P with ATC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "P with AVC"
+     },
+     {
+      "id": "o4",
+      "text": "MR with AR"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity appears in both calculations, so it cancels out of the comparison.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q210"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.plb.q211",
+   "v": 2,
+   "skill": "m8.plb",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "P > ATC indicates:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Economic loss"
+     },
+     {
+      "id": "o2",
+      "text": "Breakeven"
+     },
+     {
+      "id": "o3",
+      "text": "Economic profit",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Shutdown"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Price above cost per unit means positive economic profit.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q211"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.plb.q212",
+   "v": 2,
+   "skill": "m8.plb",
+   "unit": "structures",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Zero economic profit means the firm is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Failing"
+     },
+     {
+      "id": "o2",
+      "text": "Covering all its costs including opportunity cost",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Losing money slowly"
+     },
+     {
+      "id": "o4",
+      "text": "About to shut down"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It is the normal long-run outcome in perfect competition, not a failure.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q212"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.shut.q213",
+   "v": 2,
+   "skill": "m8.shut",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The shutdown rule is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shut down whenever you have a loss"
+     },
+     {
+      "id": "o2",
+      "text": "Produce if P is at or above AVC; shut down if P is below AVC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Shut down if P is below ATC"
+     },
+     {
+      "id": "o4",
+      "text": "Never shut down in the short run"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Losing money is not by itself a reason to close.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q213"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.shut.q214",
+   "v": 2,
+   "skill": "m8.shut",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "With q* = 50, P* = $8, ATC = $10 and AVC = $6, the firm should:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shut down, since it is losing money"
+     },
+     {
+      "id": "o2",
+      "text": "Keep operating, because price covers AVC plus part of fixed cost",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Raise price to $10"
+     },
+     {
+      "id": "o4",
+      "text": "Exit the industry immediately"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The $100 operating loss is smaller than the $200 loss from shutting down and eating all the fixed cost.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q214"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.shut.q215",
+   "v": 2,
+   "skill": "m8.shut",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In that case, AFC is $4 and q* is 50. Shutting down would produce a loss of:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$100"
+     },
+     {
+      "id": "o2",
+      "text": "$200",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$300"
+     },
+     {
+      "id": "o4",
+      "text": "$0"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "$4 times 50. That is the full fixed cost, which must be paid whether or not you operate.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q215"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.shut.q216",
+   "v": 2,
+   "skill": "m8.shut",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "If P exactly equals AVC, the firm is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Profitable"
+     },
+     {
+      "id": "o2",
+      "text": "Indifferent, since the loss equals fixed cost either way",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Required to shut down"
+     },
+     {
+      "id": "o4",
+      "text": "Breaking even"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Operating and closing produce the same loss.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q216"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.shut.q217",
+   "v": 2,
+   "skill": "m8.shut",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "With ATC = $10, AVC = $9 and P = $8, the firm should:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Keep operating"
+     },
+     {
+      "id": "o2",
+      "text": "Shut down, since it cannot even cover variable costs",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Raise output"
+     },
+     {
+      "id": "o4",
+      "text": "Break even"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Operating loses more than the fixed-cost-only loss from closing.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q217"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.shut.q218",
+   "v": 2,
+   "skill": "m8.shut",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The firm's short-run supply curve is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The entire MC curve"
+     },
+     {
+      "id": "o2",
+      "text": "The portion of the MC curve above minimum AVC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The ATC curve"
+     },
+     {
+      "id": "o4",
+      "text": "The horizontal price line"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Below minimum AVC the firm supplies nothing at all.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "extension",
+    "legacy": "Q218"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "beyond": true
+  },
+  {
+   "id": "m8.lr.q219",
+   "v": 2,
+   "skill": "m8.lr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the long run, positive economic profits in perfect competition:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Persist indefinitely"
+     },
+     {
+      "id": "o2",
+      "text": "Attract new entrants, raising industry supply and lowering price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Cause firms to exit"
+     },
+     {
+      "id": "o4",
+      "text": "Are protected by barriers"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The video calls the new entrants \"sharks.\"",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q219",
+    "unverifiedAttribution": true
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.lr.q220",
+   "v": 2,
+   "skill": "m8.lr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Long-run entry stops once:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "P = AVC"
+     },
+     {
+      "id": "o2",
+      "text": "P = ATC, so economic profit is zero",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "MC = 0"
+     },
+     {
+      "id": "o4",
+      "text": "Demand becomes inelastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "There is no longer any economic profit to attract additional firms.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q220"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.grad.q221",
+   "v": 2,
+   "skill": "m8.grad",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Kathryn Graddy studied which market?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The Chicago Board of Trade"
+     },
+     {
+      "id": "o2",
+      "text": "The Fulton Fish Market in New York",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The London gold market"
+     },
+     {
+      "id": "o4",
+      "text": "A Midwestern wheat exchange"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A market that looks like the textbook ideal: many buyers, many sellers, an identical commodity.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q221"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.grad.q222",
+   "v": 2,
+   "skill": "m8.grad",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Graddy found that sellers charged different buyers different prices for identical fish. This violates:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Easy entry"
+     },
+     {
+      "id": "o2",
+      "text": "Perfect information",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Homogeneous products"
+     },
+     {
+      "id": "o4",
+      "text": "Many sellers"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And it is also a textbook example of price discrimination, which is monopoly behavior.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q222"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.grad.q223",
+   "v": 2,
+   "skill": "m8.grad",
+   "unit": "structures",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Why did new sellers not enter despite visibly empty stalls?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Rent was too high"
+     },
+     {
+      "id": "o2",
+      "text": "The market's reputation for organized crime deterred entry",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "There were no fish available"
+     },
+     {
+      "id": "o4",
+      "text": "Licenses were unavailable"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A real barrier to entry that would be invisible on any chart.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q223"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.grad.q224",
+   "v": 2,
+   "skill": "m8.grad",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Graddy's conclusion about perfect competition is that it:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Describes most real markets accurately"
+     },
+     {
+      "id": "o2",
+      "text": "Rarely exists in practice but is a useful theoretical benchmark",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Is a flawed idea that should be discarded"
+     },
+     {
+      "id": "o4",
+      "text": "Applies only to fish markets"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A standard against which real markets can be measured.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q224"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.def.q225",
+   "v": 2,
+   "skill": "m9.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A pure monopoly is a market with:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A few large firms"
+     },
+     {
+      "id": "o2",
+      "text": "A single seller, where the firm is the industry",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Many sellers of differentiated products"
+     },
+     {
+      "id": "o4",
+      "text": "No barriers to entry"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The firm and the industry are the same thing.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q225"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.def.q226",
+   "v": 2,
+   "skill": "m9.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A monopoly exists fundamentally because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "It has the lowest costs"
+     },
+     {
+      "id": "o2",
+      "text": "Other firms cannot enter, due to barriers to entry",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Consumers prefer it"
+     },
+     {
+      "id": "o4",
+      "text": "Government requires it"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Barriers are what sustain the single-seller position.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q226"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.def.q227",
+   "v": 2,
+   "skill": "m9.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The monopolist faces:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A horizontal demand curve"
+     },
+     {
+      "id": "o2",
+      "text": "The entire market demand curve, which slopes downward",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "No demand curve"
+     },
+     {
+      "id": "o4",
+      "text": "A vertical demand curve"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Being the only seller means the market's demand is the firm's demand.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q227"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.def.q228",
+   "v": 2,
+   "skill": "m9.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A monopolist is a price ___, while a perfectly competitive firm is a price ___.",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "taker, maker"
+     },
+     {
+      "id": "o2",
+      "text": "maker, taker",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "setter, setter"
+     },
+     {
+      "id": "o4",
+      "text": "taker, taker"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The monopolist has control over price; the competitive firm accepts it.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q228"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.def.q229",
+   "v": 2,
+   "skill": "m9.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Can a monopolist set price and quantity independently?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Yes, it can choose both freely"
+     },
+     {
+      "id": "o2",
+      "text": "No; it picks one point on the demand curve and the curve determines the other",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Yes, but only in the long run"
+     },
+     {
+      "id": "o4",
+      "text": "Only if it price discriminates"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Raise price and quantity sold falls; lower price and quantity sold rises.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q229"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.def.q230",
+   "v": 2,
+   "skill": "m9.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In reality, pure monopoly is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The most common market structure"
+     },
+     {
+      "id": "o2",
+      "text": "Rare, with \"a few firms competing\" being far more common",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Illegal everywhere"
+     },
+     {
+      "id": "o4",
+      "text": "Identical to oligopoly"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "What you usually see is monopoly power, meaning partial rather than absolute control.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q230"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.def.q231",
+   "v": 2,
+   "skill": "m9.def",
+   "unit": "structures",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Monopoly power means:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Absolute control over an industry"
+     },
+     {
+      "id": "o2",
+      "text": "Some control over price and output, partial rather than absolute",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The power to block all regulation"
+     },
+     {
+      "id": "o4",
+      "text": "Zero marginal cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Near-monopoly examples given: Microsoft Windows, patented prescription drugs, cable companies.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q231"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.def.q232",
+   "v": 2,
+   "skill": "m9.def",
+   "unit": "structures",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which is NOT among the five listed characteristics of monopoly?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Price maker"
+     },
+     {
+      "id": "o2",
+      "text": "Single seller"
+     },
+     {
+      "id": "o3",
+      "text": "Homogeneous products across many firms",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "High barriers to entry"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Homogeneous products across many firms describes perfect competition.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q232"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.def.q233",
+   "v": 2,
+   "skill": "m9.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The monopoly instructions page says the firm charges a high price \"thereby maximizing its revenue.\" This is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Correct"
+     },
+     {
+      "id": "o2",
+      "text": "Wrong; the firm maximizes profit, TR minus TC, at MR = MC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Correct only under price discrimination"
+     },
+     {
+      "id": "o4",
+      "text": "Correct in the long run"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Revenue is not profit. Repeating the source's phrasing on an exam would be marked wrong.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q233",
+    "unverifiedAttribution": true
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.mr.q234",
+   "v": 2,
+   "skill": "m9.mr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "For a monopolist, marginal revenue is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Equal to price"
+     },
+     {
+      "id": "o2",
+      "text": "Less than price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Greater than price"
+     },
+     {
+      "id": "o4",
+      "text": "Equal to marginal cost always"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Because selling one more unit requires lowering the price on all units.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q234"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.mr.q235",
+   "v": 2,
+   "skill": "m9.mr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The output effect of a price cut is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Negative, from lost revenue on existing units"
+     },
+     {
+      "id": "o2",
+      "text": "Positive, from revenue gained on the new unit sold",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Zero"
+     },
+     {
+      "id": "o4",
+      "text": "Equal to the price effect"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It is the gain side of the two competing forces.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q235"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.mr.q236",
+   "v": 2,
+   "skill": "m9.mr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The price effect of a price cut is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Positive, from new customers"
+     },
+     {
+      "id": "o2",
+      "text": "Negative, because all previous units now sell at the lower price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Zero in the short run"
+     },
+     {
+      "id": "o4",
+      "text": "Only relevant in perfect competition"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It is what drags marginal revenue below price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q236"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.mr.q237",
+   "v": 2,
+   "skill": "m9.mr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Cutting price from $4 to $3 gains $3 from a new customer and loses $2 on the first two customers. MR is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$3"
+     },
+     {
+      "id": "o2",
+      "text": "$2"
+     },
+     {
+      "id": "o3",
+      "text": "$1",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$5"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "$3 minus $2, which is less than the $3 price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q237"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.mr.q238",
+   "v": 2,
+   "skill": "m9.mr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Because MR is below price at every quantity, the MR curve:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Lies above the demand curve"
+     },
+     {
+      "id": "o2",
+      "text": "Lies below the demand curve",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Coincides with demand"
+     },
+     {
+      "id": "o4",
+      "text": "Is horizontal"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A standard feature of every downward-sloping-demand diagram.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q238"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.mr.q239",
+   "v": 2,
+   "skill": "m9.mr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "One side effect of a monopolist cutting price to reach new customers is that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Existing customers pay more"
+     },
+     {
+      "id": "o2",
+      "text": "Existing customers benefit from the lower price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Costs rise"
+     },
+     {
+      "id": "o4",
+      "text": "Demand becomes elastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That is precisely the source of the price effect.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q239"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.step.q240",
+   "v": 2,
+   "skill": "m9.step",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Step one of the three-step method is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Read price off the demand curve"
+     },
+     {
+      "id": "o2",
+      "text": "Find where MR = MC and drop straight down to get Q*",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Find minimum ATC"
+     },
+     {
+      "id": "o4",
+      "text": "Compute total revenue"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity always comes first.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q240"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.step.q241",
+   "v": 2,
+   "skill": "m9.step",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Step two is to go from Q* straight up to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The MC curve"
+     },
+     {
+      "id": "o2",
+      "text": "The demand curve, then left to the price axis",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The ATC curve"
+     },
+     {
+      "id": "o4",
+      "text": "The MR curve"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "This is the single most common error point. Price never comes off MR or MC.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q241"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.step.q242",
+   "v": 2,
+   "skill": "m9.step",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Step three is to go from Q* up to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The demand curve"
+     },
+     {
+      "id": "o2",
+      "text": "The ATC curve, then left, giving cost per unit",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The MR curve"
+     },
+     {
+      "id": "o4",
+      "text": "The origin"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Then TC = ATC times Q*.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q242"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.step.q243",
+   "v": 2,
+   "skill": "m9.step",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A student reads price off the MR curve at Q*. This is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Correct"
+     },
+     {
+      "id": "o2",
+      "text": "Wrong; price must come from the demand curve",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Correct only for a natural monopoly"
+     },
+     {
+      "id": "o4",
+      "text": "Correct if MR = MC"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "MR determines quantity, not price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q243"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.step.q244",
+   "v": 2,
+   "skill": "m9.step",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A monopolist earning positive economic profit satisfies:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "P = ATC and P = MR = MC"
+     },
+     {
+      "id": "o2",
+      "text": "P > ATC and P > MR = MC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "ATC > P and P = MR"
+     },
+     {
+      "id": "o4",
+      "text": "P < ATC and MR > MC"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "P above ATC gives positive profit, and P above MR is what makes it a monopoly rather than a price taker.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q244"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.step.q245",
+   "v": 2,
+   "skill": "m9.step",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At the profit-maximizing quantity, if P is below ATC the firm has:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Economic profit"
+     },
+     {
+      "id": "o2",
+      "text": "Breakeven"
+     },
+     {
+      "id": "o3",
+      "text": "Economic loss",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Zero revenue"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Same test as in perfect competition: compare price to cost per unit.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q245"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.bar.q246",
+   "v": 2,
+   "skill": "m9.bar",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A government franchise is an example of:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A natural monopoly"
+     },
+     {
+      "id": "o2",
+      "text": "A legal barrier to entry",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Control of an input"
+     },
+     {
+      "id": "o4",
+      "text": "Economies of scale"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Only one firm is licensed to operate the industry, like the postal service in most countries.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q246"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.bar.q247",
+   "v": 2,
+   "skill": "m9.bar",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Patents are justified in the reading on the grounds that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "They raise government revenue"
+     },
+     {
+      "id": "o2",
+      "text": "Without them, competitors would free ride on costly discoveries and no one would invent",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "They lower prices"
+     },
+     {
+      "id": "o4",
+      "text": "They guarantee quality"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Developing a new drug or chip can cost millions.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q247"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.bar.q248",
+   "v": 2,
+   "skill": "m9.bar",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A natural monopoly arises when:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Government grants exclusivity"
+     },
+     {
+      "id": "o2",
+      "text": "One large firm can supply the whole market at lower cost than several smaller ones",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A firm controls a raw material"
+     },
+     {
+      "id": "o4",
+      "text": "Consumers prefer one brand"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It is caused by economies of scale, with ATC falling as output expands.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q248"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.bar.q249",
+   "v": 2,
+   "skill": "m9.bar",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The standard examples of natural monopoly are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Software companies"
+     },
+     {
+      "id": "o2",
+      "text": "Public utilities like water, gas and electricity",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Restaurants"
+     },
+     {
+      "id": "o4",
+      "text": "Farms"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Cheaper for one firm to lay one set of pipes than for competitors to lay a maze of duplicates.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q249"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.bar.q250",
+   "v": 2,
+   "skill": "m9.bar",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Alcoa held a monopoly in the early twentieth century through control of:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Patents"
+     },
+     {
+      "id": "o2",
+      "text": "Bauxite, the key input to aluminum",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Government licensing"
+     },
+     {
+      "id": "o4",
+      "text": "Distribution networks"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Control over an important input, the third source of barriers.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q250"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.bar.q251",
+   "v": 2,
+   "skill": "m9.bar",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "De Beers controlled roughly what share of world diamond output at its peak?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "40 percent"
+     },
+     {
+      "id": "o2",
+      "text": "60 percent"
+     },
+     {
+      "id": "o3",
+      "text": "80 percent",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "100 percent"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Today it is under 40 percent, broken by new deposits in Russia, Canada and Australia.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q251"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.bar.q252",
+   "v": 2,
+   "skill": "m9.bar",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The source cautions that control over a resource is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The most durable source of monopoly power"
+     },
+     {
+      "id": "o2",
+      "text": "Rarely durable, since goods trade internationally and substitutes usually exist",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Illegal"
+     },
+     {
+      "id": "o4",
+      "text": "Only relevant to diamonds"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Resources are widely owned and close substitutes tend to appear.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q252"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.bar.q253",
+   "v": 2,
+   "skill": "m9.bar",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The One Minute Economics video argues that barriers to entry are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Always harmful"
+     },
+     {
+      "id": "o2",
+      "text": "Always beneficial"
+     },
+     {
+      "id": "o3",
+      "text": "Complex and context-dependent, not simply good or bad",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Irrelevant in modern economies"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That framing is the video's actual thesis.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q253"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.bar.q254",
+   "v": 2,
+   "skill": "m9.bar",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The video's example of barriers being justified is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Restaurants"
+     },
+     {
+      "id": "o2",
+      "text": "Air travel, where safety, capital and regulatory standards matter",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Retail"
+     },
+     {
+      "id": "o4",
+      "text": "Software"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "You do not want anyone launching an airline without meeting those standards.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q254"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.bar.q255",
+   "v": 2,
+   "skill": "m9.bar",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "When nearly every industry has heavy barriers, the result is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "More startups"
+     },
+     {
+      "id": "o2",
+      "text": "Monopolies or oligopolies, and a competition-free ride for incumbents",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Lower prices"
+     },
+     {
+      "id": "o4",
+      "text": "Perfect competition"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Usually bad for consumers.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q255"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.pd.q256",
+   "v": 2,
+   "skill": "m9.pd",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Price discrimination is correctly defined as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Charging a high price because demand is elastic"
+     },
+     {
+      "id": "o2",
+      "text": "Charging different buyers different prices for the same good",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Lowering price as quantity rises"
+     },
+     {
+      "id": "o4",
+      "text": "Refusing to serve some customers"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The instructions page's own explanation of this characteristic actually describes movement along a demand curve instead.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q256"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.eff.q258",
+   "v": 2,
+   "skill": "m9.eff",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Compared with the socially efficient outcome, a monopoly:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Produces too much and charges too little"
+     },
+     {
+      "id": "o2",
+      "text": "Produces too little and charges too high a price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Produces the efficient quantity at a higher price"
+     },
+     {
+      "id": "o4",
+      "text": "Produces the efficient quantity at the efficient price"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And the missing units are the deadweight loss.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q258"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.eff.q259",
+   "v": 2,
+   "skill": "m9.eff",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The allocatively efficient quantity is where:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "MR = MC"
+     },
+     {
+      "id": "o2",
+      "text": "Price equals the additional cost of production",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "ATC is minimized"
+     },
+     {
+      "id": "o4",
+      "text": "Profit is maximized"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Society wants output pushed to that point, which is further than the monopolist chooses.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q259"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.eff.q260",
+   "v": 2,
+   "skill": "m9.eff",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Governments regulate monopolies by imposing:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A price floor above the monopoly price"
+     },
+     {
+      "id": "o2",
+      "text": "A price ceiling at the socially optimal price, forcing output up",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A per-unit subsidy to consumers"
+     },
+     {
+      "id": "o4",
+      "text": "A ban on advertising"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Holding price down pushes the monopolist toward the efficient quantity.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q260"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.tax.q261",
+   "v": 2,
+   "skill": "m9.tax",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A per-unit tax on a monopolist:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Leaves MC unchanged"
+     },
+     {
+      "id": "o2",
+      "text": "Shifts MC up, so price rises and quantity falls",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Shifts demand left"
+     },
+     {
+      "id": "o4",
+      "text": "Has no effect on profit"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It hits variable cost per unit, which is a marginal condition.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "extension",
+    "legacy": "Q261"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "beyond": true
+  },
+  {
+   "id": "m9.tax.q262",
+   "v": 2,
+   "skill": "m9.tax",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A lump-sum tax on a monopolist:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Raises price and lowers quantity"
+     },
+     {
+      "id": "o2",
+      "text": "Leaves MC unchanged, so price and quantity stay the same",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Shifts MR down"
+     },
+     {
+      "id": "o4",
+      "text": "Eliminates profit entirely"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It hits fixed cost. Profit maximization depends on marginal conditions, so the optimal quantity is untouched.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "extension",
+    "legacy": "Q262"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "beyond": true
+  },
+  {
+   "id": "m9.tax.q263",
+   "v": 2,
+   "skill": "m9.tax",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The logic behind the lump-sum tax result mirrors which earlier idea?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The income and substitution effects"
+     },
+     {
+      "id": "o2",
+      "text": "The fixed-versus-variable reasoning behind the shutdown rule",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The pull effect"
+     },
+     {
+      "id": "o4",
+      "text": "Allocative efficiency"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Fixed costs do not affect marginal decisions, in either setting.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q263"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.def.q264",
+   "v": 2,
+   "skill": "m10.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Monopolistic competition is a market structure with:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "One seller of a unique product"
+     },
+     {
+      "id": "o2",
+      "text": "Many producers of somewhat different products",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Many producers of identical products"
+     },
+     {
+      "id": "o4",
+      "text": "A few large firms"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Product differentiation is what separates it from perfect competition.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q264"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.def.q265",
+   "v": 2,
+   "skill": "m10.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Monopolistic competition sits:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Exactly halfway between the two extremes"
+     },
+     {
+      "id": "o2",
+      "text": "Closer to competition than to monopoly",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Closer to monopoly than to competition"
+     },
+     {
+      "id": "o4",
+      "text": "Outside the spectrum entirely"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It is a hybrid, but the course states it leans toward competition.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q265"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.def.q266",
+   "v": 2,
+   "skill": "m10.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "One video calls monopolistic competition:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The stepchild of oligopoly"
+     },
+     {
+      "id": "o2",
+      "text": "The love child of monopoly and perfect competition",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A degenerate monopoly"
+     },
+     {
+      "id": "o4",
+      "text": "Pure competition with branding"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Price makers like a monopoly, free entry like perfect competition.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q266"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.def.q267",
+   "v": 2,
+   "skill": "m10.def",
+   "unit": "structures",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which is NOT one of the three basic characteristics?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Product differentiation"
+     },
+     {
+      "id": "o2",
+      "text": "Many sellers"
+     },
+     {
+      "id": "o3",
+      "text": "High barriers to entry",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Free entry and exit"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Barriers are what a monopoly has and this structure does not.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q267"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.def.q268",
+   "v": 2,
+   "skill": "m10.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Real-world examples given for monopolistic competition include:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Utilities and patented drugs"
+     },
+     {
+      "id": "o2",
+      "text": "Restaurants, coffee houses, beauty salons and hardware stores",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Wheat and milk producers"
+     },
+     {
+      "id": "o4",
+      "text": "Postal services"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The reading notes these markets are common in the real world.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q268"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.def.q269",
+   "v": 2,
+   "skill": "m10.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The coffee house illustration shows that each shop differs by:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Price alone"
+     },
+     {
+      "id": "o2",
+      "text": "Location, décor, products and service",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Cost structure only"
+     },
+     {
+      "id": "o4",
+      "text": "Nothing meaningful"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That differentiation is the monopoly-like element of market power.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q269"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.def.q270",
+   "v": 2,
+   "skill": "m10.def",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Sellers in monopolistic competition are described as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Price takers"
+     },
+     {
+      "id": "o2",
+      "text": "Monopolists of their own particular brands",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Perfect competitors"
+     },
+     {
+      "id": "o4",
+      "text": "Cartel members"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "But competition still occurs among many firms selling similar-but-not-identical brands.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q270"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.dem.q271",
+   "v": 2,
+   "skill": "m10.dem",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The demand curve facing an individual monopolistically competitive firm is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Horizontal"
+     },
+     {
+      "id": "o2",
+      "text": "Downward sloping but fairly flat",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Steeply downward sloping"
+     },
+     {
+      "id": "o4",
+      "text": "Vertical"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It is highly, but not perfectly, elastic.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q271"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.dem.q272",
+   "v": 2,
+   "skill": "m10.dem",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Rank the three demand curves from flattest to steepest:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Monopoly, monopolistic competition, perfect competition"
+     },
+     {
+      "id": "o2",
+      "text": "Perfect competition, monopolistic competition, monopoly",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Monopolistic competition, perfect competition, monopoly"
+     },
+     {
+      "id": "o4",
+      "text": "They are identical"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Horizontal, then downward and fairly flat, then steeper.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q272"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.dem.q273",
+   "v": 2,
+   "skill": "m10.dem",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The demand facing each producer represents:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The entire market demand"
+     },
+     {
+      "id": "o2",
+      "text": "A small fraction of overall market demand",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Supply, not demand"
+     },
+     {
+      "id": "o4",
+      "text": "Marginal revenue"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Which is why the firm has only a sliver of price control.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q273"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.dem.q274",
+   "v": 2,
+   "skill": "m10.dem",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Because demand slopes downward, the MR curve:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Coincides with demand"
+     },
+     {
+      "id": "o2",
+      "text": "Lies below demand",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Lies above demand"
+     },
+     {
+      "id": "o4",
+      "text": "Is horizontal"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Same as in monopoly, which is why the graph is treated like the monopoly graph.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q274"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.sr.q275",
+   "v": 2,
+   "skill": "m10.sr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the short run, a monopolistically competitive firm:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Always breaks even"
+     },
+     {
+      "id": "o2",
+      "text": "Can make money, lose money, or break even, like a monopolist",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Always earns profit"
+     },
+     {
+      "id": "o4",
+      "text": "Always loses money"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It has enough market power to price above or below its cost per unit.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q275"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.sr.q276",
+   "v": 2,
+   "skill": "m10.sr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "On the short-run graph, total revenue is the rectangle:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "ATC times Q*"
+     },
+     {
+      "id": "o2",
+      "text": "P* times q*",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "MR times q*"
+     },
+     {
+      "id": "o4",
+      "text": "MC times q*"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And total cost is found by going up from q* to ATC and across.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q276"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.sr.q277",
+   "v": 2,
+   "skill": "m10.sr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Profit on the short-run graph is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The area under demand"
+     },
+     {
+      "id": "o2",
+      "text": "The difference between the TR rectangle and the TC rectangle",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The area under MC"
+     },
+     {
+      "id": "o4",
+      "text": "Always zero"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Exactly as in the monopoly diagram.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q277"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.lr.q278",
+   "v": 2,
+   "skill": "m10.lr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the long run, a monopolistically competitive firm:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Earns sustained profit like a monopoly"
+     },
+     {
+      "id": "o2",
+      "text": "Just breaks even, like perfect competition",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Always exits"
+     },
+     {
+      "id": "o4",
+      "text": "Becomes a monopoly"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Very little market power plus free entry and exit drives profit to zero.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q278"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.lr.q279",
+   "v": 2,
+   "skill": "m10.lr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "When firms enter after seeing short-run profit, the existing firm's demand curve:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shifts right"
+     },
+     {
+      "id": "o2",
+      "text": "Shifts left, because buyers now have more options",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Becomes vertical"
+     },
+     {
+      "id": "o4",
+      "text": "Does not move"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And the MR curve shifts left with it.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q279"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.lr.q280",
+   "v": 2,
+   "skill": "m10.lr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Entry continues until:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Costs are minimized"
+     },
+     {
+      "id": "o2",
+      "text": "There are no more profits to be had",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Demand becomes perfectly elastic"
+     },
+     {
+      "id": "o4",
+      "text": "Government intervenes"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "At which point the firm is breaking even.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q280"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.lr.q281",
+   "v": 2,
+   "skill": "m10.lr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "If firms are making a short-run loss, what happens?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "More firms enter"
+     },
+     {
+      "id": "o2",
+      "text": "Some firms exit, and the remaining firms' demand curves increase until they break even",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Prices fall further"
+     },
+     {
+      "id": "o4",
+      "text": "Nothing changes"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Departing firms' customers shift to the sellers who remain.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q281"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.lr.q282",
+   "v": 2,
+   "skill": "m10.lr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The precise long-run condition is that ATC:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Lies entirely above demand"
+     },
+     {
+      "id": "o2",
+      "text": "Touches the demand curve exactly at the output where MR = MC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Is minimized at that output"
+     },
+     {
+      "id": "o4",
+      "text": "Equals marginal cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "At that point the TR and TC rectangles are identical, so profit is zero.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q282"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.cap.q283",
+   "v": 2,
+   "skill": "m10.cap",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In long-run equilibrium, a perfectly competitive firm operates:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Above minimum ATC"
+     },
+     {
+      "id": "o2",
+      "text": "At the lowest per-unit cost on the LRATC curve",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Below minimum ATC"
+     },
+     {
+      "id": "o4",
+      "text": "At zero output"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That is the efficiency benchmark the other structures are measured against.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q283"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.cap.q284",
+   "v": 2,
+   "skill": "m10.cap",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In long-run equilibrium, a monopolistically competitive firm operates:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "At minimum ATC, like perfect competition"
+     },
+     {
+      "id": "o2",
+      "text": "Just shy of peak efficiency, at slightly higher cost and fewer units",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Far below minimum cost"
+     },
+     {
+      "id": "o4",
+      "text": "At zero profit and minimum cost simultaneously"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The standard textbook name for this result is excess capacity.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q284"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.cap.q285",
+   "v": 2,
+   "skill": "m10.cap",
+   "unit": "structures",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Excess capacity refers to the fact that the firm:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Has idle factories"
+     },
+     {
+      "id": "o2",
+      "text": "Produces below the output that would minimize cost per unit",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Cannot meet demand"
+     },
+     {
+      "id": "o4",
+      "text": "Holds too much inventory"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The source describes the concept without naming it.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q285"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.cmp.q286",
+   "v": 2,
+   "skill": "m10.cmp",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which structures end with zero economic profit in the long run?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Monopoly only"
+     },
+     {
+      "id": "o2",
+      "text": "Perfect competition and monopolistic competition",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Monopolistic competition and monopoly"
+     },
+     {
+      "id": "o4",
+      "text": "All three"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Free entry is what competes profit away in both.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q286"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.cmp.q287",
+   "v": 2,
+   "skill": "m10.cmp",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The general principle stated in the course is that sustained long-run profit requires:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Low costs"
+     },
+     {
+      "id": "o2",
+      "text": "Barriers to entry",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Product differentiation"
+     },
+     {
+      "id": "o4",
+      "text": "Government support"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Only a firm protected from entry can hold onto profit.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q287"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.cmp.q288",
+   "v": 2,
+   "skill": "m10.cmp",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Compared with the two extremes, a monopolistically competitive firm produces:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "More than a monopoly but less than perfect competition",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Less than a monopoly"
+     },
+     {
+      "id": "o3",
+      "text": "More than perfect competition"
+     },
+     {
+      "id": "o4",
+      "text": "Exactly the monopoly quantity"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And it charges less than a monopoly but more than perfect competition.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q288"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.cmp.q289",
+   "v": 2,
+   "skill": "m10.cmp",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The profit-maximizing rule in monopolistic competition is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "P = ATC"
+     },
+     {
+      "id": "o2",
+      "text": "MR = MC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "MC = ATC"
+     },
+     {
+      "id": "o4",
+      "text": "P = MC"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It is the same rule in every market structure.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q289"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.cmp.q290",
+   "v": 2,
+   "skill": "m10.cmp",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "On a monopolistic competition graph, the point where MC crosses ATC represents:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The profit-maximizing quantity"
+     },
+     {
+      "id": "o2",
+      "text": "The minimum of ATC, or efficient scale",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The breakeven price"
+     },
+     {
+      "id": "o4",
+      "text": "Total revenue"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A common trap. Only the MR-MC intersection gives the profit-maximizing quantity.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q290"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.cmp.q291",
+   "v": 2,
+   "skill": "m10.cmp",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "To find cost per unit at the profit-maximizing output, you read:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The MC curve at Q*"
+     },
+     {
+      "id": "o2",
+      "text": "The ATC curve at Q*",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The demand curve at Q*"
+     },
+     {
+      "id": "o4",
+      "text": "The MR curve at Q*"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Price comes from demand; cost per unit comes from ATC; both are read at the same Q*.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q291"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.cmp.q292",
+   "v": 2,
+   "skill": "m10.cmp",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Compared with perfect competition, the product in monopolistic competition is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Identical"
+     },
+     {
+      "id": "o2",
+      "text": "Differentiated but highly similar and highly substitutable",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Completely unique"
+     },
+     {
+      "id": "o4",
+      "text": "Unrelated across firms"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Neither identical nor unique, which is the whole point of the hybrid.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q292"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.lr.q319",
+   "v": 2,
+   "skill": "m8.lr",
+   "unit": "structures",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Why does entry drive price down in a perfectly competitive industry?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "New firms undercut each other deliberately"
+     },
+     {
+      "id": "o2",
+      "text": "New firms add to industry supply, shifting the market supply curve right",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Demand falls"
+     },
+     {
+      "id": "o4",
+      "text": "Costs rise"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "More supply at every price lowers the market-clearing price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q319"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.lr.q320",
+   "v": 2,
+   "skill": "m8.lr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In long-run equilibrium, a perfectly competitive firm's price equals:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Minimum AVC"
+     },
+     {
+      "id": "o2",
+      "text": "ATC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Marginal revenue only"
+     },
+     {
+      "id": "o4",
+      "text": "Zero"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "P = ATC, which means zero economic profit.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q320"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.lr.q321",
+   "v": 2,
+   "skill": "m8.lr",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "If firms in a perfectly competitive industry are suffering losses, in the long run:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "More firms enter"
+     },
+     {
+      "id": "o2",
+      "text": "Some firms exit, industry supply falls, and price rises until losses stop",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Price falls further"
+     },
+     {
+      "id": "o4",
+      "text": "Nothing changes"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Exit is the mirror image of entry.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q321"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.pd.q322",
+   "v": 2,
+   "skill": "m9.pd",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "For price discrimination to be possible, a firm must have:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Zero marginal cost"
+     },
+     {
+      "id": "o2",
+      "text": "Some market power over price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Identical customers"
+     },
+     {
+      "id": "o4",
+      "text": "Perfect competition"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A price taker cannot charge different prices, since it cannot set price at all.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q322"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.pd.q323",
+   "v": 2,
+   "skill": "m9.pd",
+   "unit": "structures",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which of these is genuine price discrimination?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Charging more for a larger size"
+     },
+     {
+      "id": "o2",
+      "text": "Charging two buyers different prices for the identical good",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Lowering price when demand falls"
+     },
+     {
+      "id": "o4",
+      "text": "Raising price when costs rise"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Same good, different buyers, different prices.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q323"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m9.pd.q324",
+   "v": 2,
+   "skill": "m9.pd",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The instructions page explains price discrimination as selling a high quantity when price is lower. That description actually describes:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Price discrimination correctly"
+     },
+     {
+      "id": "o2",
+      "text": "Movement along a downward-sloping demand curve",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A shift in demand"
+     },
+     {
+      "id": "o4",
+      "text": "Marginal cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A flagged error in the source. Use the real definition on a quiz.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q324"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m10.sr.q325",
+   "v": 2,
+   "skill": "m10.sr",
+   "unit": "structures",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "In the short run, why can a monopolistically competitive firm earn profit at all?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "It has no competitors"
+     },
+     {
+      "id": "o2",
+      "text": "Product differentiation gives it a sliver of market power over price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "It has lower costs than everyone"
+     },
+     {
+      "id": "o4",
+      "text": "Entry is blocked"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Differentiation is what tilts its demand curve downward instead of horizontal.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q325"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m8.read.q336",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is this perfectly competitive firm's profit-maximizing output?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "4"
+     },
+     {
+      "id": "o2",
+      "text": "6",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "8"
+     },
+     {
+      "id": "o4",
+      "text": "Cannot be determined"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Where MC crosses the horizontal P = MR line, at q = 6.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q336"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcprofit",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q337",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At the profit-maximizing output, what is profit per unit?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$4",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "$7"
+     },
+     {
+      "id": "o3",
+      "text": "$12"
+     },
+     {
+      "id": "o4",
+      "text": "$16"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "P - ATC = $16 - $12 = $4.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q337"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcprofit",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q338",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is this firm's total economic profit?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$4"
+     },
+     {
+      "id": "o2",
+      "text": "$16"
+     },
+     {
+      "id": "o3",
+      "text": "$24",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$72"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Profit per unit of $4 times 6 units. That is the shaded rectangle.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q338"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcprofit",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q339",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is total revenue at the profit-maximizing output?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$72"
+     },
+     {
+      "id": "o2",
+      "text": "$96",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$24"
+     },
+     {
+      "id": "o4",
+      "text": "$54"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TR = P x q = $16 x 6 = $96.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q339"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcprofit",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q340",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is total cost at the profit-maximizing output?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$54"
+     },
+     {
+      "id": "o2",
+      "text": "$72",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$96"
+     },
+     {
+      "id": "o4",
+      "text": "$24"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TC = ATC x q = $12 x 6 = $72. Note $96 - $72 = the $24 profit.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q340"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcprofit",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q341",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Should this firm shut down in the short run?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Yes, because MC is rising"
+     },
+     {
+      "id": "o2",
+      "text": "No, it is earning economic profit",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Yes, because AVC is below ATC"
+     },
+     {
+      "id": "o4",
+      "text": "Cannot tell without knowing fixed cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Price is above ATC, so it is not merely covering costs, it is profiting. Shutdown is not remotely in question.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q341"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcprofit",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q342",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The shaded rectangle on this graph represents:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Total revenue"
+     },
+     {
+      "id": "o2",
+      "text": "Total cost"
+     },
+     {
+      "id": "o3",
+      "text": "Economic profit",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Producer surplus"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Its height is P - ATC and its width is q*, so its area is profit.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q342"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcprofit",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q343",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Why is the demand line facing this firm horizontal?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Its costs are constant"
+     },
+     {
+      "id": "o2",
+      "text": "It is a price taker, so it can sell any quantity at the market price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Demand is unit elastic"
+     },
+     {
+      "id": "o4",
+      "text": "It has no competitors"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And because price is fixed for the firm, that same line is its marginal revenue and average revenue.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q343"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcprofit",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q344",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At the output shown, is this firm making a profit or a loss?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A profit, because P is above AVC"
+     },
+     {
+      "id": "o2",
+      "text": "A loss, because P is below ATC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Breaking even"
+     },
+     {
+      "id": "o4",
+      "text": "Cannot be determined"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Price $11 is below ATC $14, so the firm loses money on every unit.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q344"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcloss",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q345",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is the loss per unit?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$3",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "$6"
+     },
+     {
+      "id": "o3",
+      "text": "$11"
+     },
+     {
+      "id": "o4",
+      "text": "$14"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "ATC - P = $14 - $11 = $3.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q345"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcloss",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q346",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is the firm's total loss?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$3"
+     },
+     {
+      "id": "o2",
+      "text": "$15",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$55"
+     },
+     {
+      "id": "o4",
+      "text": "$70"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "$3 per unit times 5 units. Equivalently TR $55 minus TC $70.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q346"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcloss",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q347",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Should this firm keep operating or shut down?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shut down, since it is losing money"
+     },
+     {
+      "id": "o2",
+      "text": "Keep operating, since price still covers AVC and part of fixed cost",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Shut down, since P is below ATC"
+     },
+     {
+      "id": "o4",
+      "text": "Raise price to $14"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "P $11 exceeds AVC $8. Shutting down would mean losing the entire fixed cost, which is a bigger loss than $15.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q347"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcloss",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q348",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "If the market price fell to $7, what should the firm do?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Keep operating at a larger loss"
+     },
+     {
+      "id": "o2",
+      "text": "Shut down, because price would be below minimum AVC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Keep operating, since some revenue beats none"
+     },
+     {
+      "id": "o4",
+      "text": "Exit only in the long run"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Below minimum AVC the firm cannot even cover its variable costs, so operating loses more than closing.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q348"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcloss",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q349",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is total revenue at the output shown?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$40"
+     },
+     {
+      "id": "o2",
+      "text": "$55",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$70"
+     },
+     {
+      "id": "o4",
+      "text": "$11"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TR = $11 x 5 = $55.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q349"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcloss",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m8.read.q350",
+   "v": 2,
+   "skill": "m8.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The shaded rectangle on this loss diagram represents:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Economic profit"
+     },
+     {
+      "id": "o2",
+      "text": "Economic loss",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Fixed cost"
+     },
+     {
+      "id": "o4",
+      "text": "Variable cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Same shape as a profit rectangle, but it sits above the price line rather than below it, which is what makes it a loss.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q350"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gpcloss",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m9.read.q351",
+   "v": 2,
+   "skill": "m9.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is this monopolist's profit-maximizing quantity?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "4"
+     },
+     {
+      "id": "o2",
+      "text": "6",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "8"
+     },
+     {
+      "id": "o4",
+      "text": "11"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Where MR crosses MC, then drop straight down to the quantity axis.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q351"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmono",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m9.read.q352",
+   "v": 2,
+   "skill": "m9.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What price will this monopolist charge?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$10"
+     },
+     {
+      "id": "o2",
+      "text": "$14"
+     },
+     {
+      "id": "o3",
+      "text": "$22",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$34"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "From Q* = 6, go straight up to the DEMAND curve, then across. That is $22.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q352"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmono",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m9.read.q353",
+   "v": 2,
+   "skill": "m9.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A student reads the price as $10. What mistake did they make?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "They used the ATC curve"
+     },
+     {
+      "id": "o2",
+      "text": "They read price off the MR = MC point instead of going up to demand",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "They used the wrong quantity"
+     },
+     {
+      "id": "o4",
+      "text": "They confused TR with TC"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "$10 is where MR meets MC. That intersection sets quantity only. Price always comes off the demand curve.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q353"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmono",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m9.read.q354",
+   "v": 2,
+   "skill": "m9.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is profit per unit at the profit-maximizing output?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$4"
+     },
+     {
+      "id": "o2",
+      "text": "$8",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$12"
+     },
+     {
+      "id": "o4",
+      "text": "$22"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "P - ATC = $22 - $14 = $8.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q354"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmono",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m9.read.q355",
+   "v": 2,
+   "skill": "m9.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is this monopolist's total profit?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$48",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "$84"
+     },
+     {
+      "id": "o3",
+      "text": "$132"
+     },
+     {
+      "id": "o4",
+      "text": "$8"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "$8 per unit times 6 units. Or TR $132 minus TC $84.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q355"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmono",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m9.read.q356",
+   "v": 2,
+   "skill": "m9.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is total revenue here?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$84"
+     },
+     {
+      "id": "o2",
+      "text": "$132",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$48"
+     },
+     {
+      "id": "o4",
+      "text": "$60"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TR = P x Q = $22 x 6 = $132.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q356"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmono",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m9.read.q357",
+   "v": 2,
+   "skill": "m9.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is total cost here?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$48"
+     },
+     {
+      "id": "o2",
+      "text": "$84",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$132"
+     },
+     {
+      "id": "o4",
+      "text": "$14"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TC = ATC x Q = $14 x 6 = $84.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q357"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmono",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m9.read.q358",
+   "v": 2,
+   "skill": "m9.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At the monopolist's chosen output, price is $22 and marginal cost is $10. This tells you the outcome is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Allocatively efficient, since MR = MC"
+     },
+     {
+      "id": "o2",
+      "text": "Allocatively inefficient, since price exceeds marginal cost",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Efficient only in the long run"
+     },
+     {
+      "id": "o4",
+      "text": "Breakeven"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Efficiency requires price equal to the additional cost of production. P above MC means output is too low, and the gap is deadweight loss.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q358"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmono",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m10.read.q359",
+   "v": 2,
+   "skill": "m10.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What economic profit is this firm earning?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A large profit"
+     },
+     {
+      "id": "o2",
+      "text": "Zero, since price equals ATC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A loss"
+     },
+     {
+      "id": "o4",
+      "text": "Cannot be determined"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The demand curve is tangent to ATC at the profit-maximizing output, so P = ATC = $14 and profit is zero.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q359"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmclr",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m10.read.q360",
+   "v": 2,
+   "skill": "m10.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is the profit-maximizing output on this graph?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "5",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "9"
+     },
+     {
+      "id": "o3",
+      "text": "14"
+     },
+     {
+      "id": "o4",
+      "text": "4"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Where MR crosses MC, then up to demand for the price. The value 9 is where ATC bottoms out, which is a different thing.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q360"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmclr",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m10.read.q361",
+   "v": 2,
+   "skill": "m10.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The firm produces 5 units, but ATC is minimized at 9 units. This gap illustrates:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Economies of scale"
+     },
+     {
+      "id": "o2",
+      "text": "Excess capacity",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Deadweight loss"
+     },
+     {
+      "id": "o4",
+      "text": "Diminishing returns"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The firm operates just shy of its most efficient scale, which is the standard result for monopolistic competition in the long run.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q361"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmclr",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m10.read.q362",
+   "v": 2,
+   "skill": "m10.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which market structure does this long-run picture describe?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Perfect competition"
+     },
+     {
+      "id": "o2",
+      "text": "Monopolistic competition",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Pure monopoly"
+     },
+     {
+      "id": "o4",
+      "text": "Oligopoly"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Zero profit like perfect competition, but a downward-sloping demand curve and output below minimum ATC.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q362"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmclr",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m10.read.q363",
+   "v": 2,
+   "skill": "m10.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Why has profit been driven to zero here?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The firm has high costs"
+     },
+     {
+      "id": "o2",
+      "text": "Free entry drew in competitors, shifting this firm's demand left until it was tangent to ATC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Government regulation"
+     },
+     {
+      "id": "o4",
+      "text": "Demand is perfectly elastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Entry continues as long as profits exist, and it shifts the individual firm's demand curve leftward.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q363"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmclr",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m10.read.q364",
+   "v": 2,
+   "skill": "m10.read",
+   "unit": "structures",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "How would a perfectly competitive firm's long-run graph differ from this one?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "It would show positive profit"
+     },
+     {
+      "id": "o2",
+      "text": "Its horizontal demand line would be tangent to ATC at ATC's minimum, so no excess capacity",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "It would have no ATC curve"
+     },
+     {
+      "id": "o4",
+      "text": "MR would lie below demand"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Both end at zero profit, but only perfect competition lands at the lowest point on ATC.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q364"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmclr",
+    "constructed": true
+   }
+  }
+ ]
+}

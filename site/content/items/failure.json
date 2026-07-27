@@ -1,0 +1,1023 @@
+{
+ "v": 2,
+ "unit": "failure",
+ "items": [
+  {
+   "id": "m11.def.q293",
+   "v": 2,
+   "skill": "m11.def",
+   "unit": "failure",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Market failure means:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A business goes bankrupt"
+     },
+     {
+      "id": "o2",
+      "text": "A market does not operate efficiently",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Prices fall to zero"
+     },
+     {
+      "id": "o4",
+      "text": "Government takes over an industry"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The efficiency results from earlier modules stop holding.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q293"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.def.q294",
+   "v": 2,
+   "skill": "m11.def",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The assumption that market efficiency rests on is that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "All firms are identical"
+     },
+     {
+      "id": "o2",
+      "text": "Only the buyer and the seller are affected by the transaction",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Prices never change"
+     },
+     {
+      "id": "o4",
+      "text": "Information is costly"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Break that assumption and third-party effects create inefficiency.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q294"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.def.q295",
+   "v": 2,
+   "skill": "m11.def",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "An externality is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A cost paid by the seller"
+     },
+     {
+      "id": "o2",
+      "text": "The effect of a market exchange on a third party outside the exchange",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A tax"
+     },
+     {
+      "id": "o4",
+      "text": "A type of subsidy"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Also called a spillover.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q295"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.def.q296",
+   "v": 2,
+   "skill": "m11.def",
+   "unit": "failure",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "A positive externality means the private market supplies:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Too much"
+     },
+     {
+      "id": "o2",
+      "text": "Too little",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Exactly the right amount"
+     },
+     {
+      "id": "o4",
+      "text": "Nothing at all"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Education is the standard example.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q296"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.def.q297",
+   "v": 2,
+   "skill": "m11.def",
+   "unit": "failure",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "A negative externality means the market supplies:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Too little"
+     },
+     {
+      "id": "o2",
+      "text": "Too much",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The efficient amount"
+     },
+     {
+      "id": "o4",
+      "text": "A random amount"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Pollution is the standard example.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q297"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.def.q298",
+   "v": 2,
+   "skill": "m11.def",
+   "unit": "failure",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "The root cause of both positive and negative externalities is that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Firms are greedy"
+     },
+     {
+      "id": "o2",
+      "text": "Producers and consumers receive the wrong signals",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Government intervenes"
+     },
+     {
+      "id": "o4",
+      "text": "Demand is inelastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Prices fail to reflect the full costs or benefits.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q298"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.def.q299",
+   "v": 2,
+   "skill": "m11.def",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The four sources of market failure named in the course are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Taxes, subsidies, tariffs, quotas"
+     },
+     {
+      "id": "o2",
+      "text": "Externalities, public goods, asymmetric information, free rider problem",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Monopoly, oligopoly, cartels, collusion"
+     },
+     {
+      "id": "o4",
+      "text": "Inflation, unemployment, recession, debt"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Externalities are the one developed most fully in the submitted material.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q299"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.neg.q300",
+   "v": 2,
+   "skill": "m11.neg",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the steel mill example, the key mechanism is that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Steel is overpriced"
+     },
+     {
+      "id": "o2",
+      "text": "No one owns the air, so the firm does not pay for using it",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Workers are underpaid"
+     },
+     {
+      "id": "o4",
+      "text": "Demand is too high"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Unlike labor, capital, energy and raw materials, which the firm does pay for.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q300"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.neg.q301",
+   "v": 2,
+   "skill": "m11.neg",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Because external costs are avoided, the firm's private costs are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Higher than the true costs to society"
+     },
+     {
+      "id": "o2",
+      "text": "Lower than the true costs to society",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Equal to social costs"
+     },
+     {
+      "id": "o4",
+      "text": "Impossible to measure"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Which is why its supply curve sits below the true social cost curve.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q301"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.neg.q302",
+   "v": 2,
+   "skill": "m11.neg",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Neighbors of the steel mill suffer disease, property damage and:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Higher wages"
+     },
+     {
+      "id": "o2",
+      "text": "Falling property values, meaning a loss of wealth",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Lower taxes"
+     },
+     {
+      "id": "o4",
+      "text": "Better air quality"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Real costs borne by people outside the transaction.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q302"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.neg.q303",
+   "v": 2,
+   "skill": "m11.neg",
+   "unit": "failure",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which of these are private costs of driving a car?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Smog and congestion"
+     },
+     {
+      "id": "o2",
+      "text": "Purchase, maintenance, insurance and fuel",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Highway wear"
+     },
+     {
+      "id": "o4",
+      "text": "Climate effects"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The others are external costs, borne by third parties.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q303"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.neg.q304",
+   "v": 2,
+   "skill": "m11.neg",
+   "unit": "failure",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which of these is an external cost of driving?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Your insurance premium"
+     },
+     {
+      "id": "o2",
+      "text": "Your fuel bill"
+     },
+     {
+      "id": "o3",
+      "text": "Congestion and highway wear",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Your car payment"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Along with smog, emissions and climate effects.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q304"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.neg.q305",
+   "v": 2,
+   "skill": "m11.neg",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Everyday examples of negative externalities given in the reading include:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Grocery shopping and commuting"
+     },
+     {
+      "id": "o2",
+      "text": "A loud stereo at 2am, a barking dog, a 7am leaf blower",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Paying taxes"
+     },
+     {
+      "id": "o4",
+      "text": "Buying insurance"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Small-scale versions of the same third-party problem.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q305"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.neg.q306",
+   "v": 2,
+   "skill": "m11.neg",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "With a negative externality, the market quantity is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Below the efficient quantity"
+     },
+     {
+      "id": "o2",
+      "text": "Above the efficient quantity",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Equal to the efficient quantity"
+     },
+     {
+      "id": "o4",
+      "text": "Zero"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Because the cost signal is too low, the market overproduces.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q306"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.rem.q307",
+   "v": 2,
+   "skill": "m11.rem",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A pollution tax works by:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Banning the activity"
+     },
+     {
+      "id": "o2",
+      "text": "Estimating the external cost and taxing the firm that amount, forcing it to internalize the cost",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Subsidizing cleanup"
+     },
+     {
+      "id": "o4",
+      "text": "Setting a price ceiling"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It is also called a corrective tax.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q307"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.rem.q308",
+   "v": 2,
+   "skill": "m11.rem",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The weakness of the pollution tax approach is that it:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Is illegal"
+     },
+     {
+      "id": "o2",
+      "text": "Requires knowing the exact size of the external cost",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Always reduces output to zero"
+     },
+     {
+      "id": "o4",
+      "text": "Cannot raise revenue"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Getting the number right is the hard part.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q308"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.rem.q309",
+   "v": 2,
+   "skill": "m11.rem",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The weakness of the regulation approach is that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "It raises taxes"
+     },
+     {
+      "id": "o2",
+      "text": "The regulator must know the best available technology for every industry",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "It is never enforceable"
+     },
+     {
+      "id": "o4",
+      "text": "Firms ignore it"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "An enormous informational burden across the whole economy.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "extension",
+    "legacy": "Q309"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "beyond": true
+  },
+  {
+   "id": "m11.rem.q310",
+   "v": 2,
+   "skill": "m11.rem",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Most economists prefer the pollution tax because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "It is easier to pass politically"
+     },
+     {
+      "id": "o2",
+      "text": "It moves society toward efficient output and gives firms an ongoing incentive to innovate",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "It raises more revenue"
+     },
+     {
+      "id": "o4",
+      "text": "It eliminates pollution entirely"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A fixed technology mandate gives no reason to improve beyond the mandate.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "extension",
+    "legacy": "Q310"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "beyond": true
+  },
+  {
+   "id": "m11.rem.q311",
+   "v": 2,
+   "skill": "m11.rem",
+   "unit": "failure",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "To \"internalize\" a cost means:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "To hide it"
+     },
+     {
+      "id": "o2",
+      "text": "To make the firm bear a cost it was previously pushing onto others",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "To move production abroad"
+     },
+     {
+      "id": "o4",
+      "text": "To insure against it"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That is the goal of a corrective tax.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q311"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m11.info.q312",
+   "v": 2,
+   "skill": "m11.info",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Disclosure theory holds that sellers:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Always lie"
+     },
+     {
+      "id": "o2",
+      "text": "Voluntarily disclose their superior information",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Have no information advantage"
+     },
+     {
+      "id": "o4",
+      "text": "Are legally silent"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The problem is that voluntary truthful disclosure is not individually rational.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "extension",
+    "legacy": "Q312"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "beyond": true
+  },
+  {
+   "id": "m11.info.q313",
+   "v": 2,
+   "skill": "m11.info",
+   "unit": "failure",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Why does voluntary disclosure fail?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Buyers do not read disclosures"
+     },
+     {
+      "id": "o2",
+      "text": "It is not individually rational for the seller to disclose truthfully, and buyers know that",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Disclosure is illegal"
+     },
+     {
+      "id": "o4",
+      "text": "Sellers lack the information"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "So the disclosure carries no credibility.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "extension",
+    "legacy": "Q313"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "beyond": true
+  },
+  {
+   "id": "m11.info.q314",
+   "v": 2,
+   "skill": "m11.info",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Disclosure is only perceived as truthful if the seller is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Well known"
+     },
+     {
+      "id": "o2",
+      "text": "Punished for failing to reveal exchange-relevant information",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Government owned"
+     },
+     {
+      "id": "o4",
+      "text": "Highly profitable"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A penalty is what makes the signal credible.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "extension",
+    "legacy": "Q314"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "beyond": true
+  },
+  {
+   "id": "m11.info.q315",
+   "v": 2,
+   "skill": "m11.info",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "George Akerlof won a Nobel Prize for analyzing:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Monopoly pricing"
+     },
+     {
+      "id": "o2",
+      "text": "Adverse selection in the used car market",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Price elasticity"
+     },
+     {
+      "id": "o4",
+      "text": "Deadweight loss"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The classic asymmetric information problem.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q315"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  }
+ ]
+}

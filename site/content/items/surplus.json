@@ -1,0 +1,1999 @@
+{
+ "v": 2,
+ "unit": "surplus",
+ "items": [
+  {
+   "id": "m6.cs.q126",
+   "v": 2,
+   "skill": "m6.cs",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Consumer surplus is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "What a buyer paid"
+     },
+     {
+      "id": "o2",
+      "text": "What a buyer was willing to pay minus what they actually paid",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Total revenue minus total cost"
+     },
+     {
+      "id": "o4",
+      "text": "The area under the supply curve"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The gap between maximum willingness to pay and the actual price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q126"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.cs.q127",
+   "v": 2,
+   "skill": "m6.cs",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Reading the demand curve \"in reverse\" tells you:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Quantity demanded at a given price"
+     },
+     {
+      "id": "o2",
+      "text": "The maximum a buyer is willing to pay for a given quantity",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Total revenue"
+     },
+     {
+      "id": "o4",
+      "text": "The elasticity"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That reversed reading is what makes consumer surplus measurable.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q127"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.cs.q128",
+   "v": 2,
+   "skill": "m6.cs",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Graphically, consumer surplus is the area:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Below price and above the supply curve"
+     },
+     {
+      "id": "o2",
+      "text": "Above price and below the demand curve, out to Q*",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Under the entire demand curve"
+     },
+     {
+      "id": "o4",
+      "text": "Between the two intercepts"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A triangle bounded above by demand, below by the equilibrium price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q128"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.cs.q129",
+   "v": 2,
+   "skill": "m6.cs",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the hats market with a demand intercept of $18, P* = $10 and Q* = 4,000, consumer surplus is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$32,000"
+     },
+     {
+      "id": "o2",
+      "text": "$16,000",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$40,000"
+     },
+     {
+      "id": "o4",
+      "text": "$8,000"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Half of 4,000 times (18 minus 10), which is half of 4,000 times 8, or $16,000.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q129"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "hats"
+  },
+  {
+   "id": "m6.cs.q130",
+   "v": 2,
+   "skill": "m6.cs",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "All else equal, consumer surplus is generally larger when market price is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Higher"
+     },
+     {
+      "id": "o2",
+      "text": "Lower",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Exactly at the demand intercept"
+     },
+     {
+      "id": "o4",
+      "text": "Irrelevant to surplus"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A lower price widens the gap between willingness to pay and what is actually paid.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q130"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.cs.q131",
+   "v": 2,
+   "skill": "m6.cs",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Consumer surplus for a specific good is described as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Objective and identical across people"
+     },
+     {
+      "id": "o2",
+      "text": "Subjective and preference-based",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Fixed by the government"
+     },
+     {
+      "id": "o4",
+      "text": "Always equal to producer surplus"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Zero if you have no use for the good, large if you value it highly, regardless of price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q131"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.ps.q132",
+   "v": 2,
+   "skill": "m6.ps",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Producer surplus is the area:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Above price and below demand"
+     },
+     {
+      "id": "o2",
+      "text": "Below price and above the supply curve, out to Q*",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Under the supply curve"
+     },
+     {
+      "id": "o4",
+      "text": "Between the axes"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The mirror image of consumer surplus.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q132"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.ps.q133",
+   "v": 2,
+   "skill": "m6.ps",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the hats market with a supply intercept of $2, P* = $10 and Q* = 4,000, producer surplus is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$8,000"
+     },
+     {
+      "id": "o2",
+      "text": "$16,000",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$24,000"
+     },
+     {
+      "id": "o4",
+      "text": "$32,000"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Half of 4,000 times (10 minus 2), which is $16,000. It happens to equal CS here.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q133"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "hats"
+  },
+  {
+   "id": "m6.ps.q134",
+   "v": 2,
+   "skill": "m6.ps",
+   "unit": "surplus",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "The formula used for both consumer and producer surplus is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Base times height"
+     },
+     {
+      "id": "o2",
+      "text": "One half times base times height",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Price times quantity"
+     },
+     {
+      "id": "o4",
+      "text": "Total revenue minus total cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Both are triangles, and the base is always the equilibrium quantity.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q134"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.soc.q135",
+   "v": 2,
+   "skill": "m6.soc",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Social surplus equals:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "CS minus PS"
+     },
+     {
+      "id": "o2",
+      "text": "CS plus PS",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "CS times PS"
+     },
+     {
+      "id": "o4",
+      "text": "Total revenue"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Also called total surplus or economic surplus.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q135"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.soc.q136",
+   "v": 2,
+   "skill": "m6.soc",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the hats market at equilibrium, total surplus is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$16,000"
+     },
+     {
+      "id": "o2",
+      "text": "$24,000"
+     },
+     {
+      "id": "o3",
+      "text": "$32,000",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$48,000"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "$16,000 of consumer surplus plus $16,000 of producer surplus.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q136"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "hats"
+  },
+  {
+   "id": "m6.soc.q137",
+   "v": 2,
+   "skill": "m6.soc",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Social surplus is maximized:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "At any price above equilibrium"
+     },
+     {
+      "id": "o2",
+      "text": "At the equilibrium price and quantity",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Under a binding price ceiling"
+     },
+     {
+      "id": "o4",
+      "text": "When producer surplus is zero"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That statement is the formal definition of allocative efficiency.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q137"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.soc.q138",
+   "v": 2,
+   "skill": "m6.soc",
+   "unit": "surplus",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Allocative efficiency is defined as the condition where:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Firms minimize cost"
+     },
+     {
+      "id": "o2",
+      "text": "Social surplus is maximized",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Consumer surplus is maximized"
+     },
+     {
+      "id": "o4",
+      "text": "Profit is zero"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And it occurs at equilibrium price and quantity.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q138"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.soc.q139",
+   "v": 2,
+   "skill": "m6.soc",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At equilibrium, can you raise one party's surplus without lowering the other's?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Yes, always"
+     },
+     {
+      "id": "o2",
+      "text": "No, and both are maximized simultaneously only at that point",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Yes, but only for consumers"
+     },
+     {
+      "id": "o4",
+      "text": "Only under a price floor"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That is what makes equilibrium the efficient point.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q139"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.cf.q140",
+   "v": 2,
+   "skill": "m6.cf",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A price ceiling is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A legal minimum price"
+     },
+     {
+      "id": "o2",
+      "text": "A legal maximum price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A tax on sellers"
+     },
+     {
+      "id": "o4",
+      "text": "A subsidy to buyers"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Rent control is the standard example.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q140"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.cf.q141",
+   "v": 2,
+   "skill": "m6.cf",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A price ceiling is only binding if it is set:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Above equilibrium"
+     },
+     {
+      "id": "o2",
+      "text": "Below equilibrium",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Exactly at equilibrium"
+     },
+     {
+      "id": "o4",
+      "text": "At zero"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A ceiling above the market price would never be reached, so it does nothing.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q141"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.cf.q142",
+   "v": 2,
+   "skill": "m6.cf",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A binding price ceiling causes:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A surplus"
+     },
+     {
+      "id": "o2",
+      "text": "A shortage",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Equilibrium"
+     },
+     {
+      "id": "o4",
+      "text": "Higher producer surplus"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity demanded exceeds quantity supplied at the artificially low price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q142"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.cf.q143",
+   "v": 2,
+   "skill": "m6.cf",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A price floor is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A legal maximum price"
+     },
+     {
+      "id": "o2",
+      "text": "A legal minimum price, binding only if set above equilibrium",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Always non-binding"
+     },
+     {
+      "id": "o4",
+      "text": "A form of subsidy"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The minimum wage is the standard example.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q143"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.cf.q144",
+   "v": 2,
+   "skill": "m6.cf",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A binding price floor causes:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A shortage"
+     },
+     {
+      "id": "o2",
+      "text": "A surplus",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "No change"
+     },
+     {
+      "id": "o4",
+      "text": "Lower prices"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "In labor markets that surplus appears as unemployment, since quantity of labor supplied exceeds quantity demanded.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q144"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.cf.q145",
+   "v": 2,
+   "skill": "m6.cf",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In labor markets, the surplus created by a binding minimum wage shows up as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Inflation"
+     },
+     {
+      "id": "o2",
+      "text": "Unemployment",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A shortage of workers"
+     },
+     {
+      "id": "o4",
+      "text": "Higher productivity"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "More people want to work at that wage than employers want to hire.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q145"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.dwl.q146",
+   "v": 2,
+   "skill": "m6.dwl",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Deadweight loss represents value that is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Transferred from producers to consumers"
+     },
+     {
+      "id": "o2",
+      "text": "Destroyed rather than transferred",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Collected by government"
+     },
+     {
+      "id": "o4",
+      "text": "Saved for later"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That is the crucial distinction. Transfers move surplus around; deadweight loss eliminates it.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q146"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.dwl.q147",
+   "v": 2,
+   "skill": "m6.dwl",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "With a $6 price ceiling in the hats market, how many hats are actually traded?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "6,000"
+     },
+     {
+      "id": "o2",
+      "text": "4,000"
+     },
+     {
+      "id": "o3",
+      "text": "2,000",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "0"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity supplied at $6 is 2,000, and the short side of the market determines what trades.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q147"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "hats"
+  },
+  {
+   "id": "m6.dwl.q148",
+   "v": 2,
+   "skill": "m6.dwl",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "With the $6 ceiling, quantity demanded is 6,000 and quantity supplied is 2,000. The shortage is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "2,000"
+     },
+     {
+      "id": "o2",
+      "text": "4,000",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "6,000"
+     },
+     {
+      "id": "o4",
+      "text": "$5,000"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "6,000 minus 2,000 = 4,000 units. Note the screencast misstates this as \"$5,000.\"",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "correction",
+    "legacy": "Q148",
+    "correction": "X4"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.dwl.q149",
+   "v": 2,
+   "skill": "m6.dwl",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Under the $6 ceiling, consumer surplus is $20,000 and producer surplus is $4,000. Total surplus is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$32,000"
+     },
+     {
+      "id": "o2",
+      "text": "$24,000",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$16,000"
+     },
+     {
+      "id": "o4",
+      "text": "$8,000"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And that is $8,000 less than the $32,000 available at equilibrium.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q149"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.dwl.q150",
+   "v": 2,
+   "skill": "m6.dwl",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The deadweight loss from the $6 ceiling is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$4,000"
+     },
+     {
+      "id": "o2",
+      "text": "$8,000",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$20,000"
+     },
+     {
+      "id": "o4",
+      "text": "$24,000"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "$32,000 at equilibrium minus $24,000 under the ceiling.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q150"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.dwl.q151",
+   "v": 2,
+   "skill": "m6.dwl",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Under the ceiling, consumer surplus rose from $16,000 to $20,000. Does this mean the market is more efficient?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Yes, consumers are better off"
+     },
+     {
+      "id": "o2",
+      "text": "No, because total surplus fell by $8,000",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Yes, because price is lower"
+     },
+     {
+      "id": "o4",
+      "text": "Only if producers agree"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The screencast makes this point twice. Higher CS does not mean greater efficiency.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q151"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.dwl.q152",
+   "v": 2,
+   "skill": "m6.dwl",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The deadweight loss triangle sits between:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The two price intercepts"
+     },
+     {
+      "id": "o2",
+      "text": "The restricted quantity and the equilibrium quantity, between the demand and supply curves",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The origin and equilibrium"
+     },
+     {
+      "id": "o4",
+      "text": "The ceiling and the floor"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It represents the mutually beneficial trades that no longer happen.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q152"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.cs.q153",
+   "v": 2,
+   "skill": "m6.cs",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which statement about the demand curve is used to define consumer surplus?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "It shows what sellers will accept"
+     },
+     {
+      "id": "o2",
+      "text": "It shows maximum willingness to pay at each quantity",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "It shows total revenue"
+     },
+     {
+      "id": "o4",
+      "text": "It shows marginal cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That reversed reading is the key move in the whole module.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q153"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.soc.q154",
+   "v": 2,
+   "skill": "m6.soc",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Social surplus represents:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Government revenue"
+     },
+     {
+      "id": "o2",
+      "text": "The net gain to society from market transactions",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Firm profit only"
+     },
+     {
+      "id": "o4",
+      "text": "Consumer spending"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The total value created between the supply and demand curves.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q154"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.cf.q155",
+   "v": 2,
+   "skill": "m6.cf",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which pairing is correct?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Ceiling causes surplus, floor causes shortage"
+     },
+     {
+      "id": "o2",
+      "text": "Ceiling causes shortage, floor causes surplus",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Both cause shortages"
+     },
+     {
+      "id": "o4",
+      "text": "Both cause surpluses"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Ceilings hold price down, so buyers want more than sellers supply. Floors hold price up, so sellers supply more than buyers want.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q155"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.dwl.q326",
+   "v": 2,
+   "skill": "m6.dwl",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Deadweight loss appears whenever quantity is pushed:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Above or below the efficient quantity",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Only above the efficient quantity"
+     },
+     {
+      "id": "o3",
+      "text": "Only below the efficient quantity"
+     },
+     {
+      "id": "o4",
+      "text": "To exactly the efficient quantity"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Any deviation from the allocatively efficient quantity destroys surplus, whether from a ceiling, a floor, or monopoly.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q326"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m6.read.q371",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "On this graph, area A represents:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Producer surplus"
+     },
+     {
+      "id": "o2",
+      "text": "Consumer surplus",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Deadweight loss"
+     },
+     {
+      "id": "o4",
+      "text": "Total revenue"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Above the price line and below demand, out to the equilibrium quantity.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q371"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gsurplus",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m6.read.q372",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is the value of consumer surplus?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$1,200"
+     },
+     {
+      "id": "o2",
+      "text": "$1,800",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$3,600"
+     },
+     {
+      "id": "o4",
+      "text": "$6,000"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Half of 600 times ($16 - $10), which is half of 600 times 6.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q372"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gsurplus",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m6.read.q373",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is the value of producer surplus, area B?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$1,800",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "$2,400"
+     },
+     {
+      "id": "o3",
+      "text": "$3,600"
+     },
+     {
+      "id": "o4",
+      "text": "$600"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Half of 600 times ($10 - $4). It happens to equal consumer surplus here.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q373"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gsurplus",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m6.read.q374",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is total social surplus at this equilibrium?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$1,800"
+     },
+     {
+      "id": "o2",
+      "text": "$3,600",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$6,000"
+     },
+     {
+      "id": "o4",
+      "text": "$600"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Consumer surplus plus producer surplus, $1,800 + $1,800.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q374"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gsurplus",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m6.read.q375",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Is this market allocatively efficient as drawn?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "No, consumer surplus is too small"
+     },
+     {
+      "id": "o2",
+      "text": "Yes, social surplus is maximized at the equilibrium price and quantity",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "No, the two surpluses should not be equal"
+     },
+     {
+      "id": "o4",
+      "text": "Only if there is no deadweight loss triangle"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That is the definition. Equal CS and PS is a coincidence of these particular intercepts, not a requirement.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q375"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gsurplus",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m6.read.q376",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What does the height of area A at the vertical axis, $16 minus $10, represent?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The producer's markup"
+     },
+     {
+      "id": "o2",
+      "text": "The surplus of the buyer who valued the good most highly",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Marginal cost"
+     },
+     {
+      "id": "o4",
+      "text": "The deadweight loss"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Reading the demand curve in reverse gives maximum willingness to pay, and the first buyer was willing to pay $16.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q376"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gsurplus",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m6.read.q377",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "With the $7 price ceiling in place, how many units actually get traded?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "300",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "600"
+     },
+     {
+      "id": "o3",
+      "text": "900"
+     },
+     {
+      "id": "o4",
+      "text": "1,200"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Sellers will only supply 300 at that price, and the short side of the market determines what trades.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q377"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gceiling",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m6.read.q378",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "How large is the shortage created by this ceiling?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "300"
+     },
+     {
+      "id": "o2",
+      "text": "600",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "900"
+     },
+     {
+      "id": "o4",
+      "text": "0"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity demanded of 900 minus quantity supplied of 300.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q378"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gceiling",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m6.read.q379",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Area C on this graph represents:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Consumer surplus"
+     },
+     {
+      "id": "o2",
+      "text": "Producer surplus"
+     },
+     {
+      "id": "o3",
+      "text": "Deadweight loss",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Government revenue"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The mutually beneficial trades between 300 and 600 units that no longer happen.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q379"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gceiling",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m6.read.q380",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Producer surplus under the ceiling, area B, is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$1,800"
+     },
+     {
+      "id": "o2",
+      "text": "$450",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$2,250"
+     },
+     {
+      "id": "o4",
+      "text": "$900"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Half of 300 times ($7 - $4). It has collapsed from $1,800 at equilibrium.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q380"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gceiling",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m6.read.q381",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Total surplus falls from $3,600 at equilibrium to $2,700 under the ceiling. The deadweight loss is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$450"
+     },
+     {
+      "id": "o2",
+      "text": "$900",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$2,250"
+     },
+     {
+      "id": "o4",
+      "text": "$2,700"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "$3,600 - $2,700. That is value destroyed, not transferred.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q381"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gceiling",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m6.read.q382",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Consumer surplus rose from $1,800 to $2,250 under this ceiling. Does that make the outcome more efficient?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Yes, buyers are better off"
+     },
+     {
+      "id": "o2",
+      "text": "No, total surplus fell by $900",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Yes, since price is lower"
+     },
+     {
+      "id": "o4",
+      "text": "Only if producers are compensated"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Part of producer surplus transferred to consumers, but a larger piece was destroyed outright.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q382"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gceiling",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m6.read.q383",
+   "v": 2,
+   "skill": "m6.read",
+   "unit": "surplus",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "For this ceiling to have any effect at all, it had to be set:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Above the equilibrium price"
+     },
+     {
+      "id": "o2",
+      "text": "Below the equilibrium price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Exactly at equilibrium"
+     },
+     {
+      "id": "o4",
+      "text": "At the demand intercept"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A ceiling above $10 would never be reached and would change nothing.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q383"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gceiling",
+    "constructed": true
+   }
+  }
+ ]
+}

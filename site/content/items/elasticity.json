@@ -1,0 +1,1788 @@
+{
+ "v": 2,
+ "unit": "elasticity",
+ "items": [
+  {
+   "id": "m5.cls.q091",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "When economists say \"elasticity,\" the mental shorthand is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Flexibility"
+     },
+     {
+      "id": "o2",
+      "text": "Responsiveness",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Profitability"
+     },
+     {
+      "id": "o4",
+      "text": "Scarcity"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Whenever you see elasticity, think responsiveness.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q091"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.cls.q092",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Price elasticity of demand measures the responsiveness of quantity demanded to a change in:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Consumer income"
+     },
+     {
+      "id": "o2",
+      "text": "The good's own price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The price of a substitute"
+     },
+     {
+      "id": "o4",
+      "text": "Producer cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Own price. Income and cross elasticity handle the other two.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q092"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.cls.q093",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Demand is elastic when:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The percentage change in quantity demanded exceeds the percentage change in price",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "The percentage change in quantity demanded is less than the percentage change in price"
+     },
+     {
+      "id": "o3",
+      "text": "Quantity does not respond at all"
+     },
+     {
+      "id": "o4",
+      "text": "Price does not change"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity is very responsive. Example: price up 10 percent, quantity down 20 percent.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q093"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.cls.q094",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Demand is inelastic when:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Quantity changes proportionately more than price"
+     },
+     {
+      "id": "o2",
+      "text": "Quantity changes proportionately less than price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The two changes are equal"
+     },
+     {
+      "id": "o4",
+      "text": "Demand is vertical by definition"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Example given: price up 10 percent, natural gas quantity down only 5 percent.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q094"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.cls.q095",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Unit elastic demand means:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Quantity does not change"
+     },
+     {
+      "id": "o2",
+      "text": "The percentage changes in quantity and price are equal",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Elasticity equals zero"
+     },
+     {
+      "id": "o4",
+      "text": "Only one unit is sold"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Example: price up 20 percent, quantity down 20 percent. The changes exactly offset.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q095"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.cls.q096",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "An elastic demand curve is drawn:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Steep"
+     },
+     {
+      "id": "o2",
+      "text": "Relatively flat",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Vertical"
+     },
+     {
+      "id": "o4",
+      "text": "Upward sloping"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Flat means a small price change produces a large quantity response.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q096"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.cls.q097",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The rubber band analogy is used to illustrate:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "That demand curves are curved"
+     },
+     {
+      "id": "o2",
+      "text": "That elastic goods stretch a lot in quantity when price moves",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "That prices bounce back"
+     },
+     {
+      "id": "o4",
+      "text": "That supply is flexible"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Elastic goods stretch; inelastic goods barely budge.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q097"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.calc.q098",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The formula for price elasticity of demand is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Change in price divided by change in quantity"
+     },
+     {
+      "id": "o2",
+      "text": "Percentage change in quantity demanded divided by percentage change in price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Total revenue divided by quantity"
+     },
+     {
+      "id": "o4",
+      "text": "Price times quantity"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Ed = %change in QD divided by %change in P.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q098"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.calc.q099",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Ed is technically negative. What do you do with the sign when classifying?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Treat the negative as inelastic"
+     },
+     {
+      "id": "o2",
+      "text": "Use the absolute value; the sign is a byproduct of the law of demand",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Add one to it"
+     },
+     {
+      "id": "o4",
+      "text": "Multiply by price"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The negative sign just reflects the inverse relationship.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q099"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.calc.q100",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Why does elasticity use percentage changes rather than dollar changes?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Percentages are easier to compute"
+     },
+     {
+      "id": "o2",
+      "text": "A $1 change means something different depending on the starting price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Dollars vary by country"
+     },
+     {
+      "id": "o4",
+      "text": "It is an accounting convention"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Gum from $1 to $2 is a 100 percent jump; a textbook from $100 to $101 is a 1 percent jump.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q100"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.calc.q101",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The critical threshold for classifying elasticity is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Ed = 0"
+     },
+     {
+      "id": "o2",
+      "text": "The absolute value of Ed = 1",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Ed = 100"
+     },
+     {
+      "id": "o4",
+      "text": "Ed equals the price"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Below 1 is inelastic, above 1 is elastic, exactly 1 is unit elastic.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q101"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.calc.q102",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A 10 percent price rise causes a 7 percent fall in smoking. Ed is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "-1.43, elastic"
+     },
+     {
+      "id": "o2",
+      "text": "-0.7, inelastic",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "-7, elastic"
+     },
+     {
+      "id": "o4",
+      "text": "-0.07, inelastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Minus 7 divided by plus 10 gives -0.7, and 0.7 is less than 1, so inelastic.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q102"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.calc.q103",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "If the absolute value of Ed is 2.5, demand is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Inelastic"
+     },
+     {
+      "id": "o2",
+      "text": "Elastic",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Unit elastic"
+     },
+     {
+      "id": "o4",
+      "text": "Perfectly inelastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Greater than 1 means quantity reacts more than price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q103"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.calc.q104",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Adult smokers versus youth smokers: whose demand is more inelastic?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Youth, because they have less money"
+     },
+     {
+      "id": "o2",
+      "text": "Adults, because they have more disposable income and a longer, stronger addiction",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "They are identical"
+     },
+     {
+      "id": "o4",
+      "text": "Neither is inelastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "So adult demand responds even less to a price change than youth demand.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q104"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.det.q105",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which is one of the four determinants of elasticity?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Government regulations"
+     },
+     {
+      "id": "o2",
+      "text": "Availability of close substitutes",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Number of producers"
+     },
+     {
+      "id": "o4",
+      "text": "The good's own price"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The four are necessity vs. luxury, share of income, availability of substitutes, and time.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q105"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.det.q106",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which is NOT one of the four determinants?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Necessity versus luxury"
+     },
+     {
+      "id": "o2",
+      "text": "Time"
+     },
+     {
+      "id": "o3",
+      "text": "Availability of close complements",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Share of income the good takes"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Complements are the trap. The real factor is substitutes.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q106"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.det.q107",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Government regulations is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "One of the four determinants"
+     },
+     {
+      "id": "o2",
+      "text": "Not a determinant of elasticity, though it can affect price or supply",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The most important determinant"
+     },
+     {
+      "id": "o4",
+      "text": "Only relevant in monopoly"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It is a common distractor on quizzes.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q107"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.det.q108",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Necessities tend to have demand that is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Elastic"
+     },
+     {
+      "id": "o2",
+      "text": "Inelastic",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Unit elastic"
+     },
+     {
+      "id": "o4",
+      "text": "Perfectly elastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Natural gas for heating: price rises, quantity demanded drops only a little.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q108"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.det.q109",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Cowboy boots are used in the videos as an example of:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "An inelastic necessity"
+     },
+     {
+      "id": "o2",
+      "text": "An elastic luxury",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A complement"
+     },
+     {
+      "id": "o4",
+      "text": "An inferior good"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Price up, quantity demanded drops a lot, because it is discretionary.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q109"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.det.q110",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Goods that take a larger share of your budget tend to be:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "More inelastic"
+     },
+     {
+      "id": "o2",
+      "text": "More elastic",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Unit elastic"
+     },
+     {
+      "id": "o4",
+      "text": "Unaffected by elasticity"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Steak and rent are elastic; after-dinner mints and toothpicks are inelastic.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q110"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.det.q111",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Steak versus after-dinner mints illustrates which determinant?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Time"
+     },
+     {
+      "id": "o2",
+      "text": "Share of income or budget",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Necessity versus luxury"
+     },
+     {
+      "id": "o4",
+      "text": "Availability of substitutes"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Both may feel essential to the meal, but only one is a big share of the budget.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q111"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.det.q112",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "\"Shoes\" as a broad category versus \"black high-top basketball shoes\" illustrates that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Categories are elastic and specific products are inelastic"
+     },
+     {
+      "id": "o2",
+      "text": "Categories are inelastic and specific products within them are elastic",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Both are perfectly elastic"
+     },
+     {
+      "id": "o4",
+      "text": "Elasticity does not depend on definition"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "There is no substitute for shoes in general, but plenty of substitutes for one specific style.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q112"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.det.q113",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "All goods are more elastic in the long run because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Prices rise over time"
+     },
+     {
+      "id": "o2",
+      "text": "Time lets people find substitutes and adjust behavior",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Incomes grow"
+     },
+     {
+      "id": "o4",
+      "text": "Supply becomes vertical"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Gasoline is the standard example: stuck with your commute short run, carpooling or a fuel-efficient car long run.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q113"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.rev.q115",
+   "v": 2,
+   "skill": "m5.rev",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "If demand is inelastic, a firm wanting to raise total revenue should:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Lower price"
+     },
+     {
+      "id": "o2",
+      "text": "Raise price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Leave price unchanged"
+     },
+     {
+      "id": "o4",
+      "text": "Exit the market"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity barely falls, so the price gain wins. This is the electric company.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q115"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.rev.q116",
+   "v": 2,
+   "skill": "m5.rev",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "If demand is elastic, a firm wanting to raise total revenue should:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Raise price"
+     },
+     {
+      "id": "o2",
+      "text": "Lower price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Leave price unchanged"
+     },
+     {
+      "id": "o4",
+      "text": "Reduce output"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity rises more than proportionally, so volume wins. This is the airlines.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q116"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.rev.q117",
+   "v": 2,
+   "skill": "m5.rev",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Electric companies raise prices and airlines cut them. Both can be correct because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "One is regulated and one is not"
+     },
+     {
+      "id": "o2",
+      "text": "The right move depends on the elasticity of demand each faces",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Airlines have higher costs"
+     },
+     {
+      "id": "o4",
+      "text": "Electricity is a public good"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The answer to \"raise or lower price\" is genuinely it depends.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q117"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.rev.q118",
+   "v": 2,
+   "skill": "m5.rev",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A tax on a good with inelastic demand will:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Sharply reduce quantity and raise little revenue"
+     },
+     {
+      "id": "o2",
+      "text": "Reduce quantity only slightly and raise substantial revenue",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Have no effect on quantity or revenue"
+     },
+     {
+      "id": "o4",
+      "text": "Eliminate the market"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Which is the classic reason governments tax goods like cigarettes for revenue.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q118"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.rev.q119",
+   "v": 2,
+   "skill": "m5.rev",
+   "unit": "elasticity",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Cigarette taxes aim at both revenue and discouraging smoking. The tension is that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Elastic response gives a health win but weak revenue; inelastic gives strong revenue but weak health impact",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Both goals are always achieved together"
+     },
+     {
+      "id": "o3",
+      "text": "Neither goal can be achieved"
+     },
+     {
+      "id": "o4",
+      "text": "Taxes do not affect behavior"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "You cannot fully get both, because they pull in opposite directions on elasticity.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q119"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.other.q120",
+   "v": 2,
+   "skill": "m5.other",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Income elasticity measures the responsiveness of purchases to a change in:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The good's own price"
+     },
+     {
+      "id": "o2",
+      "text": "Income",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The price of a substitute"
+     },
+     {
+      "id": "o4",
+      "text": "Production cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It classifies goods as superior, normal or inferior.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q120"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.other.q121",
+   "v": 2,
+   "skill": "m5.other",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Cross elasticity measures how purchases of one good respond to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Its own price"
+     },
+     {
+      "id": "o2",
+      "text": "A change in the price of another good",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A change in income"
+     },
+     {
+      "id": "o4",
+      "text": "A change in supply"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It distinguishes substitutes, like pizza and spaghetti, from complements, like hot dogs and ketchup.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q121"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.other.q122",
+   "v": 2,
+   "skill": "m5.other",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Hot dogs and ketchup, in the cross elasticity discussion, are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Substitutes"
+     },
+     {
+      "id": "o2",
+      "text": "Complements",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Inferior goods"
+     },
+     {
+      "id": "o4",
+      "text": "Unrelated"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "They are used together, so a price change in one moves demand for the other in the opposite direction.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q122"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.other.q123",
+   "v": 2,
+   "skill": "m5.other",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Economists use elasticities to describe consumer behavior. Businesses use them to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Set taxes"
+     },
+     {
+      "id": "o2",
+      "text": "Predict how consumers will react to price and income changes",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Measure profit"
+     },
+     {
+      "id": "o4",
+      "text": "Calculate cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That is the closing point of the elasticity material.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q123"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.cls.q124",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A source labels a diet cola \"inelastic\" and justifies it with \"many substitutes.\" This is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Correct"
+     },
+     {
+      "id": "o2",
+      "text": "Wrong; many substitutes means more elastic",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Correct only in the long run"
+     },
+     {
+      "id": "o4",
+      "text": "Unrelated to elasticity"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "One of two answer-key errors flagged in this module. It should be elastic.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "correction",
+    "legacy": "Q124",
+    "correction": "X3"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.cls.q125",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A source labels an expensive restaurant meal \"inelastic\" because it is a large part of your food budget. This is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Correct"
+     },
+     {
+      "id": "o2",
+      "text": "Wrong; a larger budget share means more elastic",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Correct because food is a necessity"
+     },
+     {
+      "id": "o4",
+      "text": "Unrelated"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "By the video's own rules it should be elastic. The auto repairs example, by contrast, is internally consistent.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "correction",
+    "legacy": "Q125",
+    "correction": "X3"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.rev.q327",
+   "v": 2,
+   "skill": "m5.rev",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Total revenue equals:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "P divided by Q"
+     },
+     {
+      "id": "o2",
+      "text": "P times Q",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Q divided by P"
+     },
+     {
+      "id": "o4",
+      "text": "P minus Q"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Which is why the elasticity of demand determines whether a price change raises or lowers it.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q327"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m5.read.q384",
+   "v": 2,
+   "skill": "m5.read",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Both markets face the same fall in price from $10 to $8. Which has more elastic demand?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Market A",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Market B"
+     },
+     {
+      "id": "o3",
+      "text": "They are identical"
+     },
+     {
+      "id": "o4",
+      "text": "Neither is elastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity rises from 100 to 180 in A but only to 115 in B. The bigger quantity response is the more elastic one.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q384"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gelastic",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m5.read.q385",
+   "v": 2,
+   "skill": "m5.read",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In Market A, quantity rises from 100 to 180 while price falls 20%. Demand there is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Inelastic"
+     },
+     {
+      "id": "o2",
+      "text": "Elastic",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Unit elastic"
+     },
+     {
+      "id": "o4",
+      "text": "Perfectly inelastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "An 80% quantity change against a 20% price change gives an absolute elasticity of 4, well above 1.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q385"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gelastic",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m5.read.q386",
+   "v": 2,
+   "skill": "m5.read",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In Market B, quantity rises from 100 to 115 while price falls 20%. Demand there is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Elastic"
+     },
+     {
+      "id": "o2",
+      "text": "Inelastic",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Unit elastic"
+     },
+     {
+      "id": "o4",
+      "text": "Perfectly elastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "15% divided by 20% gives 0.75, which is less than 1.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q386"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gelastic",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m5.read.q387",
+   "v": 2,
+   "skill": "m5.read",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A firm in Market B wants to raise total revenue. It should:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Lower price further"
+     },
+     {
+      "id": "o2",
+      "text": "Raise price, since demand is inelastic",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Leave price unchanged"
+     },
+     {
+      "id": "o4",
+      "text": "Exit the market"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "With inelastic demand quantity barely reacts, so the price gain outweighs the volume loss.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q387"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gelastic",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m5.read.q388",
+   "v": 2,
+   "skill": "m5.read",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Comparing the two curves, the more elastic demand curve is drawn:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Steeper"
+     },
+     {
+      "id": "o2",
+      "text": "Flatter",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Vertical"
+     },
+     {
+      "id": "o4",
+      "text": "Upward sloping"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A flat curve means a small price move produces a large quantity move.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q388"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gelastic",
+    "constructed": true
+   }
+  }
+ ]
+}

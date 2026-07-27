@@ -1,0 +1,1945 @@
+{
+ "v": 2,
+ "unit": "costs",
+ "items": [
+  {
+   "id": "m7.run.q156",
+   "v": 2,
+   "skill": "m7.run",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The distinction between short run and long run is about:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A fixed number of months"
+     },
+     {
+      "id": "o2",
+      "text": "How much time it takes to vary inputs",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Whether the firm is profitable"
+     },
+     {
+      "id": "o4",
+      "text": "The size of the firm"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The short run is a period too brief for some inputs to be varied.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q156"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.run.q157",
+   "v": 2,
+   "skill": "m7.run",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the short run a firm can:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Build a new plant"
+     },
+     {
+      "id": "o2",
+      "text": "Hire more workers but not build a new plant",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Change nothing"
+     },
+     {
+      "id": "o4",
+      "text": "Vary all inputs freely"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "You can hire today; you cannot get a new factory overnight.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q157"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.fv.q158",
+   "v": 2,
+   "skill": "m7.fv",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Fixed costs are best described as costs that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Change with output"
+     },
+     {
+      "id": "o2",
+      "text": "Do not change with output and cannot be avoided in the short run",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Are always zero"
+     },
+     {
+      "id": "o4",
+      "text": "Only apply in the long run"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Rent, machinery, R&D, and brand advertising are the examples given.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q158"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.fv.q159",
+   "v": 2,
+   "skill": "m7.fv",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Variable costs:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Stay the same regardless of output"
+     },
+     {
+      "id": "o2",
+      "text": "Change with the level of output",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Only occur in the long run"
+     },
+     {
+      "id": "o4",
+      "text": "Equal total cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Wages and raw materials. The pizza shop's cheese, dough, sauce and toppings.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q159"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "pizza-shop"
+  },
+  {
+   "id": "m7.fv.q160",
+   "v": 2,
+   "skill": "m7.fv",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The pizza shop's oven is an example of:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A variable cost"
+     },
+     {
+      "id": "o2",
+      "text": "A fixed cost",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A marginal cost"
+     },
+     {
+      "id": "o4",
+      "text": "An average cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "You own one regardless of how many pizzas you make.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q160"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "pizza-shop"
+  },
+  {
+   "id": "m7.fv.q161",
+   "v": 2,
+   "skill": "m7.fv",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Total cost equals:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Fixed cost minus variable cost"
+     },
+     {
+      "id": "o2",
+      "text": "Fixed cost plus variable cost",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Average cost times price"
+     },
+     {
+      "id": "o4",
+      "text": "Marginal cost times price"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TC = TFC + TVC.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q161"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.fv.q162",
+   "v": 2,
+   "skill": "m7.fv",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which business would you expect to have very low fixed costs?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A semiconductor fabrication plant"
+     },
+     {
+      "id": "o2",
+      "text": "A moving business renting trucks by the day",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "An airline"
+     },
+     {
+      "id": "o4",
+      "text": "A steel mill"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Renting by the day converts what would be fixed cost into variable cost.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q162"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.fv.q163",
+   "v": 2,
+   "skill": "m7.fv",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the barbershop example, fixed cost is $160 per day and each barber costs $80 per day. Total cost with two barbers is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$160"
+     },
+     {
+      "id": "o2",
+      "text": "$240"
+     },
+     {
+      "id": "o3",
+      "text": "$320",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$400"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "$160 fixed plus 2 times $80 variable, which is $160 + $160.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q163"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "barbershop"
+  },
+  {
+   "id": "m7.avg.q164",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Average total cost is calculated as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "TC times Q"
+     },
+     {
+      "id": "o2",
+      "text": "TC divided by Q",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "TC minus Q"
+     },
+     {
+      "id": "o4",
+      "text": "Change in TC divided by change in Q"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Cost per unit of output.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q164"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.avg.q165",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Average variable cost equals:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "VC divided by Q",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "VC times Q"
+     },
+     {
+      "id": "o3",
+      "text": "TC divided by Q"
+     },
+     {
+      "id": "o4",
+      "text": "FC divided by Q"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "AVC = VC / Q.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q165"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.avg.q166",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The identity linking the three averages is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "ATC = AVC minus AFC"
+     },
+     {
+      "id": "o2",
+      "text": "ATC = AVC plus AFC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "ATC = AVC times AFC"
+     },
+     {
+      "id": "o4",
+      "text": "AFC = ATC plus AVC"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Which rearranges to AFC = ATC minus AVC.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q166"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.avg.q167",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Pizza Shack has TFC $1,600 and TVC $2,400 producing 800 pizzas. ATC is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$3"
+     },
+     {
+      "id": "o2",
+      "text": "$5",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$2"
+     },
+     {
+      "id": "o4",
+      "text": "$8"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "$4,000 total cost divided by 800 pizzas.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q167"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "pizza-shack"
+  },
+  {
+   "id": "m7.avg.q168",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "For the same Pizza Shack figures, AVC is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$2"
+     },
+     {
+      "id": "o2",
+      "text": "$3",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$5"
+     },
+     {
+      "id": "o4",
+      "text": "$8"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "$2,400 divided by 800.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q168"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "pizza-shack"
+  },
+  {
+   "id": "m7.avg.q169",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "For the same Pizza Shack figures, AFC is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$2",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "$3"
+     },
+     {
+      "id": "o3",
+      "text": "$5"
+     },
+     {
+      "id": "o4",
+      "text": "$8"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "$1,600 divided by 800. And note $2 plus $3 equals the $5 ATC.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q169"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "pizza-shack"
+  },
+  {
+   "id": "m7.avg.q170",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Average fixed cost as output rises:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Rises steadily"
+     },
+     {
+      "id": "o2",
+      "text": "Falls, approaching zero asymptotically",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Stays constant"
+     },
+     {
+      "id": "o4",
+      "text": "First rises then falls"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "You are dividing a set amount by larger and larger quantities.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q170"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.avg.q171",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "AVC always lies below ATC because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "AVC is measured differently"
+     },
+     {
+      "id": "o2",
+      "text": "ATC equals AVC plus AFC, and AFC is positive",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "AVC excludes labor"
+     },
+     {
+      "id": "o4",
+      "text": "ATC is a long-run concept"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And the gap between them narrows as output grows, since AFC heads toward zero.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q171"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.avg.q172",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The vertical distance between the ATC and AVC curves equals:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Marginal cost"
+     },
+     {
+      "id": "o2",
+      "text": "Average fixed cost",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Total fixed cost"
+     },
+     {
+      "id": "o4",
+      "text": "Profit"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Because ATC minus AVC is AFC.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q172"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.avg.q173",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Why does ATC start high at low levels of output?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Wages are highest at first"
+     },
+     {
+      "id": "o2",
+      "text": "Total cost is dominated by fixed cost, spread over a tiny quantity",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Marginal cost is highest at first"
+     },
+     {
+      "id": "o4",
+      "text": "Firms are inefficient at first"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A tiny denominator against a large numerator.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q173"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.mc.q174",
+   "v": 2,
+   "skill": "m7.mc",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Marginal cost is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Total cost divided by quantity"
+     },
+     {
+      "id": "o2",
+      "text": "The change in total cost from producing one more unit",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Fixed cost per unit"
+     },
+     {
+      "id": "o4",
+      "text": "Revenue minus cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "MC = change in TC divided by change in Q.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q174"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.mc.q175",
+   "v": 2,
+   "skill": "m7.mc",
+   "unit": "costs",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Why is there no marginal cost at Q = 0?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Because fixed cost is zero there"
+     },
+     {
+      "id": "o2",
+      "text": "Because there is nothing to increase from",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Because output is undefined"
+     },
+     {
+      "id": "o4",
+      "text": "Because price is zero"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Marginal cost requires a previous unit to compare against.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q175"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.mc.q176",
+   "v": 2,
+   "skill": "m7.mc",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The reading calls marginal cost:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The least useful cost concept"
+     },
+     {
+      "id": "o2",
+      "text": "The single most important cost concept",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Identical to average cost"
+     },
+     {
+      "id": "o4",
+      "text": "Only relevant in monopoly"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Clifford agrees, saying the two that really matter are marginal cost and average total cost.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q176",
+    "unverifiedAttribution": true
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "clifford"
+  },
+  {
+   "id": "m7.mc.q177",
+   "v": 2,
+   "skill": "m7.mc",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the pizza shop table, total cost goes from $40 at one unit to $54 at two units. Marginal cost of the second unit is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$54"
+     },
+     {
+      "id": "o2",
+      "text": "$40"
+     },
+     {
+      "id": "o3",
+      "text": "$14",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$20"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "MC is the change in total cost, which is $54 minus $40.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q177"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "pizza-shop"
+  },
+  {
+   "id": "m7.shape.q178",
+   "v": 2,
+   "skill": "m7.shape",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The marginal cost curve is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Always rising"
+     },
+     {
+      "id": "o2",
+      "text": "Always falling"
+     },
+     {
+      "id": "o3",
+      "text": "U-shaped: falling then rising",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Horizontal"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The classic dips-then-climbs pattern.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q178"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.shape.q179",
+   "v": 2,
+   "skill": "m7.shape",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What explains the FALLING portion of the marginal cost curve?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Diminishing marginal returns"
+     },
+     {
+      "id": "o2",
+      "text": "Specialization, which raises marginal product",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Rising input prices"
+     },
+     {
+      "id": "o4",
+      "text": "Fixed costs"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "More workers allow specialization, so the cost of each additional unit falls.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "correction",
+    "legacy": "Q179",
+    "correction": "X6"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "beyond": true
+  },
+  {
+   "id": "m7.shape.q180",
+   "v": 2,
+   "skill": "m7.shape",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What explains the RISING portion of the marginal cost curve?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Specialization"
+     },
+     {
+      "id": "o2",
+      "text": "The law of diminishing marginal returns, since some resources are fixed",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Falling demand"
+     },
+     {
+      "id": "o4",
+      "text": "Rising fixed cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Clifford's video compresses this by attributing the whole U-shape to diminishing returns, which is loose.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "correction",
+    "legacy": "Q180",
+    "correction": "X6"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "clifford"
+  },
+  {
+   "id": "m7.shape.q181",
+   "v": 2,
+   "skill": "m7.shape",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The pull effect says that when MC is below ATC:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "ATC is pulled up"
+     },
+     {
+      "id": "o2",
+      "text": "ATC is pulled down",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "ATC is unchanged"
+     },
+     {
+      "id": "o4",
+      "text": "MC becomes vertical"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A below-average value drags the average down, like one low score on a quiz.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q181"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.shape.q182",
+   "v": 2,
+   "skill": "m7.shape",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Because of the pull effect, the MC curve crosses ATC at:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "ATC's maximum"
+     },
+     {
+      "id": "o2",
+      "text": "ATC's minimum",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The vertical axis"
+     },
+     {
+      "id": "o4",
+      "text": "Q = 0"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And the same logic applies to AVC.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q182"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.shape.q183",
+   "v": 2,
+   "skill": "m7.shape",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "When drawing cost curves for a test, MC should intersect:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Only ATC, at its minimum"
+     },
+     {
+      "id": "o2",
+      "text": "Only AVC, at its minimum"
+     },
+     {
+      "id": "o3",
+      "text": "Both ATC and AVC, each at its minimum",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Neither curve"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That is the stated graphing rule.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q183"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.box.q184",
+   "v": 2,
+   "skill": "m7.box",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At Q = 5, ATC is $14. Using the box method, total cost is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$14"
+     },
+     {
+      "id": "o2",
+      "text": "$70",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$19"
+     },
+     {
+      "id": "o4",
+      "text": "$2.80"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TC = ATC times Q, so $14 times 5.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q184"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.box.q185",
+   "v": 2,
+   "skill": "m7.box",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At Q = 5, AVC is $12. Variable cost is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$12"
+     },
+     {
+      "id": "o2",
+      "text": "$60",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$17"
+     },
+     {
+      "id": "o4",
+      "text": "$2.40"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "VC = AVC times Q.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q185"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.box.q186",
+   "v": 2,
+   "skill": "m7.box",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At Q = 5, total cost is $70 and variable cost is $60. Fixed cost is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$130"
+     },
+     {
+      "id": "o2",
+      "text": "$10",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$70"
+     },
+     {
+      "id": "o4",
+      "text": "$60"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Either AFC times Q, or simply TC minus VC.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q186"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.avg.q187",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A reading states ATC is $8 per haircut at 80 haircuts, with VC of $400 and FC of $160. The correct ATC is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$8"
+     },
+     {
+      "id": "o2",
+      "text": "$7",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$5"
+     },
+     {
+      "id": "o4",
+      "text": "$2"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "AVC is $5 and AFC is $2, so ATC is $7. The reading contains an arithmetic error.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "correction",
+    "legacy": "Q187",
+    "correction": "X5"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "barbershop"
+  },
+  {
+   "id": "m7.run.q316",
+   "v": 2,
+   "skill": "m7.run",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which input is typically fixed in the short run?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Labor hours"
+     },
+     {
+      "id": "o2",
+      "text": "Plant size and heavy equipment",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Raw materials"
+     },
+     {
+      "id": "o4",
+      "text": "Electricity usage"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "You can hire a worker tomorrow; you cannot build a factory tomorrow.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q316"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.run.q317",
+   "v": 2,
+   "skill": "m7.run",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Two firms face the same calendar month. Can their short runs differ in length?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "No, the short run is always the same period"
+     },
+     {
+      "id": "o2",
+      "text": "Yes, because the short run depends on how long it takes each firm to vary its inputs",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Only if they are in different countries"
+     },
+     {
+      "id": "o4",
+      "text": "Only in monopoly"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It is defined by input flexibility, not by a number of months.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q317"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.run.q318",
+   "v": 2,
+   "skill": "m7.run",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the short run, fixed costs are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Avoidable by cutting output"
+     },
+     {
+      "id": "o2",
+      "text": "Unavoidable",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Zero"
+     },
+     {
+      "id": "o4",
+      "text": "Proportional to output"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Which is exactly why they drop out of the shutdown decision.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q318"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m7.read.q328",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At an output of 6, what is this firm's total cost?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$12"
+     },
+     {
+      "id": "o2",
+      "text": "$54"
+     },
+     {
+      "id": "o3",
+      "text": "$72",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$96"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TC = ATC x Q = $12 x 6 = $72. Read ATC off the graph, then multiply by the quantity.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q328"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q329",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At an output of 6, what is variable cost?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$9"
+     },
+     {
+      "id": "o2",
+      "text": "$54",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$72"
+     },
+     {
+      "id": "o4",
+      "text": "$18"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "VC = AVC x Q = $9 x 6 = $54.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q329"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q330",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At an output of 6, what is this firm's fixed cost?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$3"
+     },
+     {
+      "id": "o2",
+      "text": "$18",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$54"
+     },
+     {
+      "id": "o4",
+      "text": "$72"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Two routes to it. AFC = ATC - AVC = $12 - $9 = $3, so FC = $3 x 6 = $18. Or TC - VC = $72 - $54 = $18.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q330"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q331",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At an output of 6, what is average fixed cost?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$3",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "$9"
+     },
+     {
+      "id": "o3",
+      "text": "$12"
+     },
+     {
+      "id": "o4",
+      "text": "$18"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "AFC is the vertical distance between ATC and AVC: $12 - $9 = $3.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q331"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q332",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The vertical gap between the ATC and AVC curves represents:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Marginal cost"
+     },
+     {
+      "id": "o2",
+      "text": "Average fixed cost",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Profit"
+     },
+     {
+      "id": "o4",
+      "text": "Total fixed cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Because ATC = AVC + AFC, the gap between them is AFC. It narrows as output rises.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q332"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q333",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At an output of 6, MC is $16 and ATC is $12. This tells you ATC is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Falling"
+     },
+     {
+      "id": "o2",
+      "text": "Rising",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "At its minimum"
+     },
+     {
+      "id": "o4",
+      "text": "Constant"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "MC above ATC pulls the average up. ATC's minimum is back where MC crossed it, to the left of 6.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q333"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q334",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which curve on this graph falls continuously and approaches zero?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "MC"
+     },
+     {
+      "id": "o2",
+      "text": "ATC"
+     },
+     {
+      "id": "o3",
+      "text": "AVC"
+     },
+     {
+      "id": "o4",
+      "text": "AFC",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "AFC is a fixed amount divided by ever larger quantities, so it declines asymptotically toward zero.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q334"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q335",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which curve cuts both of the U-shaped average curves at their lowest points?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "ATC"
+     },
+     {
+      "id": "o2",
+      "text": "AVC"
+     },
+     {
+      "id": "o3",
+      "text": "MC",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "AFC"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The pull effect. Below the average it drags the average down, above it pushes the average up, so it must cross at the minimum.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q335"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  }
+ ]
+}

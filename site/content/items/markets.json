@@ -1,0 +1,4454 @@
+{
+ "v": 2,
+ "unit": "markets",
+ "items": [
+  {
+   "id": "m2.dq.q001",
+   "v": 2,
+   "skill": "m2.dq",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "In this course, \"demand\" refers to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The quantity buyers purchase at one particular price"
+     },
+     {
+      "id": "o2",
+      "text": "The entire relationship between price and quantity across a range of prices",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The total amount of a good available in the market"
+     },
+     {
+      "id": "o4",
+      "text": "How strongly consumers want a good"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Demand is the whole curve or schedule. Quantity demanded is the single point at one specific price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q001"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.dq.q002",
+   "v": 2,
+   "skill": "m2.dq",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "\"Quantity demanded\" refers to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The whole demand schedule"
+     },
+     {
+      "id": "o2",
+      "text": "One point on the demand curve, at one specific price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The maximum buyers could ever purchase"
+     },
+     {
+      "id": "o4",
+      "text": "Demand plus supply"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity demanded is one point at one price. Mixing the two terms up is the error the chapter warns about most.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q002"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.dq.q003",
+   "v": 2,
+   "skill": "m2.dq",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A newspaper reports \"demand for coffee fell after the price rose.\" What is wrong with that sentence?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Nothing, it is correctly stated"
+     },
+     {
+      "id": "o2",
+      "text": "A price rise causes a fall in quantity demanded, not a fall in demand",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Demand cannot fall, only supply can"
+     },
+     {
+      "id": "o4",
+      "text": "It should say quantity supplied"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The good's own price changed, so this is a movement along the curve — a change in quantity demanded.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q003"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.eff.q004",
+   "v": 2,
+   "skill": "m2.eff",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The law of demand states that price and quantity demanded:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Move in the same direction"
+     },
+     {
+      "id": "o2",
+      "text": "Move in opposite directions",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Are unrelated"
+     },
+     {
+      "id": "o4",
+      "text": "Are always equal"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "An inverse relationship, which is why the demand curve slopes downward.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q004"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.eff.q005",
+   "v": 2,
+   "skill": "m2.eff",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The substitution effect says that when a good's price rises:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Consumers switch toward relatively cheaper alternatives, so quantity demanded falls",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Consumers' real purchasing power rises"
+     },
+     {
+      "id": "o3",
+      "text": "The whole demand curve shifts left"
+     },
+     {
+      "id": "o4",
+      "text": "Producers substitute cheaper inputs"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Price of fish rises, people buy chicken or beef instead, so quantity demanded of fish falls.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q005"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.eff.q006",
+   "v": 2,
+   "skill": "m2.eff",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The income effect says that when a good's price falls:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Consumers earn more money"
+     },
+     {
+      "id": "o2",
+      "text": "Real purchasing power rises, so consumers can buy more",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The demand curve shifts right"
+     },
+     {
+      "id": "o4",
+      "text": "Firms earn more revenue"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Your dollar stretches further, so quantity demanded rises. Note your income did not actually change.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q006"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.eff.q007",
+   "v": 2,
+   "skill": "m2.eff",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The income effect and the substitution effect both produce:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shifts of the demand curve"
+     },
+     {
+      "id": "o2",
+      "text": "Movements along a single demand curve",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Shifts of the supply curve"
+     },
+     {
+      "id": "o4",
+      "text": "Changes in equilibrium quantity only"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Both explain the downward slope, so both operate along one curve. They are movements, never shifts.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q007"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.eff.q008",
+   "v": 2,
+   "skill": "m2.eff",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "What is the difference between the income effect and income as a determinant?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "They are the same thing"
+     },
+     {
+      "id": "o2",
+      "text": "The income effect means your dollars buy more; income as a determinant means you literally have more dollars",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The income effect shifts the curve; income as a determinant moves along it"
+     },
+     {
+      "id": "o4",
+      "text": "Only one of them exists"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "McGlasson makes this distinction explicitly. The effect is a movement; the determinant is a shift.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q008"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.sm.q009",
+   "v": 2,
+   "skill": "m2.sm",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A change in the good's own price causes:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A shift of the demand curve"
+     },
+     {
+      "id": "o2",
+      "text": "A movement along the demand curve",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Both a shift and a movement"
+     },
+     {
+      "id": "o4",
+      "text": "No change at all"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Own price moves you along the curve. Everything else shifts it.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q009"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.sm.q010",
+   "v": 2,
+   "skill": "m2.sm",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "A rightward shift of the demand curve means:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A decrease in demand"
+     },
+     {
+      "id": "o2",
+      "text": "An increase in demand",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "An increase in quantity demanded only"
+     },
+     {
+      "id": "o4",
+      "text": "A fall in price"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Right means increase. Judge it by where the curve lands on the quantity axis.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q010"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.sm.q011",
+   "v": 2,
+   "skill": "m2.sm",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At the same price, consumers now buy more of a good. This is best described as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A movement up the demand curve"
+     },
+     {
+      "id": "o2",
+      "text": "A movement down the demand curve"
+     },
+     {
+      "id": "o3",
+      "text": "A rightward shift of the demand curve",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "A leftward shift of the demand curve"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Buying more at an unchanged price is exactly what a rightward shift means.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q011"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.sm.q012",
+   "v": 2,
+   "skill": "m2.sm",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which of the following is NOT a determinant of demand?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Consumer income"
+     },
+     {
+      "id": "o2",
+      "text": "Tastes and preferences"
+     },
+     {
+      "id": "o3",
+      "text": "The price of the good itself",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Expectations about future prices"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The good's own price is deliberately excluded. That exclusion is the whole point of the determinant list.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q012"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q013",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "For a normal good, an increase in consumer income causes demand to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shift left"
+     },
+     {
+      "id": "o2",
+      "text": "Shift right",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Stay put while quantity demanded rises"
+     },
+     {
+      "id": "o4",
+      "text": "Become vertical"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Most goods are normal: more income means more demand at every price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q013"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q014",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "An inferior good is one where:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Quality is poor"
+     },
+     {
+      "id": "o2",
+      "text": "Demand falls when income rises",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Demand rises when its price rises"
+     },
+     {
+      "id": "o4",
+      "text": "There are no substitutes"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It is about the income relationship, not quality. Course examples: generic groceries, used cars, apartment rentals.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q014"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q015",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The price of tea rises. Tea and coffee are substitutes. Demand for coffee will:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shift left"
+     },
+     {
+      "id": "o2",
+      "text": "Shift right",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Not change"
+     },
+     {
+      "id": "o4",
+      "text": "Become perfectly elastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "When a substitute becomes more expensive, buyers move toward your good, so its demand shifts right.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q015"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q016",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The price of gasoline rises. Gasoline and SUVs are complements. Demand for SUVs will:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shift right"
+     },
+     {
+      "id": "o2",
+      "text": "Shift left",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Not change"
+     },
+     {
+      "id": "o4",
+      "text": "Move along the curve"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "When a complement gets pricier, demand for the paired good falls, shifting left.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q016"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q017",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "An aging population raises demand for hearing aids and nursing homes. The determinant is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Income"
+     },
+     {
+      "id": "o2",
+      "text": "Tastes and preferences"
+     },
+     {
+      "id": "o3",
+      "text": "Size and composition of the population",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Expectations"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "More buyers of a particular type entering the market shifts demand right.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q017"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q018",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A hurricane forecast causes people to buy batteries and bottled water today. The determinant is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Income"
+     },
+     {
+      "id": "o2",
+      "text": "Expectations about the future",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Price of a substitute"
+     },
+     {
+      "id": "o4",
+      "text": "Number of producers"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Expecting future scarcity or higher prices pulls purchases into the present, shifting today's demand right.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q018"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q019",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Consumers expect car prices to rise next year. Today's demand for cars:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shifts right",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Shifts left"
+     },
+     {
+      "id": "o3",
+      "text": "Does not move until prices actually rise"
+     },
+     {
+      "id": "o4",
+      "text": "Moves along the curve"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Do not skip the word \"expect.\" The expected future price is a different variable from the current price on the axis.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q019"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q020",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the expectations case, what if the expected price rise never actually happens?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The earlier shift is reversed retroactively"
+     },
+     {
+      "id": "o2",
+      "text": "It is irrelevant, because consumers already acted on the expectation",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Demand never shifted in the first place"
+     },
+     {
+      "id": "o4",
+      "text": "The supply curve shifts instead"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Being wrong later does not undo the buying that already occurred. She ties this to financial markets.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q020"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q021",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Chicken consumption rose while beef consumption fell between 1980 and 2014. The determinant at work is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Income"
+     },
+     {
+      "id": "o2",
+      "text": "Tastes and preferences",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Number of consumers"
+     },
+     {
+      "id": "o4",
+      "text": "Expectations"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A favorable change in tastes shifts demand right; an unfavorable one shifts it left.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q021"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q022",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A salmonella scare hits the chicken market. Demand for chicken:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shifts right"
+     },
+     {
+      "id": "o2",
+      "text": "Shifts left",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Moves down along the curve"
+     },
+     {
+      "id": "o4",
+      "text": "Is unaffected"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "An unfavorable change in tastes and preferences shifts demand left.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q022"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.two.q023",
+   "v": 2,
+   "skill": "m2.two",
+   "unit": "markets",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Free community college tuition raises demand for textbooks. Why is this a shift rather than a movement?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Because textbook prices fell"
+     },
+     {
+      "id": "o2",
+      "text": "Because the price that changed was tuition, not the price of textbooks",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Because students buy more of everything"
+     },
+     {
+      "id": "o4",
+      "text": "Because supply shifted first"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A related good's price change is always a shift in your market. Only the good's own price produces a movement.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q023"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.two.q024",
+   "v": 2,
+   "skill": "m2.two",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the tuition and textbooks example, tuition is best described as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The price of a substitute for textbooks"
+     },
+     {
+      "id": "o2",
+      "text": "The price of a complement to textbooks",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "An input cost for publishers"
+     },
+     {
+      "id": "o4",
+      "text": "A determinant of supply"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Tuition is the price of college courses, and textbooks complement courses.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q024"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.two.q025",
+   "v": 2,
+   "skill": "m2.two",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In a two-market problem, where does the movement along a curve occur?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "In the target market"
+     },
+     {
+      "id": "o2",
+      "text": "In the market where the own price actually changed",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "In both markets"
+     },
+     {
+      "id": "o4",
+      "text": "In neither market"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Start where the price changed, show the movement there, then trace the consequence into the target market as a shift.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q025"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.two.q026",
+   "v": 2,
+   "skill": "m2.two",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "New car prices rise, so demand for used cars shifts right. In the new-car market, what happened?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Demand shifted left"
+     },
+     {
+      "id": "o2",
+      "text": "Quantity demanded fell as buyers moved along the curve",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Supply shifted right"
+     },
+     {
+      "id": "o4",
+      "text": "Nothing"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Own price rose in the new-car market, so it is a movement. The consequence lands in the used-car market as a shift.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q026"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.two.q027",
+   "v": 2,
+   "skill": "m2.two",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "PG&E raises electricity rates, raising demand for home solar panels. The determinant is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Tastes and preferences"
+     },
+     {
+      "id": "o2",
+      "text": "Income"
+     },
+     {
+      "id": "o3",
+      "text": "Price of a related good, a substitute",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Number of consumers"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Grid electricity and home solar are substitutes, so a higher grid price shifts solar demand right.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q027"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q028",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "During the pandemic, gyms closed and demand for at-home exercise equipment rose. The determinant is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Price of a complement"
+     },
+     {
+      "id": "o2",
+      "text": "Tastes and preferences",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Income"
+     },
+     {
+      "id": "o4",
+      "text": "Expectations"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Preferences changed. The equipment's own price never moved, yet buyers wanted more at that price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q028"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q029",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "COVID guidelines caused people to stop using public transportation. McGlasson identifies the determinant as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Number of consumers, though tastes and preferences could also be argued",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Income, definitively"
+     },
+     {
+      "id": "o3",
+      "text": "Price of a substitute, definitively"
+     },
+     {
+      "id": "o4",
+      "text": "Expectations"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "She notes people exited the market, and explicitly allows that tastes and preferences is defensible too.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q029"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m2.det.q030",
+   "v": 2,
+   "skill": "m2.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Across her screencasts McGlasson says \"non-income determinants.\" What should she be saying?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Non-quantity determinants"
+     },
+     {
+      "id": "o2",
+      "text": "Non-price determinants",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Non-market determinants"
+     },
+     {
+      "id": "o4",
+      "text": "Nothing, the phrase is correct"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A terminology slip. Her list and logic are right; only the label is wrong.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "correction",
+    "legacy": "Q030",
+    "correction": "X1"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.sq.q031",
+   "v": 2,
+   "skill": "m3.sq",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The law of supply describes a relationship that is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Inverse and merely correlational"
+     },
+     {
+      "id": "o2",
+      "text": "Positive and causal",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Inverse and causal"
+     },
+     {
+      "id": "o4",
+      "text": "Undefined"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Price and quantity supplied move together, and McGlasson stresses that a price rise actively leads to a rise in quantity supplied.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q031"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.sq.q032",
+   "v": 2,
+   "skill": "m3.sq",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the textbook's gasoline example, suppliers offer 500 million gallons at $1.00 and 720 million at $2.20. This illustrates:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A shift of the supply curve"
+     },
+     {
+      "id": "o2",
+      "text": "The law of supply as a movement along one curve",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A change in technology"
+     },
+     {
+      "id": "o4",
+      "text": "A subsidy"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Only the good's own price changed, so this traces out points on a single supply curve.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q032"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.sq.q033",
+   "v": 2,
+   "skill": "m3.sq",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "McGlasson uses \"producers,\" \"suppliers\" and \"firms\":",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "To mean three different things"
+     },
+     {
+      "id": "o2",
+      "text": "Interchangeably, to mean the same thing",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "To distinguish market structures"
+     },
+     {
+      "id": "o4",
+      "text": "To separate short run from long run"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Worth knowing in case a quiz swaps between them.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q033"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.chain.q034",
+   "v": 2,
+   "skill": "m3.chain",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Fill in the chain: price rises, so total revenue rises, so ___ rises, so firms supply more.",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Total cost"
+     },
+     {
+      "id": "o2",
+      "text": "Profit",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Average fixed cost"
+     },
+     {
+      "id": "o4",
+      "text": "Quantity demanded"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TR = P x Q rises, and since Profit = TR - TC, profit rises, which is the incentive to produce more.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q034"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.chain.q035",
+   "v": 2,
+   "skill": "m3.chain",
+   "unit": "markets",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "If an exam asks you to EXPLAIN why the supply curve slopes upward, the expected answer is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Because of the law of supply"
+     },
+     {
+      "id": "o2",
+      "text": "The revenue and profit chain: price, then TR, then profit, then incentive, then quantity supplied",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Because of diminishing returns"
+     },
+     {
+      "id": "o4",
+      "text": "Because of the income and substitution effects"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Citing the law of supply just restates the fact. The chain is the explanation, and it parallels the two effects on the demand side.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q035"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.chain.q036",
+   "v": 2,
+   "skill": "m3.chain",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The income and substitution effects are to demand as ___ is to supply.",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The law of diminishing returns"
+     },
+     {
+      "id": "o2",
+      "text": "The revenue and profit chain",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The pull effect"
+     },
+     {
+      "id": "o4",
+      "text": "Allocative efficiency"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Each is the mechanism that explains why its curve slopes the way it does.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q036"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q037",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which is NOT one of McGlasson's six determinants of supply?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Number of producers"
+     },
+     {
+      "id": "o2",
+      "text": "Technology"
+     },
+     {
+      "id": "o3",
+      "text": "Consumer income",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Subsidies"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Consumer income is a demand determinant. Her six are input prices, number of producers, technology, taxes, subsidies, and expectations.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q037"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q038",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The price of computer chips rises in the electric vehicle market. Supply of EVs:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shifts right"
+     },
+     {
+      "id": "o2",
+      "text": "Shifts left",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Moves along the curve"
+     },
+     {
+      "id": "o4",
+      "text": "Is unaffected"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Input cost up, so profit down, so supply shifts left.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q038"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q039",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "GM and Ford both enter the electric vehicle market. Supply:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shifts left"
+     },
+     {
+      "id": "o2",
+      "text": "Shifts right",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Moves up along the curve"
+     },
+     {
+      "id": "o4",
+      "text": "Becomes vertical"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "More producers means more supplied at every price, so the curve shifts right.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q039"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q040",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "New technology lets a firm produce 200 units per hour for the same $100 that used to produce 100 units. Per-unit cost goes from:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$1.00 to $2.00, so supply shifts left"
+     },
+     {
+      "id": "o2",
+      "text": "$1.00 to $0.50, so supply shifts right",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$0.50 to $1.00, so supply shifts left"
+     },
+     {
+      "id": "o4",
+      "text": "Unchanged"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Cost per unit halves, the margin doubles at the same market price, and supply shifts right.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q040"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q041",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A wind energy subsidy causes supply to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shift left, because government is involved"
+     },
+     {
+      "id": "o2",
+      "text": "Shift right, because it lowers per-unit cost",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Move along the curve"
+     },
+     {
+      "id": "o4",
+      "text": "Become perfectly inelastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A subsidy pays the firm per unit, effectively subtracting from cost, so profit rises and supply shifts right.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q041"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q042",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Taxes and subsidies are described as mirror images because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Both are set by government"
+     },
+     {
+      "id": "o2",
+      "text": "A tax adds to per-unit cost and a subsidy subtracts from it",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Both shift demand"
+     },
+     {
+      "id": "o4",
+      "text": "Both change the slope of the supply curve"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "They work in opposite directions on cost, and both produce parallel shifts.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q042"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q043",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A per-unit tax produces a shift that is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Parallel, with the same slope and a new intercept",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Steeper, with a new slope"
+     },
+     {
+      "id": "o3",
+      "text": "Flatter, with a new slope"
+     },
+     {
+      "id": "o4",
+      "text": "Rotational around the origin"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Both taxes and subsidies shift the curve parallel to itself.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q043"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q044",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Gas car makers expect prices to fall next year. Today's supply:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shifts left, because future profit is lower"
+     },
+     {
+      "id": "o2",
+      "text": "Shifts right, because they produce more now while price is still high",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Does not move"
+     },
+     {
+      "id": "o4",
+      "text": "Moves along the curve"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "They pull production forward to sell while the price is favorable, shifting today's supply right.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q044"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q045",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "McGlasson notes her oil taxation example is hypothetical because in reality oil is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Banned"
+     },
+     {
+      "id": "o2",
+      "text": "Subsidized rather than taxed",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Not traded internationally"
+     },
+     {
+      "id": "o4",
+      "text": "Perfectly inelastic"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "She flags it so you do not take the example as a factual claim about policy.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q045",
+    "unverifiedAttribution": true
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.dir.q046",
+   "v": 2,
+   "skill": "m3.dir",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "How should you judge whether a shifted supply curve is an increase or a decrease?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "By whether it looks higher on the price axis"
+     },
+     {
+      "id": "o2",
+      "text": "By where it lands on the quantity axis",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "By its slope"
+     },
+     {
+      "id": "o4",
+      "text": "By the direction of the arrow only"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "She hammers this twice, with computer chips and with oil taxes. A curve can look higher and still be a decrease.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q046"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.dir.q047",
+   "v": 2,
+   "skill": "m3.dir",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A supply curve shifts so that at every price a smaller quantity is supplied. This is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "An increase in supply"
+     },
+     {
+      "id": "o2",
+      "text": "A decrease in supply",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "An increase in quantity supplied"
+     },
+     {
+      "id": "o4",
+      "text": "A movement along the curve"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Less at every price is a leftward shift, which is a decrease.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q047"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.dir.q048",
+   "v": 2,
+   "skill": "m3.dir",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which of these causes a movement along the supply curve rather than a shift?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A new production technology"
+     },
+     {
+      "id": "o2",
+      "text": "A rise in the good's own market price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A per-unit tax"
+     },
+     {
+      "id": "o4",
+      "text": "More firms entering"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Only the good's own price produces a movement.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q048"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q049",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "OpenStax names two supply shifters not on McGlasson's list of six. They are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Income and expectations"
+     },
+     {
+      "id": "o2",
+      "text": "Natural conditions and weather, plus government regulation",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Substitutes and complements"
+     },
+     {
+      "id": "o4",
+      "text": "Advertising and branding"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A drought damaging Chinese wheat is the weather example; regulations raise costs and shift supply left.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q049"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q050",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "OpenStax uses Green Revolution seeds as an example of which determinant?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Taxes"
+     },
+     {
+      "id": "o2",
+      "text": "Technology",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Number of producers"
+     },
+     {
+      "id": "o4",
+      "text": "Expectations"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "They lowered production costs, shifting supply right.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q050"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q051",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "McGlasson says the supply determinants are essentially any factor affecting:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Consumer taste"
+     },
+     {
+      "id": "o2",
+      "text": "Cost of production",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Population size"
+     },
+     {
+      "id": "o4",
+      "text": "Elasticity"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Which is why off-list items like advertising costs still count.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q051"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.conv.q052",
+   "v": 2,
+   "skill": "m3.conv",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "On any graph you hand in, McGlasson requires:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Only the curves labeled"
+     },
+     {
+      "id": "o2",
+      "text": "Only the axes labeled"
+     },
+     {
+      "id": "o3",
+      "text": "Both axes labeled and every curve labeled by name",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Neither, as long as arrows are drawn"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Labeling curves S1 and S2 means a reader can tell the direction of change even with no arrow.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q052"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.conv.q053",
+   "v": 2,
+   "skill": "m3.conv",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "If you submit a correct graph with no written explanation, McGlasson considers the answer:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Complete"
+     },
+     {
+      "id": "o2",
+      "text": "Gray area, and therefore incomplete",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Worth full credit"
+     },
+     {
+      "id": "o4",
+      "text": "Better than a written answer alone"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "She says this explicitly. The cause-and-effect flowchart is required, not optional.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q053"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.sq.q054",
+   "v": 2,
+   "skill": "m3.sq",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Supply is to quantity supplied as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A point is to a curve"
+     },
+     {
+      "id": "o2",
+      "text": "A curve is to a point",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A shift is to a slope"
+     },
+     {
+      "id": "o4",
+      "text": "Cost is to revenue"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Supply is the entire relationship; quantity supplied is one point on it.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q054"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.chain.q055",
+   "v": 2,
+   "skill": "m3.chain",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A drop in input costs raises profit at every price. The immediate consequence for the firm is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Reduced incentive to produce"
+     },
+     {
+      "id": "o2",
+      "text": "Increased incentive to produce, so supply shifts right",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A movement down the supply curve"
+     },
+     {
+      "id": "o4",
+      "text": "A fall in quantity demanded"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Lower cost means higher profit at each price, and higher profit is the incentive to supply more.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q055"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q056",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Input prices for AI cloud computing drop 30 percent. The determinant is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Technology"
+     },
+     {
+      "id": "o2",
+      "text": "Price of resources and inputs",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Number of producers"
+     },
+     {
+      "id": "o4",
+      "text": "Expectations"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Lower input costs mean lower total cost, higher profit, and a rightward shift from S1 to S2.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q056"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.conv.q057",
+   "v": 2,
+   "skill": "m3.conv",
+   "unit": "markets",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Why does McGlasson prefer handwritten graphs?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "They are faster to grade"
+     },
+     {
+      "id": "o2",
+      "text": "They capture the full labeling detail",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "They cannot be copied"
+     },
+     {
+      "id": "o4",
+      "text": "Digital graphs are banned"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Several assignments state the work should be done longhand on paper.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q057"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.det.q058",
+   "v": 2,
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A rise in the cost of capital equipment for carmakers causes supply to shift:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Right, and equilibrium price to fall"
+     },
+     {
+      "id": "o2",
+      "text": "Left, and equilibrium price to rise",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Right, and equilibrium quantity to rise"
+     },
+     {
+      "id": "o4",
+      "text": "Not at all"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Cost up, profit down, supply left, so price rises and quantity falls.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q058"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.sq.q059",
+   "v": 2,
+   "skill": "m3.sq",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which statement correctly uses the terminology?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Supply rose because the price rose"
+     },
+     {
+      "id": "o2",
+      "text": "Quantity supplied rose because the price rose",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Supply rose because quantity supplied rose"
+     },
+     {
+      "id": "o4",
+      "text": "Quantity supplied rose because technology improved"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A price change moves you along the curve, so the correct phrase is quantity supplied.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q059"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m3.conv.q060",
+   "v": 2,
+   "skill": "m3.conv",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Curve labeling in this course uses:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Letters only, like A and B"
+     },
+     {
+      "id": "o2",
+      "text": "Subscript notation, like S1 and S2, D1 and D2",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Colors only"
+     },
+     {
+      "id": "o4",
+      "text": "No labels once arrows are drawn"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Subscripts on curves, prices, quantities and equilibria: S1/S2, D1/D2, P1/P2, Q1/Q2, E1/E2.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q060"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.def.q061",
+   "v": 2,
+   "skill": "m4.def",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Equilibrium is defined as the point where:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Demand equals supply"
+     },
+     {
+      "id": "o2",
+      "text": "Quantity demanded equals quantity supplied",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Price equals quantity"
+     },
+     {
+      "id": "o4",
+      "text": "Total revenue equals total cost"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Never say demand equals supply. Those are entire curves; only the quantities can be equal, and only at one point.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q061"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.def.q062",
+   "v": 2,
+   "skill": "m4.def",
+   "unit": "markets",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Why is \"demand equals supply\" wrong?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Because they are measured in different units"
+     },
+     {
+      "id": "o2",
+      "text": "Because demand and supply are entire curves, not single values",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Because supply is always larger"
+     },
+     {
+      "id": "o4",
+      "text": "Because it only applies in the long run"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Each curve is a whole set of price and quantity pairs, so they cannot be equal to each other as numbers.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q062"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.def.q063",
+   "v": 2,
+   "skill": "m4.def",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The market-clearing price is the price at which:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Sellers sell all they want and buyers buy all they want",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Profit is maximized"
+     },
+     {
+      "id": "o3",
+      "text": "Consumer surplus is zero"
+     },
+     {
+      "id": "o4",
+      "text": "Supply is vertical"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "That is the equilibrium price by another name.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q063"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.def.q064",
+   "v": 2,
+   "skill": "m4.def",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "According to the screencasts, a market is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Almost always in equilibrium"
+     },
+     {
+      "id": "o2",
+      "text": "More often out of equilibrium than in it",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Never in equilibrium"
+     },
+     {
+      "id": "o4",
+      "text": "In equilibrium only in the long run"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "And equilibrium keeps moving as demand and supply change.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q064"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.def.q065",
+   "v": 2,
+   "skill": "m4.def",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The equilibrium price and the prevailing price:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Are always the same"
+     },
+     {
+      "id": "o2",
+      "text": "Can differ, since chocolate bars might sell at $2.00 or $0.40 for a time",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Are the same only under a price ceiling"
+     },
+     {
+      "id": "o4",
+      "text": "Cannot be compared"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The theory says the market eventually returns, not that it is always there.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q065"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "chocolate"
+  },
+  {
+   "id": "m4.dis.q066",
+   "v": 2,
+   "skill": "m4.dis",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A surplus occurs when:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Quantity demanded exceeds quantity supplied"
+     },
+     {
+      "id": "o2",
+      "text": "Quantity supplied exceeds quantity demanded",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Price is below equilibrium"
+     },
+     {
+      "id": "o4",
+      "text": "Demand shifts right"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Also called excess supply or overproduction, and it happens when price is above equilibrium.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q066"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.dis.q067",
+   "v": 2,
+   "skill": "m4.dis",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A shortage occurs when price is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Above equilibrium"
+     },
+     {
+      "id": "o2",
+      "text": "Below equilibrium",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Exactly at equilibrium"
+     },
+     {
+      "id": "o4",
+      "text": "Irrelevant to shortages"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity demanded exceeds quantity supplied, so buyers compete and price gets bid up.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q067"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.dis.q068",
+   "v": 2,
+   "skill": "m4.dis",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the chocolate market with P* = $1.20 and Q* = 300, price is set at $1.60 where QD = 200 and QS = 400. The surplus is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "600"
+     },
+     {
+      "id": "o2",
+      "text": "200",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "400"
+     },
+     {
+      "id": "o4",
+      "text": "100"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Surplus is QS minus QD, so 400 - 200 = 200.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q068"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "chocolate"
+  },
+  {
+   "id": "m4.dis.q069",
+   "v": 2,
+   "skill": "m4.dis",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the same chocolate market at a price of $0.80, QD = 400 and QS = 200. This is a:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Surplus of 200"
+     },
+     {
+      "id": "o2",
+      "text": "Shortage of 200",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Shortage of 600"
+     },
+     {
+      "id": "o4",
+      "text": "Equilibrium"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity demanded exceeds quantity supplied by 200 units.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q069"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "example": "chocolate"
+  },
+  {
+   "id": "m4.dis.q070",
+   "v": 2,
+   "skill": "m4.dis",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A shortage is measured in:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Dollars"
+     },
+     {
+      "id": "o2",
+      "text": "Units of quantity",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Percentage points"
+     },
+     {
+      "id": "o4",
+      "text": "Price per unit"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It is a quantity gap, not a dollar amount. The deadweight loss screencast gets this wrong.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q070"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.adj.q071",
+   "v": 2,
+   "skill": "m4.adj",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "During the return from a surplus to equilibrium, the curves:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Both shift left"
+     },
+     {
+      "id": "o2",
+      "text": "Do not shift at all; you move along them",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Both shift right"
+     },
+     {
+      "id": "o4",
+      "text": "Rotate"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "This is the classic exam trap. Only the good's own price is changing, so QD and QS slide along fixed curves.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q071"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.adj.q072",
+   "v": 2,
+   "skill": "m4.adj",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "When sellers cut price to clear a surplus, they:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Cut straight to the equilibrium price immediately"
+     },
+     {
+      "id": "o2",
+      "text": "Cut incrementally, only as much as needed",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Cut below equilibrium to be safe"
+     },
+     {
+      "id": "o4",
+      "text": "Raise price instead"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Two percent, then five, then ten. They want the maximum price they can still get.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q072",
+    "unverifiedAttribution": true
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.adj.q073",
+   "v": 2,
+   "skill": "m4.adj",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Adjustment out of a shortage is initiated on which side?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The demand side",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "The supply side, as sellers raise price"
+     },
+     {
+      "id": "o3",
+      "text": "Neither; government intervenes"
+     },
+     {
+      "id": "o4",
+      "text": "Both simultaneously and equally"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Sellers see the excess demand and raise price, nominally to ration supply, really because buyers will pay more.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q073",
+    "rekeyed": "The notes state the mechanism explicitly — \"Buyers compete for scarce units, bid the price up\" — and the Phoenix 2005 case is bidding wars. Another item in the same bank already explains it that way. The legacy key said the supply side."
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.adj.q074",
+   "v": 2,
+   "skill": "m4.adj",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the shortage case, as price rises from $0.80 toward $1.20:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "QS falls and QD rises"
+     },
+     {
+      "id": "o2",
+      "text": "QS rises and QD falls",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Both fall"
+     },
+     {
+      "id": "o4",
+      "text": "Both rise"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Higher price raises TR, raises profit, and brings existing sellers to produce more and outsiders to enter, while buyers slide back up the demand curve.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q074"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.adj.q075",
+   "v": 2,
+   "skill": "m4.adj",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The self-regulating market mechanism was named by Adam Smith as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The visible hand"
+     },
+     {
+      "id": "o2",
+      "text": "The invisible hand",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The market clearing rule"
+     },
+     {
+      "id": "o4",
+      "text": "The law of one price"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The crossing of the two curves is what he was describing.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q075"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.adj.q076",
+   "v": 2,
+   "skill": "m4.adj",
+   "unit": "markets",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Under the theory, both surplus and shortage states are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Stable and long-lasting"
+     },
+     {
+      "id": "o2",
+      "text": "Unsustainable",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Impossible"
+     },
+     {
+      "id": "o4",
+      "text": "Caused by government"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Neither can just sit there; the adjustment process is what returns the market to equilibrium.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q076"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.adj.q077",
+   "v": 2,
+   "skill": "m4.adj",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The return to equilibrium happens:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "In one jump"
+     },
+     {
+      "id": "o2",
+      "text": "As a series of incremental adjustments",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Only when government intervenes"
+     },
+     {
+      "id": "o4",
+      "text": "Only in the long run"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Which is why the screencast walks price down through intermediate steps rather than straight to P*.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q077"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.dis.q078",
+   "v": 2,
+   "skill": "m4.dis",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In Phoenix in 2005, homes sold within hours amid bidding wars. This indicates price was:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Above equilibrium, creating a surplus"
+     },
+     {
+      "id": "o2",
+      "text": "Below equilibrium, creating a shortage",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "At equilibrium"
+     },
+     {
+      "id": "o4",
+      "text": "Fixed by a price floor"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Buyer competition bidding price up is the signature of a shortage.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q078"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.dis.q079",
+   "v": 2,
+   "skill": "m4.dis",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In Phoenix in 2008, homes sat unsold for months. This indicates:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A shortage"
+     },
+     {
+      "id": "o2",
+      "text": "A surplus, with price above equilibrium",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Equilibrium"
+     },
+     {
+      "id": "o4",
+      "text": "A price ceiling"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Excess supply at the prevailing price is a surplus, which puts downward pressure on price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q079"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.four.q080",
+   "v": 2,
+   "skill": "m4.four",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Step one of the four-step process is to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Identify the determinant"
+     },
+     {
+      "id": "o2",
+      "text": "Draw the initial graph with labeled axes, D1 and S1, and mark P1 and Q1",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Shift a curve"
+     },
+     {
+      "id": "o4",
+      "text": "State the conclusion"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Establish the starting point before changing anything.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q080"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.four.q081",
+   "v": 2,
+   "skill": "m4.four",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Step two of the four-step process is to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shift the curve"
+     },
+     {
+      "id": "o2",
+      "text": "Determine whether the change is a demand-side or supply-side determinant",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Read the new equilibrium"
+     },
+     {
+      "id": "o4",
+      "text": "Draw the graph"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "You need to know which curve is moving before you can move it.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q081"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.four.q082",
+   "v": 2,
+   "skill": "m4.four",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The final step of the process requires you to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Erase the original curve"
+     },
+     {
+      "id": "o2",
+      "text": "Identify P2 and Q2 and state a conclusion in words",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Calculate elasticity"
+     },
+     {
+      "id": "o4",
+      "text": "Compute total surplus"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A graph alone is not an answer; you must say what happened to price and to quantity.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q082"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.four.q083",
+   "v": 2,
+   "skill": "m4.four",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "News that caffeine has health benefits hits the coffee market. The result is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "D shifts right, so price rises and quantity rises",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "D shifts left, so price falls and quantity falls"
+     },
+     {
+      "id": "o3",
+      "text": "S shifts right, so price falls"
+     },
+     {
+      "id": "o4",
+      "text": "No change"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Tastes and preferences increase, shifting demand right, raising both P and Q.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q083"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.four.q084",
+   "v": 2,
+   "skill": "m4.four",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Gas prices rise, and gas is a complement to cars. In the car market:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "D shifts right, P and Q rise"
+     },
+     {
+      "id": "o2",
+      "text": "D shifts left, P and Q fall",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "S shifts left, P rises and Q falls"
+     },
+     {
+      "id": "o4",
+      "text": "Nothing happens"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A pricier complement reduces demand for cars, so the curve shifts left and both P and Q fall.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q084"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.four.q085",
+   "v": 2,
+   "skill": "m4.four",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The cost of roasting beans falls in the coffee market. The result is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "S shifts right, price falls and quantity rises",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "S shifts left, price rises and quantity falls"
+     },
+     {
+      "id": "o3",
+      "text": "D shifts right, price rises"
+     },
+     {
+      "id": "o4",
+      "text": "No change"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Cost down, profit up, supply up, so the curve shifts right, lowering price and raising quantity.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q085"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.four.q086",
+   "v": 2,
+   "skill": "m4.four",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The cost of capital equipment rises for carmakers. The result is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "S shifts right, P falls and Q rises"
+     },
+     {
+      "id": "o2",
+      "text": "S shifts left, P rises and Q falls",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "D shifts left, P falls and Q falls"
+     },
+     {
+      "id": "o4",
+      "text": "No change"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Cost up, profit down, supply left, so price rises and quantity falls.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q086"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.both.q087",
+   "v": 2,
+   "skill": "m4.both",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Demand and supply both increase. What happens to equilibrium quantity?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "It definitely rises",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "It definitely falls"
+     },
+     {
+      "id": "o3",
+      "text": "It is ambiguous"
+     },
+     {
+      "id": "o4",
+      "text": "It stays the same"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Both shifts push quantity the same way, so the quantity result is definite.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q087"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.both.q088",
+   "v": 2,
+   "skill": "m4.both",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Demand and supply both increase. What happens to equilibrium price?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "It definitely rises"
+     },
+     {
+      "id": "o2",
+      "text": "It definitely falls"
+     },
+     {
+      "id": "o3",
+      "text": "It is ambiguous and depends on the relative size of the two shifts",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "It stays exactly the same"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The two shifts push price in opposite directions, so you cannot say without knowing magnitudes.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q088"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.both.q089",
+   "v": 2,
+   "skill": "m4.both",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the e-bike problem, a manufacturing breakthrough and expanded bike lanes both occur. The determinants are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Technology for supply, tastes and preferences for demand",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Taxes for supply, income for demand"
+     },
+     {
+      "id": "o3",
+      "text": "Expectations for both"
+     },
+     {
+      "id": "o4",
+      "text": "Number of producers for both"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The breakthrough lowers production cost and the infrastructure raises consumer preference.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q089"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.def.q090",
+   "v": 2,
+   "skill": "m4.def",
+   "unit": "markets",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "In one numerical example both P and Q come out to 3. McGlasson cautions that this is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A general rule for equilibrium"
+     },
+     {
+      "id": "o2",
+      "text": "A coincidence with no meaning",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Proof of unit elasticity"
+     },
+     {
+      "id": "o4",
+      "text": "An error in the textbook"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Do not read anything into equilibrium price and quantity happening to match.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q090",
+    "unverifiedAttribution": true
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ]
+  },
+  {
+   "id": "m4.read.q365",
+   "v": 2,
+   "skill": "m4.read",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "On this graph, which curve has shifted and in which direction?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Supply, to the right"
+     },
+     {
+      "id": "o2",
+      "text": "Supply, to the left"
+     },
+     {
+      "id": "o3",
+      "text": "Demand, to the right",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Demand, to the left"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "D1 has moved out to D2. Judge the direction by where the curve lands on the quantity axis.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q365"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gshift",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m4.read.q366",
+   "v": 2,
+   "skill": "m4.read",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What is the new equilibrium price and quantity?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$12 and 400"
+     },
+     {
+      "id": "o2",
+      "text": "$16 and 600",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$16 and 400"
+     },
+     {
+      "id": "o4",
+      "text": "$12 and 600"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Read E2, where D2 crosses S1.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q366"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gshift",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m4.read.q367",
+   "v": 2,
+   "skill": "m4.read",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What happened to equilibrium price and quantity?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Both fell"
+     },
+     {
+      "id": "o2",
+      "text": "Price rose, quantity fell"
+     },
+     {
+      "id": "o3",
+      "text": "Both rose",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Price fell, quantity rose"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Price went from $12 to $16 and quantity from 400 to 600, which is the standard result of a demand increase.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q367"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gshift",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m4.read.q368",
+   "v": 2,
+   "skill": "m4.read",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Did supply change on this graph?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Yes, supply increased"
+     },
+     {
+      "id": "o2",
+      "text": "Yes, supply decreased"
+     },
+     {
+      "id": "o3",
+      "text": "No. Quantity supplied rose through a movement along the unchanged S1",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "No, quantity supplied is unchanged"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The supply curve never moved. Producers slid up it in response to the higher price.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q368"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gshift",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m4.read.q369",
+   "v": 2,
+   "skill": "m4.read",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which of these could have caused the change shown?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A fall in the price of an input"
+     },
+     {
+      "id": "o2",
+      "text": "A rise in consumer income, for a normal good",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A new production technology"
+     },
+     {
+      "id": "o4",
+      "text": "A per-unit tax on producers"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The other three are supply determinants, and supply did not shift here.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q369"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gshift",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m4.read.q370",
+   "v": 2,
+   "skill": "m4.read",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "If instead this had been drawn as a leftward shift of demand, what would happen?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Price and quantity would both rise"
+     },
+     {
+      "id": "o2",
+      "text": "Price and quantity would both fall",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Price would rise and quantity fall"
+     },
+     {
+      "id": "o4",
+      "text": "Nothing would change"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A demand decrease moves equilibrium down along the supply curve, lowering both.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q370"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gshift",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m2.read.q389",
+   "v": 2,
+   "skill": "m2.read",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Moving from point A to point B on this graph is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A shift of the demand curve"
+     },
+     {
+      "id": "o2",
+      "text": "A movement along the demand curve",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "An increase in demand"
+     },
+     {
+      "id": "o4",
+      "text": "A decrease in demand"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Both points sit on the same curve D1, so nothing has shifted.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q389"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmove",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m2.read.q390",
+   "v": 2,
+   "skill": "m2.read",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What must have caused the move from A to B?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Consumer income rose"
+     },
+     {
+      "id": "o2",
+      "text": "The good's own price fell",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The price of a substitute rose"
+     },
+     {
+      "id": "o4",
+      "text": "Tastes changed"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Only a change in the good's own price moves you along the curve. All three other options would shift it.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q390"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmove",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m2.read.q391",
+   "v": 2,
+   "skill": "m2.read",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The correct way to describe the change from A to B is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "An increase in demand"
+     },
+     {
+      "id": "o2",
+      "text": "An increase in quantity demanded",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A decrease in demand"
+     },
+     {
+      "id": "o4",
+      "text": "A rightward shift"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Movement along the curve is always a change in quantity demanded, never a change in demand.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q391"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmove",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m2.read.q392",
+   "v": 2,
+   "skill": "m2.read",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "If consumer income rose instead, how would this graph change?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "We would move from A to B along D1"
+     },
+     {
+      "id": "o2",
+      "text": "A new curve D2 would be drawn to the right of D1",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "D1 would become steeper"
+     },
+     {
+      "id": "o4",
+      "text": "Nothing would change"
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Income is a determinant, and determinants shift the whole curve rather than moving you along it.",
+    "steps": []
+   },
+   "hints": [],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q392"
+   },
+   "needs": [
+    "hints",
+    "steps"
+   ],
+   "figure": {
+    "ref": "gmove",
+    "constructed": true
+   }
+  }
+ ]
+}
