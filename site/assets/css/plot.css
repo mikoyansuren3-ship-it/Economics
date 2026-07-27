@@ -1,0 +1,256 @@
+/* ============================================================================
+   Interactive diagrams.
+
+   Curve colours live only in here and only inside <svg>. Nothing in this file
+   uses --correct or --incorrect: a graph never turns green.
+   ========================================================================= */
+
+.wg {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-md);
+  padding: var(--sp-4) var(--sp-4) var(--sp-3);
+  margin: 0 0 var(--sp-6);
+  box-shadow: var(--shadow-1);
+}
+
+.wg-plot { margin: 0; }
+
+.wg svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  touch-action: manipulation;
+}
+
+.wg svg.is-dragging { user-select: none; }
+.wg svg.is-dragging .hd-pill { fill: var(--ink); }
+
+.wg figcaption {
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin-top: var(--sp-2);
+}
+
+/* ---------------------------------------------------------------- axes -- */
+
+.wg .gl { stroke: var(--paper-grid); stroke-width: 1; fill: none; }
+.wg .gl-em { stroke: var(--rule-strong); stroke-width: 1.2; }
+.wg .ax { stroke: var(--ink); stroke-width: 1.4; fill: none; stroke-linecap: square; }
+
+.wg .lbl {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  fill: var(--ink-faint);
+}
+.wg .lbl.sm { font-size: 10px; }
+
+.wg .axname {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  fill: var(--ink-faint);
+  letter-spacing: .04em;
+}
+
+/* ------------------------------------------------------- curve semantics -- */
+
+.wg .cv { stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+.wg .cv-demand  { stroke: var(--demand); }
+.wg .cv-supply  { stroke: var(--supply); }
+.wg .cv-social  { stroke: var(--flag); }
+.wg .cv-cost    { stroke: var(--curve-ink); }
+.wg .cv-revenue { stroke: var(--demand); }
+.wg .cv-neutral { stroke: var(--curve-ink); }
+
+/* MC / ATC / AVC need to be told apart without colour doing all the work, so they
+   differ in weight and dash as well as tone. */
+.wg .cv[data-tone="mc"]  { stroke: var(--curve-ink); stroke-width: 2.6; }
+.wg .cv[data-tone="atc"] { stroke: #7b5ea7; stroke-width: 2.2; }
+.wg .cv[data-tone="avc"] { stroke: var(--curve-dash); stroke-width: 1.9; stroke-dasharray: 5 4; }
+.wg .cv[data-tone="afc"] { stroke: var(--curve-dash); stroke-width: 1.6; stroke-dasharray: 2 3; }
+.wg .cv[data-tone="mr"]  { stroke: var(--demand); stroke-width: 1.9; stroke-dasharray: 6 4; }
+
+:root[data-theme="dark"] .wg .cv[data-tone="atc"] { stroke: #b49ce0; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .wg .cv[data-tone="atc"] { stroke: #b49ce0; }
+}
+
+.wg .cv-dashed { stroke-dasharray: 6 4; }
+.wg .cv-ghost  { opacity: .34; stroke-dasharray: 4 4; }
+
+.wg .cv-label {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 500;
+}
+.wg .cv-label.cv-demand  { fill: var(--demand); }
+.wg .cv-label.cv-supply  { fill: var(--supply); }
+.wg .cv-label.cv-social  { fill: var(--flag); }
+.wg .cv-label.cv-cost,
+.wg .cv-label.cv-neutral { fill: var(--curve-ink); }
+
+/* -------------------------------------------------------------- regions -- */
+
+.wg .rg { stroke: none; }
+.wg .rg-demand  { fill: var(--demand); fill-opacity: .13; }
+.wg .rg-supply  { fill: var(--supply); fill-opacity: .13; }
+.wg .rg-flag    { fill: var(--flag);   fill-opacity: .16; }
+.wg .rg-neutral { fill: var(--curve-ink); fill-opacity: .10; }
+.wg .rg-loss    { fill: var(--flag);   fill-opacity: .22; }
+
+.wg .rg-label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  fill: var(--ink-soft);
+  font-weight: 500;
+}
+
+/* --------------------------------------------------------------- guides -- */
+
+.wg .gd { stroke: var(--curve-dash); stroke-width: 1.1; fill: none; }
+.wg .gd-dash { stroke-dasharray: 4 3; }
+
+.wg .pt { fill: var(--ink); }
+.wg .pt-demand { fill: var(--demand); }
+.wg .pt-supply { fill: var(--supply); }
+.wg .pt-flag   { fill: var(--flag); }
+.wg .pt-label { font-family: var(--font-mono); font-size: 11px; fill: var(--ink); }
+.wg .axis-mark { font-family: var(--font-mono); font-size: 11px; fill: var(--ink); font-weight: 500; }
+
+/* -------------------------------------------------------------- handles -- */
+
+.wg .hd-bar { stroke: var(--flag); stroke-width: 2; stroke-dasharray: 7 4; fill: none; }
+.wg .hd-demand .hd-bar { stroke: var(--demand); }
+.wg .hd-supply .hd-bar { stroke: var(--supply); }
+
+.wg .hd-pill {
+  fill: var(--surface);
+  stroke: var(--flag);
+  stroke-width: 1.6;
+}
+.wg .hd-demand .hd-pill { stroke: var(--demand); }
+.wg .hd-supply .hd-pill { stroke: var(--supply); }
+
+.wg .hd-grip { stroke: var(--ink-ghost); stroke-width: 1; }
+
+.wg .hd-hit:focus-visible {
+  outline: 2.5px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* ------------------------------------------------------------ hit areas -- */
+
+.wg .ht { cursor: pointer; }
+.wg .ht:hover  { fill: var(--ink); fill-opacity: .07; }
+.wg .ht:focus-visible {
+  outline: 2.5px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+.wg .ht[data-state="picked"]   { fill: var(--ink); fill-opacity: .12; stroke: var(--ink); stroke-width: 2; }
+.wg .ht[data-state="dimmed"]   { opacity: .35; }
+
+/* -------------------------------------------------------------- controls -- */
+
+.wg-ctl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3) var(--sp-5);
+  margin-top: var(--sp-4);
+}
+.wg-ctl:empty { display: none; }
+
+.wg-slider {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--sp-1) var(--sp-3);
+  align-items: center;
+  flex: 1 1 240px;
+  min-width: 200px;
+}
+
+.wg-slider-name {
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.wg-slider-out {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--ink);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.wg-slider input[type="range"] {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-height: 44px;   /* the whole control stays a comfortable touch target */
+  accent-color: var(--flag);
+  background: transparent;
+}
+
+/* -------------------------------------------------------------- readout -- */
+
+/* Each reading is a dt/dd pair inside its own wrapper, so the row wraps instead of
+   forcing one column per reading and overflowing. `dl > div` is valid HTML5. */
+.wg-read {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(124px, 1fr));
+  gap: var(--sp-3) var(--sp-4);
+  margin: var(--sp-4) 0 0;
+  padding-top: var(--sp-3);
+  border-top: 1px solid var(--rule-soft);
+}
+.wg-read:empty { display: none; }
+
+.wg-read > div { min-width: 0; }
+
+.wg-read dt {
+  font-family: var(--font-mono);
+  font-size: var(--fs-3xs);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 2px;
+}
+.wg-read dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.wg-read dd[data-tone="demand"] { color: var(--demand); }
+.wg-read dd[data-tone="supply"] { color: var(--supply); }
+.wg-read dd[data-tone="flag"]   { color: var(--flag); }
+.wg-read dd[data-tone="muted"]  { color: var(--ink-soft); font-weight: 500; }
+
+@media (max-width: 520px) {
+  .wg-read { grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); }
+  .wg-read dd { font-size: var(--fs-base); }
+}
+
+/* --------------------------------------------------------------- motion -- */
+
+@media (prefers-reduced-motion: no-preference) {
+  .wg .cv, .wg .rg { transition: d var(--dur-base) var(--ease-standard); }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
