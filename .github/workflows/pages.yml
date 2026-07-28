@@ -1,0 +1,58 @@
+# Publish the course to GitHub Pages.
+#
+# The site is static with no build step — `site/` is uploaded as-is. Every path in it is
+# relative, so it works from the /Economics/ subpath Pages serves it on.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Let the deployment use the Pages environment, and nothing more.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time. In-progress runs are allowed to finish rather than being cancelled,
+# so a half-uploaded artifact never becomes the live site.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      # These are the checks that would let a regression reach the student: a grader bug, a
+      # question bank that can be answered without economics, or a content string that
+      # renders wrong. None of them need dependencies installed.
+      - name: Unit tests
+        run: npm test
+      - name: Item lint
+        run: node tools/lint-items.mjs --strict
+      - name: Markup lint
+        run: npm run lint:emk
+      - name: Guessability
+        run: node tools/guessability.mjs
+
+  deploy:
+    needs: verify
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
