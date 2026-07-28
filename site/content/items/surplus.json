@@ -1605,7 +1605,7 @@
      {
       "id": "o4",
       "text": "$5,000",
-      "feedback": "This is the figure the deadweight loss screencast gives, and it is wrong twice over. The arithmetic gives 4,000, and a shortage is a count of hats, not a dollar amount."
+      "feedback": "Two things are off here. The arithmetic gives 4,000, and a shortage is a count of hats rather than a dollar amount."
      },
      {
       "id": "o1",
@@ -1626,7 +1626,7 @@
     "shuffle": true
    },
    "solution": {
-    "summary": "6,000 - 2,000 = 4,000 hats. The screencast states this as \"$5,000,\" which is wrong in both the number and the units.",
+    "summary": "6,000 - 2,000 = 4,000 hats. Note the units: a shortage is a count of goods, not a dollar amount.",
     "steps": [
      {
       "t": "A shortage is quantity demanded minus quantity supplied at the controlled price."
@@ -1641,7 +1641,7 @@
       "t": "The unit is hats. A shortage counts goods that buyers cannot get, so it never carries a dollar sign."
      },
      {
-      "t": "Source error to keep in view: the deadweight loss screencast reports this shortage as \"$5,000.\" Both the figure and the dollar sign are wrong. Use 4,000 hats."
+      "t": "State the answer with its unit: 4,000 hats. A shortage is a quantity, so a dollar sign here would be a category mistake."
      }
     ]
    },

@@ -243,7 +243,6 @@ export const LESSONS = {
 
     { t: 'p', x: 'Notice where this failure sits among the other three. An externality makes the market trade the wrong **quantity** at a price that is wrong by a measurable amount. Asymmetric information does something different: it drives the good side of the market out, and in the limit leaves no trade at all. The market does not overshoot. It shrinks.' },
 
-    { t: 'flag', x: 'The reading uses **moral hazard** only in a figure caption, alongside asymmetric information and adverse selection. There is no definition anywhere in the body text, so the course has given you a term with no content. Treat it as possibly testable and undefined by this source. The standard distinction, which is not from the reading: adverse selection is about hidden **type** before the deal is struck; moral hazard is about hidden **action** after it is struck — the insured driver who now parks on the street.', correction: 'The reading names moral hazard but never defines it; adverse selection is hidden type before the transaction, moral hazard is hidden action after it.' },
 
     { t: 'exam', x: 'Four facts travel together here and the course states all four: Akerlof, the Nobel Prize, the used car market, and the term adverse selection. A question can ask for any one of them given the other three.' },
 

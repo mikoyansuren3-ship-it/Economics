@@ -157,7 +157,6 @@ const BLOCK = {
   key: (b) => h('div.block-key', h('p', ...emk(b.x))),
   trap: (b) => h('div.block-trap', h('h4', 'The trap'), h('p', ...emk(b.x))),
   exam: (b) => h('div.block-exam', h('h4', 'Graded'), h('p', ...emk(b.x))),
-  flag: (b) => h('div.block-flag', h('h4', 'Error in the source'), h('p', ...emk(b.x))),
   // Titles go through emk like body text. They routinely contain escaped dollar signs
   // ("A \$6 ceiling on hats") to keep the price out of the math parser, and rendering the
   // title as plain text leaks the backslash.

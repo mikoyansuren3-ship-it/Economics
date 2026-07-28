@@ -339,17 +339,16 @@ a { color: var(--ink); text-decoration-color: var(--rule-strong); text-underline
 
 /* ------------------------------------------------------------ prose blocks -- */
 
-.block-key, .block-trap, .block-exam, .block-flag, .block-example {
+.block-key, .block-trap, .block-exam, .block-example {
   border-radius: var(--r-xs); padding: var(--sp-4); margin: 0 0 var(--sp-4);
   border: 1px solid var(--rule); background: var(--surface);
 }
 .block-key { border-left: 3px solid var(--ink); }
 .block-trap { background: var(--incorrect-tint); border-color: var(--incorrect-border); }
 .block-exam { background: var(--surface-alt); border-style: dashed; border-color: var(--rule-strong); }
-.block-flag { background: var(--flag-tint); border-color: var(--flag-border); }
 .block-example { background: var(--surface-alt); }
-.block-key > :last-child, .block-trap > :last-child, .block-exam > :last-child,
-.block-flag > :last-child, .block-example > :last-child { margin-bottom: 0; }
+.block-key > :last-child, .block-trap > :last-child,
+.block-exam > :last-child, .block-example > :last-child { margin-bottom: 0; }
 
 .block-chain {
   display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2);
@@ -478,7 +477,6 @@ th { font-family: var(--font-mono); font-size: var(--fs-3xs); letter-spacing: .1
 .pl-sol-summary { font-size: var(--fs-sm); color: var(--ink-soft); }
 .pl-steps { margin: var(--sp-2) 0 0; padding-left: 20px; font-size: var(--fs-sm); }
 .pl-steps li { margin-bottom: var(--sp-2); }
-.pl-correction { font-size: var(--fs-xs); color: var(--flag); margin-top: var(--sp-2); }
 
 .pl-actions { display: flex; flex-wrap: wrap; gap: var(--sp-3); margin-top: var(--sp-5); }
 .pl-todo { color: var(--ink-soft); font-style: italic; }

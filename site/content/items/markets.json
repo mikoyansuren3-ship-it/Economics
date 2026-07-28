@@ -2028,76 +2028,6 @@
    }
   },
   {
-   "id": "m2.det.q030",
-   "v": 2,
-   "skill": "m2.det",
-   "unit": "markets",
-   "difficulty": 1,
-   "type": "choice",
-   "prompt": "Across her screencasts McGlasson says \"non-income determinants.\" What should she be saying?",
-   "payload": {
-    "options": [
-     {
-      "id": "o1",
-      "text": "Nothing: the phrase is correct exactly as she says it",
-      "feedback": "Her list and her logic are right, but the label is not. Income is one determinant among several."
-     },
-     {
-      "id": "o2",
-      "text": "Non-price determinants, the factors other than the good's own price",
-      "correct": true
-     },
-     {
-      "id": "o3",
-      "text": "Non-quantity determinants, the factors other than the quantity traded",
-      "feedback": "Quantity is not what the list excludes. The list excludes the good's own price."
-     },
-     {
-      "id": "o4",
-      "text": "Non-market determinants, the factors outside the market itself",
-      "feedback": "Every determinant on the list is a market factor. The excluded item is the good's own price."
-     }
-    ],
-    "shuffle": true
-   },
-   "solution": {
-    "summary": "A terminology slip in the source. Her list and logic are right; only the label is wrong.",
-    "steps": [
-     {
-      "t": "The list she is introducing contains income, tastes, expectations, related prices, and the number and composition of consumers."
-     },
-     {
-      "t": "Income is a member of that list, so 'non-income' cannot be its name."
-     },
-     {
-      "t": "What every member has in common is that none of them is the good's own price."
-     },
-     {
-      "t": "So the correct label is non-price determinants. This is a recorded error in the course materials: she says 'non-income' throughout, and the label alone is wrong."
-     }
-    ]
-   },
-   "hints": [
-    {
-     "t": "Check whether income appears on the list she is describing.",
-     "reveals": "orient"
-    },
-    {
-     "t": "The list is defined by what it excludes, and it excludes exactly one variable.",
-     "reveals": "rule"
-    },
-    {
-     "t": "Find the one variable that is on no determinant list, and name the label after it.",
-     "reveals": "method"
-    }
-   ],
-   "provenance": {
-    "level": "correction",
-    "legacy": "Q030",
-    "correction": "X1"
-   }
-  },
-  {
    "id": "m3.sq.q031",
    "v": 2,
    "skill": "m3.sq",
@@ -4841,7 +4771,7 @@
      {
       "id": "o3",
       "text": "Dollars, like the revenue that was lost",
-      "feedback": "A dollar figure is what the Module 6 screencast mistakenly reports. A shortage counts units."
+      "feedback": "A shortage counts units, so the answer cannot be a dollar figure."
      },
      {
       "id": "o4",
@@ -4852,7 +4782,7 @@
     "shuffle": true
    },
    "solution": {
-    "summary": "A shortage is a quantity gap, not a dollar amount. The Module 6 screencast gets this wrong.",
+    "summary": "A shortage is a quantity gap, not a dollar amount.",
     "steps": [
      {
       "t": "A shortage is defined as QD minus QS at the posted price."
@@ -4864,7 +4794,7 @@
       "t": "On the graph it is the horizontal distance between the two curves at that price, measured on the quantity axis."
      },
      {
-      "t": "The Module 6 deadweight loss screencast reports the hats shortage as '$5,000.' Both parts are wrong: the figure is 4,000, and the unit is hats, not dollars."
+      "t": "Check the units as well as the arithmetic: the answer is 4,000 hats, not $4,000. A shortage counts goods, not money."
      }
     ]
    },

@@ -302,9 +302,6 @@ export function createPlayer(host, opts) {
       steps.length
         ? h('ol.pl-steps', ...steps.map((s) => h('li', ...emk(s.t ?? s))))
         : null,
-      state.item.provenance?.correction
-        ? h('p.pl-correction', 'This question reproduces a known error in the course materials.')
-        : null,
     );
   }
 

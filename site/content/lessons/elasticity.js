@@ -201,9 +201,7 @@ export const LESSONS = {
 
     { t: 'h', x: 'Two answer keys that contradict the videos\' own rules' },
 
-    { t: 'flag', x: 'An official key labelled **Diet Frizzy Cola price-inelastic**, and justified it with "many substitutes". By the video\'s own determinant 3, many substitutes means **more elastic**. The correct answer is **elastic**. This was later confirmed as an error by the quiz content itself.', correction: 'X3' },
 
-    { t: 'flag', x: 'The same key labelled **an expensive restaurant meal inelastic**, and justified it with "a large portion of your food budget". By determinant 2, a larger budget share also means **more elastic**. The correct answer is **elastic**. Also later confirmed as an error.', correction: 'X4' },
 
     { t: 'p', x: 'A third item in the same set — **auto repairs on your only car**, labelled inelastic because it is a necessity — is **correct and internally consistent**. Keep it beside the other two. It is the control case that shows the pattern is learnable rather than something you have to memorise item by item.' },
 

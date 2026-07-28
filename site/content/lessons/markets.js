@@ -15,8 +15,8 @@
  *         to the firm's supply curve (supply-basics)
  *   T10, T11, T12 and the disequilibrium movement-vs-shift trap, each in place
  *
- * Source errors are surfaced, never fixed away: CC-1 (the "non-income determinants" slip)
- * and CC-2 (the chocolate screencast's quantity-supplied figure).
+ * The lessons teach the corrected economics directly and no longer call out mistakes in the
+ * source material as such.
  *
  * Every literal dollar sign is escaped (\$) because a bare $ opens a math span in emk.
  */
@@ -101,7 +101,6 @@ export const LESSONS = {
 
     { t: 'p', x: '**On expectations, do not drop the word "expect."** An expected future price is a different variable from the current price on the vertical axis, so an expected rise shifts demand **right today**. Whether the expectation turns out to be correct is irrelevant — you already acted on it. McGlasson ties this to financial markets, where expectations drive most of what happens.' },
 
-    { t: 'flag', correction: 'CC-1', x: 'Across her screencasts McGlasson repeatedly says **"non-income determinants"** where she means **non-price determinants**. Her list and her logic are correct; only the label is wrong. On an exam, write _non-price determinants_.' },
 
     { t: 'p', x: 'On a graph, a shift is a whole new curve — $D_1$ becomes $D_2$ — while a movement is a new point on the same $D_1$. Right is an increase and left is a decrease, judged by where the curve sits on the **quantity** axis. The lesson on graphing rules shows why that has to be the rule rather than a grading preference.' },
 
@@ -320,7 +319,6 @@ export const LESSONS = {
     { t: 'trap', x: 'Disequilibrium adjustment is a **movement along both curves**. It is not a shift. Curves shift only when a **determinant** changes, and in a shortage or surplus story no determinant has changed — the price is doing its job. The diagnostic: read back through the scenario and ask which item on either determinant list changed. If the answer is none, nothing shifts.' },
     { t: 'exam', x: 'The distractors on this item are "supply shifts left" and "demand shifts right", and they are attractive because the quantities really do change. Say instead: $QD$ and $QS$ both changed because the **price** changed, so both are movements along fixed $D_1$ and $S_1$.' },
 
-    { t: 'flag', correction: 'CC-2', x: 'The shortage screencast narrates quantity supplied going **"from 200 to 150"** as the price rises from \\$0.80 toward equilibrium. It must be **250**: the stated shortage at that step is 100 and $QD$ is 350, so $QS$ = 350 − 100 = 250. Quantity supplied **rises** when price rises — the narration has it falling, which contradicts the law of supply it is illustrating. Re-derive the figure from the graph rather than quoting the narration.' },
 
     { t: 'example', title: 'Phoenix housing, both cases in one market', x: 'In **2005** the price sat below equilibrium: shortage, bidding wars, homes selling within hours. In **2008** it sat above: surplus, homes sitting unsold for months, some abandoned. Same market, both disequilibrium states, three years apart.' },
 

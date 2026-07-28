@@ -162,10 +162,6 @@ export const LESSONS = {
       x: 'The **barbershop: $FC$ = \\$160/day, \\$80 per barber per day.** Two barbers cut 40 haircuts; five barbers cut 80. So average product falls from 40 ÷ 2 = **20** haircuts per barber to 80 ÷ 5 = **16**. That is diminishing returns, visible in the reading’s own data. Now watch $AVC = frac(W, AP)$ track it: \\$80 ÷ 20 = **\\$4**, then \\$80 ÷ 16 = **\\$5** — matching $VC div Q$ exactly (\\$160 ÷ 40 = \\$4, \\$400 ÷ 80 = \\$5). Over that stretch $MP$ = 40 extra haircuts ÷ 3 extra barbers = 13.3, so $MC$ = \\$80 ÷ 13.3 = **\\$6**, which is also $frac(Delta VC, Delta Q)$ = \\$240 ÷ 40 = **\\$6**. Every number checks against every other one.',
     },
     {
-      t: 'flag',
-      x: 'Clifford’s graphing video compresses the whole story into "MC always goes down and up because of the law of diminishing marginal returns." That is loose. **Diminishing returns explains only the upward-sloping portion.** The falling portion is **specialization**, which raises marginal product.',
-    },
-    {
       t: 'exam',
       x: 'Asked to explain the **upward-sloping** part of $MC$: the law of diminishing marginal returns, because at least one input is fixed. Asked about the **falling** part: specialization, which raises marginal product. Splitting the two causes is the defensible answer and the quiz keys it that way. Neither answer is "the curve is U-shaped" — a shape is not a reason.',
     },
@@ -188,16 +184,6 @@ export const LESSONS = {
     {
       t: 'trap',
       x: 'Four separate firms run through Module 7: Clifford at $FC$ = \\$10, the pizza shop at $FC$ = \\$20, the barbershop at \\$160 a day, and Pizza Shack at $TFC$ = \\$1,600. Pulling a figure out of the wrong one produces an answer that looks almost right, which is worse than one that looks wrong. Before you compute anything, name the firm.',
-    },
-    {
-      t: 'flag',
-      x: 'The errata list says the screencast narration describes marginal cost going "from \\$20 to \\$14" between the first and second units and that this does not match the underlying math. Check it against the pizza shop’s own table: $TC$ goes \\$40 -> \\$54, a rise of \\$14, after a first unit that cost \\$20. **The numbers \\$20 then \\$14 are exactly right.** What is wrong is the wording — "from \\$20 to \\$14" describes a range, when these are two separate marginal costs, one per unit. Keep the entry; the arithmetic is sound and the phrasing is not.',
-      correction: 'X6',
-    },
-    {
-      t: 'flag',
-      x: 'The marginal-cost formula alert appears twice in the reading and is **truncated both times**, so the reading never actually prints the formula it is alerting you to. It is $MC = frac(Delta TC, Delta Q)$.',
-      correction: 'X8',
     },
   ],
 
@@ -273,16 +259,6 @@ export const LESSONS = {
       x: '**Barbershop: $FC$ = \\$160/day, \\$80 per barber per day.** Two barbers, 40 haircuts: $VC$ = \\$160, $TC$ = \\$320, so $ATC$ = \\$320 ÷ 40 = **\\$8**. Five barbers, 80 haircuts: $VC$ = \\$400, $TC$ = \\$560, so $ATC$ = \\$560 ÷ 80 = **\\$7**. Check it the other way: $AVC$ = \\$400 ÷ 80 = \\$5, $AFC$ = \\$160 ÷ 80 = \\$2, and 5 + 2 = **\\$7**.',
     },
     {
-      t: 'flag',
-      x: 'The reading states $ATC$ as **\\$8 per haircut at 80 haircuts**. Its own parameters give **\\$7**: $AVC$ = \\$400 ÷ 80 = \\$5, $AFC$ = \\$160 ÷ 80 = \\$2. The reading’s other figure, \\$320 ÷ 40 = \\$8 at 40 haircuts, **is correct** — which is what makes the wrong one easy to swallow. The identity is what exposes it.',
-      correction: 'X5',
-    },
-    {
-      t: 'flag',
-      x: 'One practice prompt in this module lists **$AFC$ twice** in its list of quantities to compute. The second one is **$ATC$**. If you are working that prompt and the two answers come out identical, that is the reason.',
-      correction: 'X7',
-    },
-    {
       t: 'exam',
       x: 'Show the division line by line and underline the answer — the QR assignments are graded on the work, not only the number. Write \\$560 ÷ 80 = \\$7, not \\$7. And never move a number between firms: the \\$160 in this example is a whole day’s fixed cost for a barbershop and has nothing to do with Pizza Shack’s \\$1,600.',
     },
@@ -351,11 +327,6 @@ export const LESSONS = {
     {
       t: 'p',
       x: 'Both sources draw $MC$ cutting $AVC$ at a lower quantity than it cuts $ATC$, and neither says why. The reason: once $AVC$ has bottomed out and begun to rise, $AFC$ is **still falling**. For a stretch the falling $AFC$ outweighs the rising $AVC$, so their sum — $ATC$ — keeps declining a little longer. $ATC$’s minimum therefore sits to the **right** of $AVC$’s minimum, and $MC$ reaches $AVC$ first. Clifford’s six-row table is too coarse to show the gap — both averages bottom out at $Q = 3$ in that discrete data — but "which does $MC$ cross first" is a standard question and the answer is $AVC$. None of this is convention: the cost curves are the product curves turned upside down, since $MC = frac(W, MP)$ and $AVC = frac(W, AP)$, so marginal cost is lowest exactly where marginal product is highest.',
-    },
-    {
-      t: 'flag',
-      x: 'The Clifford transcript renders **"asymptote" as "asmtote"**, and renders **$AVC$ as "ABC"** where he says it out loud. Both are auto-caption errors, not content errors — but if you search the transcript for the word "asymptote" to revise the $AFC$ curve, you will not find it.',
-      correction: 'X6',
     },
 
     { t: 'h', x: 'Drawing it so it earns the marks' },

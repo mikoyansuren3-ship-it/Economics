@@ -114,7 +114,6 @@ export const LESSONS = {
     { t: 'p', x: "A trade needs two things at once: a buyer who wants the unit at that price, and a unit that exists. Whichever of those runs out first sets how much actually changes hands. Quantity traded is the **smaller** of $QD$ and $QS$, every time, under a ceiling or a floor." },
     { t: 'example', title: 'A \\$6 ceiling on hats', x: "At \\$6, quantity demanded is 6,000 hats and quantity supplied is 2,000. Buyers want 6,000; only 2,000 exist. **2,000 hats trade.** The shortage is the gap between the two sides: 6,000 − 2,000 = **4,000 hats**. Note that the shortage and the quantity traded are different numbers answering different questions — one is what did not happen, the other is what did." },
 
-    { t: 'flag', correction: 'X4', x: "The deadweight-loss screencast states the shortage as **\"\\$5,000\"**. Two separate things are wrong with that. The figure is **4,000**, not 5,000. And a shortage is a count of hats, not a sum of money, so there is no dollar sign on it. $QD − QS$ = 6,000 hats − 2,000 hats = 4,000 hats." },
     { t: 'exam', x: "Write the unit. _A shortage of 4,000 hats_ — not \\$4,000, and not a bare 4,000. A shortage or a surplus is always a quantity gap. The course's own screencast slips on exactly this point, which makes it the kind of detail worth being deliberate about rather than lucky about." },
 
     { t: 'h', x: 'Floors, and where the surplus shows up in a labour market' },

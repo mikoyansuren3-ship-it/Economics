@@ -109,7 +109,6 @@ export const LESSONS = {
 
     { t: 'exam', x: 'On the graph, $q*$ is where $MC$ crosses the horizontal $d = MR = AR = P$ line. Mark it, drop a line to the quantity axis, and label the axes. Naming the flat line in full is what makes the crossing readable as $MR = MC$ rather than as an unexplained intersection.' },
     { t: 'p', x: 'The instructor stated explicitly that the numbers in these teaching tables are **arbitrary**, chosen for illustration rather than realism. Do not try to reconcile them with any other example in the course.' },
-    { t: 'flag', x: 'Two answers in the Module 8 problem set were reported wrong and never identified. The marginal cost table question is one of the two shakiest candidates. Rework $Q = 14$ from the table yourself rather than trusting the recorded answer.' },
     { t: 'key', x: '$MR = MC$ tells you **how much to make**. It says nothing about whether you made money. That is the next page, and it is a different comparison against a different curve.' },
   ],
 
@@ -147,7 +146,6 @@ export const LESSONS = {
     { t: 'h', x: 'Reading it off the diagram' },
     { t: 'p', x: 'Go up from $q*$ to the price line and across for $P$; up from $q*$ to $ATC$ and across for cost per unit; the block between them out to $q*$ is the profit or the loss. Two labelled areas from the Module 8 problem set: the region **edbg** is Total Fixed Cost = \\$4,000, and the region **edcf** is the Loss = \\$1,000.' },
     { t: 'exam', x: 'Shade the rectangle and label it — "profit" or "loss," not an unlabelled box — and label both axes. Then write the sentence: at $q*$, price is above or below $ATC$ by this much, times this many units. The shaded area alone is treated as incomplete.' },
-    { t: 'flag', x: 'Two answers in the Module 8 problem set were reported wrong and never identified. The graph-read $ATC$ values at the profit-maximising quantity are the other prime candidate. When you rework those items, read $ATC$ at $q*$ from the curve itself and do not assume the recorded answer is right.' },
   ],
 
   /* ---------------------------------------------------------------- 5 · shutdown -- */
@@ -250,7 +248,6 @@ export const LESSONS = {
     { t: 'p', x: 'The One Minute Economics video refuses the easy verdict: barriers are **complex and context-dependent, not good or bad in themselves**. Heavy barriers everywhere would mean startups could never get a foothold and incumbents would get a competition-free ride. But where lives are at stake barriers are justified — **air travel** is the example, since you do not want anyone launching an airline without meeting safety, capital and regulatory standards.' },
 
     { t: 'key', x: 'The long-run contrast, stated as one principle: **only a firm with barriers to entry can sustain economic profit in the long run.** In Module 8 profit summoned entrants who competed it away. Here the entrants cannot arrive, so the profit stays.' },
-    { t: 'flag', x: 'The course’s own characteristic 1 says the monopolist charges a high price "thereby maximizing its revenue." Revenue is not profit. The firm maximises **profit**, $TR - TC$, at $MR = MC$ — and maximising revenue would mean producing where $MR$ = 0, a different and larger quantity. Do not reproduce that phrasing on an exam.' },
     { t: 'exam', x: 'When a question asks why monopoly profit persists, the graded answer is the comparison, not the assertion. Write the Module 8 chain — profit, entry, supply up, price down, profit gone — and then say which link barriers break.' },
   ],
 
@@ -351,7 +348,6 @@ export const LESSONS = {
 
     { t: 'h', x: 'Price discrimination' },
     { t: 'p', x: 'True price discrimination is **charging different buyers different prices for the same good**. If a question asks for the definition, that is the one.' },
-    { t: 'flag', x: 'The course’s characteristic 5 explains price discrimination as the firm selling a higher quantity when the price is lower in an elastic market. That describes **movement along a downward-sloping demand curve**, which every firm with market power does and which is not price discrimination at all. Use the definition above instead.' },
     { t: 'list', ordered: false, x: [
       'The firm needs **market power** — a price taker cannot do it.',
       'It needs a way to **separate buyers** by willingness to pay.',
@@ -424,8 +420,6 @@ export const LESSONS = {
 
     { t: 'exam', x: 'Name $d_1$ and $d_2$, and $MR_1$ and $MR_2$, when you show entry. The direction of the shift has to be readable without arrows, and this is a leftward shift of the firm’s own demand curve — not a movement, and not a market-level shift. Then attach the flowchart: profit, entry, customers drawn away, demand shifts left, breakeven.' },
     { t: 'exam', x: 'On the long-run diagram, mark the tangency point and the minimum of $ATC$ as **two separate points**, and label the horizontal gap between their quantities. That gap is the answer to the excess-capacity question, and marking one point does not show it.' },
-    { t: 'flag', x: 'The video transcript for this module cuts off mid-sentence at 5:49, on "charging less than monopoly but more…". The completion is almost certainly "…more than a perfectly competitive market," and that is what the economics requires — but the phrase is not actually in the submitted text.', correction: 'X9' },
-    { t: 'flag', x: 'Three transcription slips run through the monopolistic-competition video and are not in the notes’ corrections file. It says "it’s in the **short run** where we’re going to see some differences" where the context requires **long run**; "when they enter the **firm**" where it means enter the **market**; and "this **highland** area is our total cost" for **highlighted**.' },
   ],
 
   /* ------------------------------------------------------- 13 · compare-structures -- */
