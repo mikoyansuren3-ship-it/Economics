@@ -5,7 +5,7 @@ diagrams, and 406 exercises with hint ladders and worked solutions.
 
 ```bash
 npm run dev            # serve at http://localhost:4173
-npm test               # 70 tests, no dependencies
+npm test               # 80 tests, no dependencies
 npm run build:offline  # one self-contained HTML file in dist/
 ```
 
@@ -45,6 +45,7 @@ tools/
   extract-legacy.mjs      pull the bank out of the original single-file site
   migrate-bank.mjs        port it into the new schema, applying the defect list
   lint-items.mjs          anti-tell and completeness rules
+  lint-emk.mjs            every `$` is a literal or half of a matched pair
   guessability.mjs        measure whether the bank can be beaten without economics
   build-offline.mjs       emit the single-file build
   tests/
