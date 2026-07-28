@@ -12,7 +12,6 @@
  *   #/s/<skill>              practice one skill
  *   #/test/<unit>            unit test
  *   #/progress               dashboard
- *   #/errata                 the course's own errors
  */
 
 // Plain named imports, no aliases and no namespace import. The offline bundler

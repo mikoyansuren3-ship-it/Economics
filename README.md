@@ -17,9 +17,9 @@ structures, finishing with market failure. It is rebuilt from the student's own 
 teaches the course **as taught**, including its idiosyncrasies — the instructor's determinant
 lists, her graded graphing conventions, and the specific worked examples she uses.
 
-Errors found in the course materials themselves are surfaced rather than silently fixed. They
-live on the [errata page](site/js/views.js), and where possible the source's wrong figure is
-used as a distractor, so the mistake gets recognised rather than absorbed.
+Errors found in the course materials themselves are flagged inline in the lesson where they
+occur, and where possible the source's wrong figure is used as a distractor, so the mistake
+gets recognised rather than absorbed.
 
 ## Layout
 
@@ -29,7 +29,7 @@ site/
   assets/css/             tokens.css (design system) · app.css · plot.css
   js/
     app.js                boot, hash routing, progress store
-    views.js              course home, unit, lesson, practice, dashboard, errata
+    views.js              course home, unit, lesson, practice, dashboard
     player.js             the exercise player
     core/mastery.js       skill state machine        (pure, no DOM)
     core/grade.js         answer grading, 10 types   (pure, no DOM)

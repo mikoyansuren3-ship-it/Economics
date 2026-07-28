@@ -364,9 +364,6 @@ table { border-collapse: collapse; width: 100%; font-size: var(--fs-sm); backgro
 th, td { text-align: left; padding: 8px 11px; border-bottom: 1px solid var(--rule-soft); }
 th { font-family: var(--font-mono); font-size: var(--fs-3xs); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
 
-.errata .errata-says { color: var(--ink-soft); }
-.errata .errata-truth { margin-bottom: 0; }
-
 .lesson-foot { margin-top: var(--sp-12); }
 
 /* An article calls for a diagram that is not built. Saying so is better than an empty gap,

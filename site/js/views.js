@@ -123,8 +123,7 @@ route('/', async (_params, outlet) => {
 
     h('h2', 'Reference'),
     h('div.ref-grid',
-      h('a.ref-card', { href: '#/progress' }, h('b', 'Your progress'), h('span', 'Every skill, what it needs next, and your review queue.')),
-      h('a.ref-card', { href: '#/errata' }, h('b', 'Errors in the course materials'), h('span', 'Mistakes found in the readings and screencasts, with the corrections.'))),
+      h('a.ref-card', { href: '#/progress' }, h('b', 'Your progress'), h('span', 'Every skill, what it needs next, and your review queue.'))),
   );
 });
 
@@ -364,31 +363,5 @@ route('/progress', async (_p, outlet) => {
             }
           },
         }, 'Reset everything'))),
-  );
-});
-
-/* ----------------------------------------------------------------- errata -- */
-
-const ERRATA = [
-  { id: 'X1', module: 2, says: 'The screencasts repeatedly say "non-income determinants".', truth: 'They mean **non-price determinants**. The list and the logic are right; only the label is wrong.' },
-  { id: 'X2', module: 4, says: 'One screencast gives a quantity-supplied figure that does not square with the surrounding logic.', truth: 'Re-derive the value from the graph rather than trusting the narration at that point.' },
-  { id: 'X3', module: 5, says: 'A diet cola is labelled inelastic "because it has many substitutes", and an expensive restaurant meal is labelled inelastic "because it is a large portion of your food budget".', truth: 'Both justifications argue the opposite way. More substitutes means **more** elastic; a larger budget share means **more** elastic. By the video\'s own rules both should be **elastic**.' },
-  { id: 'X4', module: 6, says: 'The deadweight-loss screencast states the shortage as "$5,000".', truth: 'The shortage is **4,000**, and a shortage is a **quantity**, not a dollar amount. $6,000 demanded minus $2,000 supplied is 4,000 units.' },
-  { id: 'X5', module: 7, says: 'The reading states ATC as $8 per haircut at 80 haircuts.', truth: 'Its own parameters give **$7**: AVC = $400 ÷ 80 = $5, AFC = $160 ÷ 80 = $2. Its other figure, $320 ÷ 40 = $8 at 40 haircuts, is correct.' },
-  { id: 'X6', module: 7, says: 'The Clifford transcript renders "AVC" as "ABC", "asymptote" as "asmtote", and describes marginal cost going "from $20 to $14" between the first and second units.', truth: 'Caption errors, except the last: that MC description does not match the underlying table.' },
-  { id: 'X7', module: 7, says: 'A practice prompt lists AFC twice.', truth: 'The second one is **ATC**.' },
-  { id: 'X8', module: 7, says: 'The marginal-cost formula alert appears twice in the reading and is truncated both times.', truth: 'The formula is $MC = frac(Delta TC, Delta Q)$.' },
-  { id: 'X9', module: 10, says: 'Source C cuts off mid-sentence at 5:49 — "charging less than monopoly but more…".', truth: 'The completion is almost certainly "…more than a perfectly competitive market", but that phrase is not in the submitted text.' },
-  { id: 'X10', module: 11, says: '"Moral hazard" appears only in a figure caption.', truth: 'The reading never defines it. Treat it as possibly testable but undefined by this source.' },
-];
-
-route('/errata', async (_p, outlet) => {
-  mount(outlet,
-    h('p.crumb', h('a', { href: '#/' }, 'Course'), ' / Errata'),
-    pageHead('Errata', 'Errors in the course materials', 'Mistakes found in the readings, screencasts and answer keys themselves. Two of them — the elasticity keys — will show up on an exam as the *wrong* answer, so they are worth knowing cold.'),
-    ...ERRATA.map((e) => h('section.card.errata',
-      h('p.eyebrow', `${e.id} · Module ${e.module}`),
-      h('p.errata-says', ...emk(e.says)),
-      h('p.errata-truth', ...emk(e.truth)))),
   );
 });
