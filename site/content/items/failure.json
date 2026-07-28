@@ -1711,6 +1711,1216 @@
     "level": "source",
     "legacy": "Q315"
    }
+  },
+  {
+   "id": "m11.pub.n01",
+   "v": 2,
+   "skill": "m11.pub",
+   "unit": "failure",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "The course sorts goods with two properties. Which pair does it use?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Scarcity of supply, and the direction the price is moving",
+      "correct": false,
+      "feedback": "Scarcity is true of nearly every good in this course, so it cannot separate a cheeseburger from national defense. The sorting questions are about consumption and payment."
+     },
+     {
+      "id": "o2",
+      "text": "Necessity to the buyer, and the number of close substitutes",
+      "correct": false,
+      "feedback": "Those are elasticity determinants from Module 5. They predict how buyers react to a price change, not whether a seller can charge for the good at all."
+     },
+     {
+      "id": "o3",
+      "text": "Rivalry in consumption, and excludability of non-payers",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Durability of the good, and whether government produces it",
+      "correct": false,
+      "feedback": "Who produces it is a consequence of the classification, not the test. Government supplies national defense because nobody can be kept out of it, not the other way round."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Rival and excludable are the two questions that place every good in the course's table.",
+    "steps": [
+     {
+      "t": "Take the two ends of the table — a cheeseburger and national defense — and ask the same two questions about each."
+     },
+     {
+      "t": "Rivalry: does one person's consumption prevent another's? Eat the burger and it is gone. Being defended takes nothing away from your neighbour."
+     },
+     {
+      "t": "Excludability: is it easy and cheap to keep non-payers out? The counter staff can refuse to hand over the burger. No household can be dropped from the country's defense."
+     },
+     {
+      "t": "The burger is yes and yes, a private good. Defense is no and no, a public good. Ocean fish are yes and no, a common resource."
+     },
+     {
+      "t": "Scarcity, necessity and durability are true of goods in every row, so none of them sorts anything."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The pair has to separate a cheeseburger from national defense. Ask what is different about eating one and being protected by the other.",
+     "reveals": "orient"
+    },
+    {
+     "t": "One property asks whether your consuming the good uses it up for somebody else. The other asks whether a seller can keep out people who do not pay.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three pairs describe how much of a good there is, how badly buyers want it, or who makes it. Only one pair asks about consumption and payment.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.pub.n02",
+   "v": 2,
+   "skill": "m11.pub",
+   "unit": "failure",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "A free rider, as the course defines the term, is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A buyer who waits for a sale and pays less than other buyers",
+      "correct": false,
+      "feedback": "The discount shopper still pays, and the seller can still withhold the good until they do. Free riding means consuming while paying nothing."
+     },
+     {
+      "id": "o2",
+      "text": "Someone who benefits from a good without paying or contributing",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Sellers who price above cost and pocket the difference",
+      "correct": false,
+      "feedback": "That is profit, earned inside a voluntary trade that both sides agreed to. Nobody is consuming a good they refused to pay for."
+     },
+     {
+      "id": "o4",
+      "text": "A firm that copies a rival's design and undercuts its price",
+      "correct": false,
+      "feedback": "Imitation is competition between sellers, and the copy still has to be bought. Free riding is about a consumer who cannot be excluded."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A free rider benefits from something without expending effort or paying for it.",
+    "steps": [
+     {
+      "t": "The source's definition has two halves: the person benefits, and the person neither pays nor puts in effort."
+     },
+     {
+      "t": "Run both halves over each option. The sale shopper pays. The seller who prices above cost is paid. The imitator sells a product of its own."
+     },
+     {
+      "t": "All three of those sit inside ordinary trades, where the good changes hands only when money does."
+     },
+     {
+      "t": "One option describes taking the benefit and contributing nothing, which is why the term shows up in the public-goods section. A good nobody can be excluded from is the only kind you can do this with."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Split the phrase in two. The person is riding — getting somewhere — and the ride costs them nothing. Somebody else paid for it.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The term belongs to goods whose provider cannot keep non-payers out. That is the only setting where the behaviour is even possible.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options describe someone who still pays, or still sells, inside a normal trade. One describes a person who consumes and pays nothing.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.pub.n03",
+   "v": 2,
+   "skill": "m11.pub",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "multi",
+   "prompt": "National defense is the course's example of a public good. Choose every statement that is true of it.",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A household that refuses to pay can be left out of the coverage",
+      "correct": false,
+      "feedback": "That is excludability, and it is exactly what defense lacks. There is no way to defend the country while skipping the houses that sent nothing."
+     },
+     {
+      "id": "o2",
+      "text": "Your neighbour's protection takes nothing away from yours",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Each household consumes a separate share that others cannot use",
+      "correct": false,
+      "feedback": "That is rivalry, the property of a cheeseburger. Defense is consumed by everyone at the same time, which is what makes it non-rival."
+     },
+     {
+      "id": "o4",
+      "text": "Households that contribute nothing are still defended anyway",
+      "correct": true
+     },
+     {
+      "id": "o5",
+      "text": "Voluntary contributions supply the efficient amount of defense",
+      "correct": false,
+      "feedback": "This is the opposite of the source's conclusion. The free-rider problem is precisely what stops the private market from supplying an efficient amount."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Two properties, restated: one household's protection does not use up another's, and no household can be kept out.",
+    "steps": [
+     {
+      "t": "Rivalry first. If protecting your neighbour used up defense the way eating a burger uses up the burger, defense would be rival. It does not, so it is non-rival."
+     },
+     {
+      "t": "Excludability second. To exclude, the provider has to withhold the good from a household that paid nothing. Nobody can arrange that here, so defense is non-excludable."
+     },
+     {
+      "t": "The true statements are the two that restate those denials: protection is not used up, and non-payers are covered anyway."
+     },
+     {
+      "t": "The statements about leaving non-payers out and about separate shares assert the two properties defense lacks."
+     },
+     {
+      "t": "The statement about voluntary contributions is the conclusion the source rejects. Because non-payers cannot be excluded, voluntary funding falls short and government provides the good."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Two properties are being tested at once. Take them one at a time: does one household's protection use it up, and can anyone be kept out?",
+     "reveals": "orient"
+    },
+    {
+     "t": "A public good is non-rival and non-excludable. Every true statement here has to be a restatement of one of those two denials.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Label each option rival, excludable, or neither, then keep only the ones that deny rivalry or deny excludability.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.pub.n04",
+   "v": 2,
+   "skill": "m11.pub",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "numeric",
+   "prompt": "Private protection is worth $100 to you, and each of the 100 million households in the country values it the same and is willing to contribute that amount. If every household contributes, how many billions of dollars are raised?",
+   "payload": {
+    "answer": 10,
+    "tolerance": 0,
+    "prefix": "$",
+    "unit": "billion",
+    "alternates": [
+     {
+      "value": 10000000000,
+      "accept": true,
+      "tag": "written-out"
+     },
+     {
+      "value": 100,
+      "accept": false,
+      "tag": "decimal-slip",
+      "feedback": "You are one decimal place out. One hundred million households at one hundred dollars each raises ten billion dollars, not a hundred billion."
+     },
+     {
+      "value": 1,
+      "accept": false,
+      "tag": "zero-count",
+      "feedback": "That is what ten million households would raise. Count the zeros in the household number again: one hundred million is eight of them."
+     },
+     {
+      "value": 0.1,
+      "accept": false,
+      "tag": "per-million",
+      "feedback": "That is the contribution of one million households. The question asks about the whole country."
+     }
+    ]
+   },
+   "solution": {
+    "summary": "One hundred million households at one hundred dollars each raises $10 billion.",
+    "steps": [
+     {
+      "t": "Pick out the two numbers that multiply: 100,000,000 households and 100 dollars per household."
+     },
+     {
+      "t": "Multiply them: 100,000,000 × 100 = 10,000,000,000."
+     },
+     {
+      "t": "A billion is 1,000,000,000, so the total is 10 billion dollars."
+     },
+     {
+      "t": "The arithmetic matters because of the gap it exposes. The money is plainly there and the good is plainly wanted, and voluntary contribution still fails to collect it."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "This is one multiplication. Find the two numbers being multiplied before you touch the arithmetic.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Households times dollars per household: one hundred million multiplied by one hundred dollars.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Count zeros rather than pressing buttons. Eight zeros in the household total, two more from the contribution, and nine zeros in a billion.",
+     "reveals": "arith"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.pub.n05",
+   "v": 2,
+   "skill": "m11.pub",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Every other household is sending in its $100 for defense. You are deciding whether to send yours. What does the free-rider reasoning conclude?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Your protection falls in proportion to the amount you held back",
+      "correct": false,
+      "feedback": "Nothing about your protection changes when you withhold. Defense cannot be scaled down for one household, which is what non-excludable means."
+     },
+     {
+      "id": "o2",
+      "text": "Protection continues, but the government bills you for the $100 anyway",
+      "correct": false,
+      "feedback": "Compulsory payment is how the good actually ends up funded, and that is the remedy. The free-rider argument describes what happens while giving stays voluntary."
+     },
+     {
+      "id": "o3",
+      "text": "Nobody defends you, so paying is in your own narrow interest",
+      "correct": false,
+      "feedback": "If withholding cost you the protection, non-payers could be excluded and defense would be a private good. The problem exists because they cannot be."
+     },
+     {
+      "id": "o4",
+      "text": "Your protection is unchanged, and the $100 stays in your pocket",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Your protection does not depend on your cheque, so the reasoning says keep the money.",
+    "steps": [
+     {
+      "t": "Ask what your contribution buys you that you would otherwise lose."
+     },
+     {
+      "t": "Defense is non-excludable: it cannot be arranged to skip your house. Whatever everyone else funds covers you as well."
+     },
+     {
+      "t": "So the protection side of your decision is identical either way, and only the money side differs."
+     },
+     {
+      "t": "The source states it directly: you are equally well protected, plus you keep your money. Individually that is rational, which is what makes the problem hard."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Ask what changes for you, personally, if your envelope never goes in the post while everyone else's does.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Non-excludable means no household can be kept out, whether it paid or not. Your coverage does not depend on your cheque.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Track two things separately: how well you are protected, and how much money you still hold. Only one of them moves.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.pub.n06",
+   "v": 2,
+   "skill": "m11.pub",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Suppose every household reasons the way the free rider does. What happens to national defense?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Nothing is collected, so the good the ride depends on never exists",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Contributions fall slightly, and defense is provided at a lower cost",
+      "correct": false,
+      "feedback": "The reasoning is not one household's quirk. It is available to all of them on identical terms, so the shortfall is total rather than slight."
+     },
+     {
+      "id": "o3",
+      "text": "Firms step in and sell defense to households one contract at a time",
+      "correct": false,
+      "feedback": "A seller has to withhold the good from non-payers to get paid. Defense cannot be withheld, so no private firm can collect for it."
+     },
+     {
+      "id": "o4",
+      "text": "Households that contribute get more protection than those that do not",
+      "correct": false,
+      "feedback": "Graded protection would make defense excludable, and then it would be a private good. Nobody can be defended less for having paid less."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "If everyone attempts to take a free ride, the ride will not exist.",
+    "steps": [
+     {
+      "t": "The reasoning that told you to keep your money was not special to you. Every household can run it and reach the same conclusion."
+     },
+     {
+      "t": "If all of them act on it, the pot is empty. No revenue, no defense — and the ten billion dollars of willingness to pay never turns into a good."
+     },
+     {
+      "t": "Private firms cannot rescue this. A firm gets paid by withholding its product from non-payers, and defense cannot be withheld."
+     },
+     {
+      "t": "So the free-rider problem stops the private market from supplying efficient amounts of public goods, which is why government provides them."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The argument you applied to yourself a moment ago is available to every other household too. Run it for all of them at once.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Voluntary funding works only when withholding costs the withholder something. Here it costs them nothing at all.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Follow the money rather than the intention: add up what is actually collected when every household reasons this way.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.pub.n07",
+   "v": 2,
+   "skill": "m11.pub",
+   "unit": "failure",
+   "difficulty": 3,
+   "type": "numeric",
+   "prompt": "Of the 100 million households, 1 million take a free ride and send nothing. Every remaining household contributes $100. How many billions of dollars are collected?",
+   "payload": {
+    "answer": 9.9,
+    "tolerance": 0,
+    "prefix": "$",
+    "unit": "billion",
+    "alternates": [
+     {
+      "value": 9900000000,
+      "accept": true,
+      "tag": "written-out"
+     },
+     {
+      "value": 10,
+      "accept": false,
+      "tag": "forgot-defectors",
+      "feedback": "That is the total with nobody free riding. Take the million defecting households out of the count before you multiply."
+     },
+     {
+      "value": 0.1,
+      "accept": false,
+      "tag": "answered-the-hole",
+      "feedback": "That is the amount the free riders withheld, not the amount collected. The question asks what arrives, not what is missing."
+     },
+     {
+      "value": 99,
+      "accept": false,
+      "tag": "decimal-slip",
+      "feedback": "Check the decimal place. Ninety-nine million households at one hundred dollars each is a little under ten billion dollars, not ninety-nine billion."
+     }
+    ]
+   },
+   "solution": {
+    "summary": "Ninety-nine million paying households at one hundred dollars each is $9.9 billion.",
+    "steps": [
+     {
+      "t": "Take the free riders out of the count first: 100,000,000 − 1,000,000 = 99,000,000 households still paying."
+     },
+     {
+      "t": "Multiply by the contribution: 99,000,000 × 100 = 9,900,000,000."
+     },
+     {
+      "t": "Divide by a billion to answer in the units asked for: 9.9."
+     },
+     {
+      "t": "Notice how little the defection costs the pot — one percent of households leave and the total barely moves. That is exactly why each household believes its own defection is harmless."
+     },
+     {
+      "t": "The same belief is available to every household, and the source's punchline takes over from there: if everyone attempts to take a free ride, the ride will not exist."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "There are two groups of households now, and only one of them sends money.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Subtract the free riders from the household count first, then multiply what is left by the contribution.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Ninety-nine million times one hundred dollars, then convert the dollars into billions.",
+     "reveals": "arith"
+    },
+    {
+     "t": "Sanity-check against the full-participation total from earlier. One percent of households dropped out, so the answer should land a little below it.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.pub.n08",
+   "v": 2,
+   "skill": "m11.pub",
+   "unit": "failure",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "You cannot free ride on a cheeseburger. Which property of the cheeseburger rules it out?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The cheeseburger costs the seller money, unlike national defense",
+      "correct": false,
+      "feedback": "Defense costs money too — ten billion dollars of it in the source's example. Cost of production is not what decides whether free riding is possible."
+     },
+     {
+      "id": "o2",
+      "text": "The seller can withhold it until you pay, so non-payers get nothing",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Only one person can eat it, so your consumption uses the burger up",
+      "correct": false,
+      "feedback": "Rivalry is real here, but it is not what stops free riding. Ocean fish are rival too, and people still take them without paying, because nobody can be kept off the water."
+     },
+     {
+      "id": "o4",
+      "text": "Its price is set in a competitive market with many other sellers",
+      "correct": false,
+      "feedback": "Market structure decides the price, not who gets served. A monopolist can refuse a non-payer as readily as a competitive seller can."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Excludability is what kills free riding: the seller can refuse to serve you.",
+    "steps": [
+     {
+      "t": "Free riding means consuming without paying, so ask what would have to be true for you to eat a burger you never paid for."
+     },
+     {
+      "t": "The counter staff would have to be unable to keep it from you. They are perfectly able to, and it costs them nothing to do so."
+     },
+     {
+      "t": "That is excludability, and it is the property national defense lacks. No one can arrange to leave a non-paying household undefended."
+     },
+     {
+      "t": "Rivalry is not the answer, and the test case is ocean fish: rival, taken without paying, because the ocean cannot be fenced."
+     },
+     {
+      "t": "Production cost and market structure are true of goods in every row of the table, so neither of them sorts anything."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Free riding needs one specific thing to be impossible for the seller. Name what the seller would have to fail at.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Two properties are in play. Only one of them decides whether a person who pays nothing can still consume the good.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Test any candidate against ocean fish, which are rival and still taken for free. Whatever explains the burger has to explain that difference too.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Three options point at production cost, at consumption, or at the price. One points at what the seller can do about somebody at the counter with no money.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.cr.n01",
+   "v": 2,
+   "skill": "m11.cr",
+   "unit": "failure",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Where does a common resource sit on the course's rival-and-excludable table?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Non-rival in consumption, and non-payers cannot be kept out",
+      "correct": false,
+      "feedback": "That is the public-good row — national defense. Ocean fish differ on the first property: the fish you land is gone from the water."
+     },
+     {
+      "id": "o2",
+      "text": "Rival in consumption, and non-payers can be kept out",
+      "correct": false,
+      "feedback": "That is the private-good row — the cheeseburger. If non-payers could be kept out, the resource would have an owner and would not be common."
+     },
+     {
+      "id": "o3",
+      "text": "Non-rival in consumption, and non-payers can be kept out",
+      "correct": false,
+      "feedback": "The source's table never fills that combination, and none of its examples live there. Common resources are rival: your catch subtracts from everyone else's."
+     },
+     {
+      "id": "o4",
+      "text": "Rival in consumption, and non-payers cannot be kept out",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Rival and non-excludable: the fish you catch is gone, and nobody can keep you off the water.",
+    "steps": [
+     {
+      "t": "Run the two questions on the source's own example, ocean fish."
+     },
+     {
+      "t": "Rival? A fish you land is not there for the next boat. Yes."
+     },
+     {
+      "t": "Excludable? Anyone with a boat and a rod can catch one, and no owner can stop them. No."
+     },
+     {
+      "t": "Yes to rivalry and no to excludability is the common-resource row. Congested freeways and the Internet sit in the same row for the same reasons."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Hold one example in mind while you answer: an ocean fish that anyone with a boat can catch.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Rival asks whether your taking it stops someone else from having it. Excludable asks whether people who do not pay can be kept away.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Answer the two questions about the fish separately, then find the option that matches both answers.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.cr.n02",
+   "v": 2,
+   "skill": "m11.cr",
+   "unit": "failure",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "The course calls a common resource a good owned by everyone and therefore owned by no one. What follows from that?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Everyone shares the upkeep, so the resource is well maintained",
+      "correct": false,
+      "feedback": "Shared ownership sounds like shared responsibility, but no individual keeps the gain from holding back. The course's name for the result is a tragedy, not upkeep."
+     },
+     {
+      "id": "o2",
+      "text": "Government owns it outright and charges a price for access",
+      "correct": false,
+      "feedback": "Charging for use is one of the two fixes the source names, not a description of the problem. Before the fix there is no owner and no charge."
+     },
+     {
+      "id": "o3",
+      "text": "No one has much incentive to conserve it or use it carefully",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Its price rises until only the people who value it most use it",
+      "correct": false,
+      "feedback": "There is no price to rise. Nobody owns the fish in the ocean, so nobody is in a position to charge for one."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "With no owner, nobody captures the gain from restraint, so nobody conserves.",
+    "steps": [
+     {
+      "t": "An owner who leaves a fish in the water this year still owns it next year, so holding back pays them back later."
+     },
+     {
+      "t": "With no owner, the fish you leave is caught by the next boat. Restraint pays you nothing at all."
+     },
+     {
+      "t": "Every user faces that same calculation, so the resource is drawn down and no one maintains it."
+     },
+     {
+      "t": "The course's name for this result is the tragedy of the commons: private incentives failing to maintain a shared resource."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Ownership matters because of what an owner does. Ask what a private owner would do here that nobody currently does.",
+     "reveals": "orient"
+    },
+    {
+     "t": "An owner who leaves the resource alone today captures the benefit tomorrow. Spread ownership across everyone and that link breaks.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options describe a price or an owner that does not exist yet, and one claims the opposite of a tragedy. That leaves the consequence of having no owner.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.cr.n03",
+   "v": 2,
+   "skill": "m11.cr",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "multi",
+   "prompt": "Choose every statement that explains why the course classifies ocean fish as a common resource.",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A fish you land is no longer in the water for anyone else",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Fish are sold at a price the government sets, not the market",
+      "correct": false,
+      "feedback": "No such price appears in the source, and a set price would not change the classification. What matters is whether anyone can be kept from fishing."
+     },
+     {
+      "id": "o3",
+      "text": "Anyone with a boat and a rod can catch one without paying",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Fish stocks recover each season, so the catch costs nothing",
+      "correct": false,
+      "feedback": "How fast a stock recovers is not part of the two-property test. Even a stock that fully recovers is rival on the day the fish is landed."
+     },
+     {
+      "id": "o5",
+      "text": "A boat owner can stop other boats fishing the same water",
+      "correct": false,
+      "feedback": "That is excludability, and the open ocean is where it fails. If one boat could fence off the water, the fish would be a private good."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Rival on the way out of the water, non-excludable on the way in.",
+    "steps": [
+     {
+      "t": "A common resource is rival and non-excludable, so exactly two statements should survive — one for each property."
+     },
+     {
+      "t": "Rivalry: a fish taken is not available to others. The statement about the fish no longer being in the water says precisely that."
+     },
+     {
+      "t": "Non-excludability: the source's phrasing is that anyone with a boat and a rod can catch one, and nobody can stop them."
+     },
+     {
+      "t": "The price and the recovery rate are facts about the fishery that do not enter the test at all."
+     },
+     {
+      "t": "The statement about one boat fencing off water asserts excludability, which would move the fish into the private-good row."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "You are looking for one statement per property, so expect two of them to survive.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Rival means one person's consumption prevents another's. Non-excludable means non-payers cannot be kept away cheaply.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask of each statement: would the classification change if this stopped being true? If not, it is not doing any work.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.cr.n04",
+   "v": 2,
+   "skill": "m11.cr",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The tragedy of the commons names:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Private incentives failing to maintain a resource everyone shares",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Shortages caused by government limiting how much can be taken",
+      "correct": false,
+      "feedback": "A catch limit is an attempt at a remedy. The tragedy is what happens with no limit and no owner at all."
+     },
+     {
+      "id": "o3",
+      "text": "A resource running out because demand for it grew unusually fast",
+      "correct": false,
+      "feedback": "Rising demand raises the price of a private good and rations it. A commons has no price to do that work, which is the point."
+     },
+     {
+      "id": "o4",
+      "text": "A firm polluting a river because the air and water are unowned",
+      "correct": false,
+      "feedback": "That is the steel mill from earlier in the module, a negative externality. Closely related, but the tragedy is a resource drawn down by its own users."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The tragedy is private incentives failing to provide adequate maintenance of a shared resource.",
+    "steps": [
+     {
+      "t": "Start from the ownership problem: a common resource is owned by everyone and so by nobody."
+     },
+     {
+      "t": "Each user captures the whole of their own catch and bears only a sliver of the depletion, so the private incentive points at taking more."
+     },
+     {
+      "t": "Nobody's private incentive points at maintenance, because the person who conserves is not the person who reaps it."
+     },
+     {
+      "t": "The tragedy is that gap between private incentives and the upkeep the resource needs. Government limits and pollution are separate topics that a careless reading pulls in."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The word tragedy is doing real work. Nothing here is anyone's mistake — each user is acting sensibly for themselves.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Ask who bears the cost of one more unit taken. The taker gets all of the gain and almost none of the loss.",
+     "reveals": "rule"
+    },
+    {
+     "t": "One option is about incentives and upkeep. The others are about a government rule, a demand shift, and a polluting firm.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.cr.n05",
+   "v": 2,
+   "skill": "m11.cr",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The course says that calling a road a freeway is a misnomer. Why?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Drivers already paid for the road once, through taxes at the pump",
+      "correct": false,
+      "feedback": "How the road was funded is a separate question. The word free is wrong because of a cost paid at the moment of use, by other drivers."
+     },
+     {
+      "id": "o2",
+      "text": "Drivers impose a cost on each other in the form of congestion",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Building the road cost the government money that had to be raised",
+      "correct": false,
+      "feedback": "Every road costs something to build, including toll roads. That fact does not distinguish a congested freeway from any other road."
+     },
+     {
+      "id": "o4",
+      "text": "Only drivers who pay a registration fee are allowed to use it",
+      "correct": false,
+      "feedback": "Registration does not ration space, and every registered driver can still crowd in at once. The road excludes nobody at the moment of use."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Driving on it is not free: each extra car slows the cars already there.",
+    "steps": [
+     {
+      "t": "No one owns the road, so no one can be excluded from it. That puts it in the common-resource row."
+     },
+     {
+      "t": "Space on it is limited and rival, so drivers compete for it."
+     },
+     {
+      "t": "The car that joins the queue adds delay to every car behind it and pays nothing for that delay. The course calls this congestion a negative externality."
+     },
+     {
+      "t": "So the trip has a real cost even with no toll booth. The cost lands on other drivers rather than on the driver making the trip, which is why the name is a misnomer."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Ask who pays when one more car joins a road that is already full.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Nobody owns the road, so nobody is excluded, and the space is rival. Those two facts put it in the same row as ocean fish.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options are about how the road was paid for and one is about who is allowed on. Only one is about a cost created while driving.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.cr.n06",
+   "v": 2,
+   "skill": "m11.cr",
+   "unit": "failure",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Thousands of people load the same site at once and it slows to a crawl. Which property does that demonstrate?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Excludability: the site can keep out the people who did not pay",
+      "correct": false,
+      "feedback": "Nothing kept anyone out — that is why they all arrived at once. The slowdown is about what happens after everyone is already on."
+     },
+     {
+      "id": "o2",
+      "text": "Asymmetric information: users cannot tell how busy the site is",
+      "correct": false,
+      "feedback": "Asymmetric information is the lemons problem later in the module, where one side knows more than the other. Here everyone can see the page crawling."
+     },
+     {
+      "id": "o3",
+      "text": "A positive externality: each extra user makes the site more useful",
+      "correct": false,
+      "feedback": "Spillover benefits run the other way and are not what the source describes. The extra user here makes the site worse for everyone already on it."
+     },
+     {
+      "id": "o4",
+      "text": "Rivalry: one person's use leaves less of the resource for others",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Capacity taken by one user is not there for the next, which is rivalry.",
+    "steps": [
+     {
+      "t": "Ask what is being used up when the page slows down. It is the site's capacity to serve requests."
+     },
+     {
+      "t": "One user's request consumes part of that capacity, leaving less for everyone else. That is the definition of rival."
+     },
+     {
+      "t": "Excludability is the other property, and the Internet is where it fails: simultaneous access is open to all, which is how the crowd got there."
+     },
+     {
+      "t": "Rival plus non-excludable is why the source lists the Internet alongside ocean fish and congested freeways rather than alongside national defense."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Something ran short when the crowd arrived. Name what the extra visitors used up.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Rival means one person's consumption prevents another's. Compare it with defense, where your neighbour's protection costs you none of yours.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options name properties the example does not show, and one describes a benefit rather than a cost. Match the slowdown to the property it actually illustrates.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.cr.n07",
+   "v": 2,
+   "skill": "m11.cr",
+   "unit": "failure",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "A city puts a toll on a congested freeway. Which of the two fixes is that, and why does it work?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Charging for use: the toll raises revenue that pays to widen the road",
+      "correct": false,
+      "feedback": "Right fix, wrong reason. Revenue is a by-product; the toll would still work if the city spent nothing, because it changes what each driver faces before setting off."
+     },
+     {
+      "id": "o2",
+      "text": "Assigning property rights: each driver now owns a share of the road",
+      "correct": false,
+      "feedback": "A toll grants no ownership to anyone. Property rights is the other fix the source names, and a tolled road stays publicly owned."
+     },
+     {
+      "id": "o3",
+      "text": "Charging for use: the driver now pays for the space that others lose",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Assigning property rights: the city takes ownership away from drivers",
+      "correct": false,
+      "feedback": "Drivers never held ownership, which is the whole difficulty. The toll changes the cost of using the road, not who holds title to it."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A toll is the charge-for-use fix, and it works by making the driver face the congestion cost they add.",
+    "steps": [
+     {
+      "t": "The source names two fixes for the common property rights problem: assigning property rights, and charging for use."
+     },
+     {
+      "t": "A toll transfers no title to anyone, so it is not the property-rights fix. It is a charge for use."
+     },
+     {
+      "t": "Now the reason. The problem is that a driver joining a full road adds delay to everyone else and pays nothing for it."
+     },
+     {
+      "t": "The toll attaches a price to that trip, so the driver weighs the cost before setting off. Some trips are no longer worth taking, and the road clears."
+     },
+     {
+      "t": "The revenue is real but incidental. Even if the city never widened the road, the toll would still do its work."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The source names two fixes. Decide which one a toll is before you judge the reason attached to it.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The problem is that a driver joining the queue bears none of the delay they add. A fix has to change that.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask what the toll changes and what it leaves alone: ownership of the road, or the cost of driving on it?",
+     "reveals": "setup"
+    },
+    {
+     "t": "Two options attach the wrong fix. Between the remaining pair, keep the reason that would still hold if the city never spent the money.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
+  },
+  {
+   "id": "m11.cr.n08",
+   "v": 2,
+   "skill": "m11.cr",
+   "unit": "failure",
+   "difficulty": 3,
+   "type": "multi",
+   "prompt": "Choose every measure the source offers as a solution to the common property rights problem.",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Subsidise users, so more people can afford to reach the resource",
+      "correct": false,
+      "feedback": "A subsidy is the remedy for a positive externality, and here it would pull in more users. The commons is already being used too heavily."
+     },
+     {
+      "id": "o2",
+      "text": "Assign property rights, so the resource has an owner who can exclude",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Publish the size of the remaining stock so users can see the damage",
+      "correct": false,
+      "feedback": "Information alone changes nobody's incentive. Each user still keeps the whole of their own catch and bears only a sliver of the loss."
+     },
+     {
+      "id": "o4",
+      "text": "Charge for use, so each user pays for the crowding they cause",
+      "correct": true
+     },
+     {
+      "id": "o5",
+      "text": "Break the resource into parcels no one is allowed to enter",
+      "correct": false,
+      "feedback": "Shutting the resource down is not one of the two fixes. Ownership works because an owner has a reason to use the resource well, not because use stops."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Assign property rights, and charge for use. Those are the two the source names.",
+    "steps": [
+     {
+      "t": "Name the problem precisely: no owner, so no one can exclude anyone and no one gains from conserving."
+     },
+     {
+      "t": "Fix one attacks the missing owner. Give the resource an owner and exclusion becomes possible, so restraint now pays the person who exercises it."
+     },
+     {
+      "t": "Fix two attacks the missing price. Charge for use — a toll is the source's example — and each user faces the cost they impose on the rest."
+     },
+     {
+      "t": "A subsidy pushes the wrong way, drawing more users into a resource that is already overused."
+     },
+     {
+      "t": "Publishing the stock and closing the resource both leave the incentive untouched or remove the use entirely, and neither appears in the source."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The source lists exactly two solutions, so expect two options to survive.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The failure has two parts: nobody can be excluded, and nobody pays for what their use costs others. Each fix attacks one part.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Test each option by asking what it changes for the next user deciding whether to take one more unit.",
+     "reveals": "setup"
+    },
+    {
+     "t": "One option pulls more users in, one only informs them, and one shuts the resource. None of those changes the incentive of a user standing at the water's edge.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "10-module-11-market-failure.md"
+   }
   }
  ]
 }

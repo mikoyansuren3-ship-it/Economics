@@ -66,8 +66,19 @@ export function emk(src, opts = {}) {
       }
     }
 
-    if (c === '_') {
-      const end = findClose(src, i + 1, '_');
+    // Underscores are emphasis between words and a subscript inside one. Curve names like
+    // `S_private` and `S_social` appear in prose, and treating the first as an opener
+    // italicises everything up to the second.
+    // A run of two or more underscores is a fill-in-the-blank ("price ___"), not emphasis.
+    if (c === '_' && src[i + 1] === '_') {
+      const run = /^_+/.exec(src.slice(i))[0];
+      buffer += run;
+      i += run.length;
+      continue;
+    }
+
+    if (c === '_' && !/[A-Za-z0-9]/.test(src[i - 1] ?? '') && !/\s/.test(src[i + 1] ?? '')) {
+      const end = findEmphasisClose(src, i + 1);
       if (end > -1) {
         flush();
         out.push(h('em', {}, ...emk(src.slice(i + 1, end), opts)));
@@ -84,8 +95,13 @@ export function emk(src, opts = {}) {
       }
     }
 
-    if (c === '$') {
-      const end = src.indexOf('$', i + 1);
+    // `$` opens a math span only when it is not a currency amount. Prices are by far the
+    // most common thing in this content — "TC = $160 + 2 x $80 = $320" appears in hundreds
+    // of strings — and treating the text between two prices as math mangles it. Currency is
+    // always a dollar sign directly followed by a digit; an authored math span always
+    // starts with a letter or a bracket.
+    if (c === '$' && !/[\d\s]/.test(src[i + 1] ?? '')) {
+      const end = closeOfMath(src, i + 1);
       if (end > -1) {
         flush();
         out.push(math(src.slice(i + 1, end)));
@@ -137,14 +153,33 @@ export function emkText(src) {
 }
 
 /**
- * `_` is also a subscript marker inside math, and prose sometimes contains a lone
- * underscore. Only treat it as emphasis if a close appears before the next whitespace run.
+ * Find the `$` that closes a math span.
+ *
+ * A math span may legitimately contain currency — `$CS = 1/2 times 4,000 times $8 = $16,000$`
+ * — so the closing delimiter is the next `$` that is NOT itself the start of a price.
  */
-function findClose(src, from, ch) {
-  const end = src.indexOf(ch, from);
-  if (end === -1) return -1;
-  if (src.slice(from, end).includes('\n')) return -1;
-  return end;
+function closeOfMath(src, from) {
+  for (let i = from; i < src.length; i++) {
+    if (src[i] !== '$') continue;
+    if (/\d/.test(src[i + 1] ?? '')) continue;   // a price inside the span
+    return i;
+  }
+  return -1;
+}
+
+/**
+ * The `_` that closes emphasis: preceded by a non-space, and not followed by a word
+ * character — so `S_social` cannot accidentally terminate a span opened earlier.
+ */
+function findEmphasisClose(src, from) {
+  for (let i = from; i < src.length; i++) {
+    if (src[i] === '\n') return -1;
+    if (src[i] !== '_') continue;
+    if (/\s/.test(src[i - 1] ?? '')) continue;
+    if (/[A-Za-z0-9]/.test(src[i + 1] ?? '')) continue;
+    return i;
+  }
+  return -1;
 }
 
 /* ---------------------------------------------------------------- math ---- */
@@ -190,7 +225,14 @@ function mathNodes(src) {
     const word = /^[A-Za-z]+/.exec(src.slice(i));
     if (word) {
       const token = word[0];
-      if (SYMBOL[token] !== undefined) { buffer += SYMBOL[token]; i += token.length; continue; }
+      if (SYMBOL[token] !== undefined) {
+        buffer += SYMBOL[token];
+        i += token.length;
+        // Delta binds to what it measures: "Delta TC" is written with a space but reads as
+        // a single quantity, so drop the gap.
+        if ((token === 'Delta' || token === 'delta') && src[i] === ' ') i += 1;
+        continue;
+      }
 
       flush();
       let j = i + token.length;
