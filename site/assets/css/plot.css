@@ -239,6 +239,80 @@
   .wg-read dd { font-size: var(--fs-base); }
 }
 
+/* ------------------------------------------------------- widget chrome -- */
+
+/* Segmented control. Three or fewer options that are all worth seeing at once — a dropdown
+   would hide the comparison the control exists to make. */
+.wg-seg {
+  display: flex; gap: 2px; flex: 1 1 100%;
+  background: var(--surface-sunk); padding: 3px; border-radius: var(--r-pill);
+}
+.wg-seg-btn {
+  flex: 1 1 auto; border: 0; background: transparent; cursor: pointer;
+  font-family: var(--font-mono); font-size: var(--fs-xs); letter-spacing: .05em;
+  color: var(--ink-soft); padding: 9px 12px; border-radius: var(--r-pill); min-height: 40px;
+}
+.wg-seg-btn[aria-checked="true"] {
+  background: var(--surface); color: var(--ink); font-weight: 600; box-shadow: var(--shadow-1);
+}
+.wg-seg-btn:focus-visible { outline: 2.5px solid var(--focus-ring); outline-offset: 2px; }
+
+/* Which worked example is on screen. Module 7 runs four incompatible cost examples and the
+   notes' standing rule is never to cross-contaminate them, so this is never hidden. */
+.wg-chip {
+  display: inline-block; margin: 0 0 var(--sp-3);
+  font-family: var(--font-mono); font-size: var(--fs-3xs); letter-spacing: .1em;
+  text-transform: uppercase; color: var(--ink-soft);
+  background: var(--surface-sunk); border: 1px solid var(--rule);
+  padding: 3px 8px; border-radius: var(--r-xs);
+}
+
+.wg-verdict {
+  margin: var(--sp-4) 0 0; padding: var(--sp-3) var(--sp-4);
+  font-size: var(--fs-sm); line-height: 1.5; max-width: 62ch;
+  background: var(--surface-alt); border-left: 3px solid var(--rule-strong);
+  border-radius: var(--r-xs);
+}
+.wg-verdict[data-tone="flag"] {
+  background: var(--flag-tint); border-left-color: var(--flag);
+}
+
+/* -------------------------------------------------------- editable table -- */
+
+.wg-table { margin-top: var(--sp-4); overflow-x: auto; }
+
+.wg-costtable {
+  border-collapse: collapse; width: 100%; min-width: 420px;
+  font-family: var(--font-mono); font-size: var(--fs-sm);
+}
+.wg-costtable th {
+  font-size: var(--fs-3xs); letter-spacing: .1em; text-transform: uppercase;
+  color: var(--ink-faint); text-align: right; padding: 6px 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.wg-costtable th:first-child { text-align: left; }
+.wg-costtable td {
+  padding: 4px 8px; text-align: right; border-bottom: 1px solid var(--rule-soft);
+  font-variant-numeric: tabular-nums;
+}
+.wg-costtable td:first-child { text-align: left; font-weight: 600; }
+.wg-derived { color: var(--ink-soft); }
+.wg-costtable tr.is-broken { background: var(--flag-tint); }
+
+.wg-cell {
+  width: 68px; min-height: 34px; padding: 4px 6px; text-align: right;
+  font-family: var(--font-mono); font-size: var(--fs-sm);
+  background: var(--surface); color: var(--ink);
+  border: 1px solid var(--rule-strong); border-radius: var(--r-xs);
+  font-variant-numeric: tabular-nums;
+}
+.wg-cell:focus-visible { outline: 2.5px solid var(--focus-ring); outline-offset: 1px; }
+
+.wg-note {
+  font-family: var(--font-mono); font-size: var(--fs-3xs);
+  color: var(--ink-faint); margin: var(--sp-2) 0 0;
+}
+
 /* --------------------------------------------------------------- motion -- */
 
 @media (prefers-reduced-motion: no-preference) {

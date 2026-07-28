@@ -16,9 +16,8 @@
 
 import { createPlot } from '../plot/engine.js';
 import { HATS } from '../plot/econ.js';
+import { money, qty } from '../lib/format.js';
 
-const money = (n) => `$${Math.round(n).toLocaleString()}`;
-const qty = (n) => Math.round(n).toLocaleString();
 
 export function mountSurplusLab(mount, options = {}) {
   const m = options.market ?? HATS;

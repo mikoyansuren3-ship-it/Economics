@@ -131,6 +131,7 @@ export const LESSONS = {
     { t: 'p', x: 'A **perfectly elastic** demand curve is horizontal: buyers will take every unit you can produce at the going price, and zero units one cent above it. That sounds like a curiosity. It is not.' },
 
     { t: 'key', x: 'The perfectly elastic case **is the demand curve facing every firm in perfect competition**. One wheat farmer who raises price by a cent sells nothing, because buyers have thousands of identical alternatives. That is what "price taker" means, drawn. You meet it again in Module 8 as a brand new fact — it is not new, it is $Ed = inf$.' },
+    { t: 'widget', id: 'elasticity-explorer' },
 
     { t: 'exam', x: 'If you are asked to draw one of these, the graphing rules still apply and they are graded separately from the economics. **Label both axes** — price vertical, quantity horizontal. **Name every curve** ($D_1$, $D_2$) so a shift reads unambiguously without arrows. **Attach the cause-and-effect flowchart.** A graph on its own is marked as a gray area no matter how correct the line is.' },
 
@@ -259,6 +260,7 @@ export const LESSONS = {
       ] },
 
     { t: 'chain', x: ['price raised', 'total revenue fell', 'the quantity loss outweighed the price gain', '%ΔQD > %ΔP', '**elastic**'] },
+    { t: 'widget', id: 'elasticity-explorer' },
 
     { t: 'exam', x: 'Do not memorise that table as four separate facts. Read every row off one sentence: **price and total revenue move in the same direction when demand is inelastic, and in opposite directions when demand is elastic.** That one line reconstructs all five rows and cannot be mixed up under time pressure.' },
 

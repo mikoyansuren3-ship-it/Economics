@@ -221,6 +221,7 @@ export const LESSONS = {
       t: 'key',
       x: '$AFC + AVC = ATC$, equivalently $ATC - AVC = AFC$. It holds at **every** quantity, not only at the minimum, because it is the identity $TC = FC + VC$ divided through by $Q$.',
     },
+    { t: 'widget', id: 'cost-curves' },
     {
       t: 'exam',
       x: 'Check the identity on every row you fill in. It costs one addition and it catches division slips for free. If $AFC$ + $AVC$ misses $ATC$ by more than a rounding cent, one of the three is wrong and you know it before the grader does.',
@@ -334,6 +335,7 @@ export const LESSONS = {
       t: 'key',
       x: 'The intersection is not a drawing convention. $MC$ crosses each average at that average’s minimum because **the crossing point is the only place an average can stop falling and start rising**. Nothing else can turn it.',
     },
+    { t: 'widget', id: 'cost-curves' },
     {
       t: 'example',
       title: 'Running the test on Clifford’s numbers',

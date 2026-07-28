@@ -369,6 +369,14 @@ th { font-family: var(--font-mono); font-size: var(--fs-3xs); letter-spacing: .1
 
 .lesson-foot { margin-top: var(--sp-12); }
 
+/* An article calls for a diagram that is not built. Saying so is better than an empty gap,
+   which reads as a broken page, or than dropping it silently, which hides the omission. */
+.widget-pending {
+  font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--ink-faint);
+  border: 1px dashed var(--rule-strong); border-radius: var(--r-xs);
+  padding: var(--sp-4); margin: 0 0 var(--sp-4); text-align: center;
+}
+
 /* ================================================================ player == */
 
 .pl { max-width: var(--player-max); }

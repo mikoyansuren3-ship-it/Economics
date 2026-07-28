@@ -12,13 +12,37 @@ import { masteryRing, meter } from './lib/mastery-ui.js';
 import { STATE, STATE_NAME, nextStateRequirement } from './core/mastery.js';
 import { createPlayer } from './player.js';
 import { mountSurplusLab } from './widgets/surplus-lab.js';
+import { mountEquilibriumSandbox } from './widgets/equilibrium-sandbox.js';
+import { mountElasticityExplorer } from './widgets/elasticity-explorer.js';
+import { mountCostCurves } from './widgets/cost-curves.js';
 import {
   route, navigate, progress, loadItems, loadLessons, itemsForSkills,
   UNITS, SKILLS, UNIT_BY_ID, LESSON_BY_ID, SKILLS_FOR_UNIT, store,
 } from './app.js';
 import { moduleLabel } from '../content/course.js';
 
-const WIDGETS = { 'surplus-lab': mountSurplusLab };
+/**
+ * Interactive diagrams, by the id lesson content refers to them by.
+ *
+ * The lesson articles were written against the full design catalogue, so they call for a few
+ * diagrams that are not built. Those ids are listed below with the reason, and render as a
+ * short note rather than a silent gap — an empty space where a diagram should be reads as a
+ * broken page, and quietly dropping it hides the fact that something is missing.
+ */
+const WIDGETS = {
+  'surplus-lab': mountSurplusLab,
+  'eq-sandbox': mountEquilibriumSandbox,
+  'equilibrium-sandbox': mountEquilibriumSandbox,
+  'disequilibrium': mountSurplusLab,
+  'elasticity-explorer': mountElasticityExplorer,
+  'cost-curves': mountCostCurves,
+};
+
+const NOT_BUILT = {
+  'shift-move': 'a shift-versus-movement explorer',
+  'det-sorter': 'a determinant sorter',
+  'two-market': 'a two-market tracer',
+};
 
 /* ---------------------------------------------------------------- pieces -- */
 
@@ -192,6 +216,10 @@ route('/l/:unit/:lesson', async ({ unit: unitId, lesson: lessonId }, outlet) => 
   for (const [holder, id] of widgetMounts) {
     const factory = WIDGETS[id];
     if (factory) factory(holder);
+    else if (NOT_BUILT[id]) {
+      holder.appendChild(h('p.widget-pending',
+        `An interactive diagram belongs here — ${NOT_BUILT[id]}. It is not built yet.`));
+    }
   }
 });
 

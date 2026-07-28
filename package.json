@@ -5,7 +5,7 @@
   "type": "module",
   "description": "An interactive Principles of Microeconomics course site",
   "scripts": {
-    "dev": "python3 -m http.server 4173 --directory site",
+    "dev": "node tools/dev-server.mjs",
     "build:offline": "node tools/build-offline.mjs",
     "test": "node --test \"tools/tests/*.test.mjs\"",
     "deploy": "vercel deploy --prod"

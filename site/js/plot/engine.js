@@ -424,11 +424,16 @@ export function createPlot(mount, config) {
           ? `${samplePath(verts)}Z`
           : '');
 
-        if (labelEl && verts.length) {
-          const cx = verts.reduce((s2, v) => s2 + v[0], 0) / verts.length;
-          const cy = verts.reduce((s2, v) => s2 + v[1], 0) / verts.length;
-          labelEl.setAttribute('x', sx(cx));
-          labelEl.setAttribute('y', sy(cy) + 4);
+        if (labelEl) {
+          // An emptied region must take its label with it, or a stale "DWL" hangs over a
+          // diagram that no longer has one.
+          labelEl.style.display = verts.length ? '' : 'none';
+          if (verts.length) {
+            const cx = verts.reduce((s2, v) => s2 + v[0], 0) / verts.length;
+            const cy = verts.reduce((s2, v) => s2 + v[1], 0) / verts.length;
+            labelEl.setAttribute('x', sx(cx));
+            labelEl.setAttribute('y', sy(cy) + 4);
+          }
         }
         return api;
       },
