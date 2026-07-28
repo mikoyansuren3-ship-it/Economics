@@ -101,6 +101,41 @@ for (const entry of entries) await visit(entry);
 
 const items = await inlineContent();
 
+/**
+ * Every module ends up in one scope, so two files declaring the same top-level name is a
+ * duplicate declaration. Node's own error says only "Identifier 'X' has already been
+ * declared" with no file, which is a poor starting point in a 1 MB concatenation — so the
+ * collision is found here, where both filenames are still known.
+ */
+function topLevelNames(src) {
+  const names = new Set();
+  // Only column-zero declarations are top level; anything indented is inside something.
+  for (const match of src.matchAll(/^(?:const|let|var|function|class)\s+([A-Za-z_$][\w$]*)/gm)) {
+    names.add(match[1]);
+  }
+  for (const match of src.matchAll(/^(?:async\s+)?function\s+([A-Za-z_$][\w$]*)/gm)) {
+    names.add(match[1]);
+  }
+  return names;
+}
+
+const owner = new Map();
+const collisions = [];
+for (const { abs, src } of ordered) {
+  for (const name of topLevelNames(strip(src))) {
+    const previous = owner.get(name);
+    if (previous) collisions.push({ name, a: relative(SITE, previous), b: relative(SITE, abs) });
+    else owner.set(name, abs);
+  }
+}
+if (collisions.length) {
+  const lines = collisions.map((c) => `  "${c.name}" — declared in both ${c.a} and ${c.b}`);
+  throw new Error(
+    `top-level name collisions would break the single-scope bundle:\n${lines.join('\n')}\n\n`
+    + 'Rename one of each pair, or move the shared value into a module both import.',
+  );
+}
+
 const bundle = ordered
   .map(({ abs, src }) => `\n/* ===== ${relative(SITE, abs)} ===== */\n${strip(src)}`)
   .join('\n');

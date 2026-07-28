@@ -10,6 +10,10 @@
  * QS = 2,000, QD = 6,000, shortage = 4,000, CS = $20,000, PS = $4,000, DWL = $8,000.
  */
 
+import { areaOf } from '../lib/geometry.js';
+
+export { areaOf };
+
 /* ============================================================== markets == */
 
 /**
@@ -364,17 +368,6 @@ export function monopoly({ aD, bD, firm }) {
 }
 
 /* ============================================================== helpers == */
-
-/** Shoelace area of a polygon in data space. */
-export function areaOf(points) {
-  let sum = 0;
-  for (let i = 0; i < points.length; i++) {
-    const [x1, y1] = points[i];
-    const [x2, y2] = points[(i + 1) % points.length];
-    sum += x1 * y2 - x2 * y1;
-  }
-  return Math.abs(sum) / 2;
-}
 
 export function classifyElasticity(ed) {
   const a = Math.abs(ed);

@@ -18,6 +18,8 @@
  *    carries axis labels and curve names; every figure goes in a <dl> beside it.
  */
 
+import { areaOf } from '../lib/geometry.js';
+
 const NS = 'http://www.w3.org/2000/svg';
 
 /** Fixed paint order. A region can never cover a curve, a handle is always on top. */
@@ -46,17 +48,6 @@ function makeScale(dMin, dMax, pMin, pMax) {
 
 function clamp(v, lo, hi) {
   return Math.min(hi, Math.max(lo, v));
-}
-
-/** Shoelace area over data-space vertices. */
-export function areaOf(points) {
-  let sum = 0;
-  for (let i = 0; i < points.length; i++) {
-    const [x1, y1] = points[i];
-    const [x2, y2] = points[(i + 1) % points.length];
-    sum += x1 * y2 - x2 * y1;
-  }
-  return Math.abs(sum) / 2;
 }
 
 /* ========================================================================= */
@@ -325,6 +316,11 @@ export function createPlot(mount, config) {
           : '');
 
         if (labelEl && pts.length) {
+          // The name is part of the answer, not decoration: a shift is graded on the curve
+          // being renamed D1 -> D2, so an updated label has to reach the DOM.
+          if (api.spec.label != null && labelEl.textContent !== api.spec.label) {
+            labelEl.textContent = api.spec.label;
+          }
           const anchorAt = api.spec.labelAt === 'start' ? 0 : pts.length - 1;
           const [q, p] = pts[anchorAt];
           const atEnd = anchorAt !== 0;

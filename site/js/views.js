@@ -15,6 +15,9 @@ import { mountSurplusLab } from './widgets/surplus-lab.js';
 import { mountEquilibriumSandbox } from './widgets/equilibrium-sandbox.js';
 import { mountElasticityExplorer } from './widgets/elasticity-explorer.js';
 import { mountCostCurves } from './widgets/cost-curves.js';
+import { mountShiftMove } from './widgets/shift-move.js';
+import { mountDetSorter } from './widgets/det-sorter.js';
+import { mountTwoMarket } from './widgets/two-market.js';
 import {
   route, navigate, progress, loadItems, loadLessons, itemsForSkills,
   UNITS, SKILLS, UNIT_BY_ID, LESSON_BY_ID, SKILLS_FOR_UNIT, store,
@@ -24,10 +27,9 @@ import { moduleLabel } from '../content/course.js';
 /**
  * Interactive diagrams, by the id lesson content refers to them by.
  *
- * The lesson articles were written against the full design catalogue, so they call for a few
- * diagrams that are not built. Those ids are listed below with the reason, and render as a
- * short note rather than a silent gap — an empty space where a diagram should be reads as a
- * broken page, and quietly dropping it hides the fact that something is missing.
+ * Two ids point at the same diagram deliberately: `eq-sandbox` and `equilibrium-sandbox` are
+ * the same thing under the name the articles happened to use, and `disequilibrium` is the
+ * surplus lab, which already shows a shortage or a surplus at any price you drag it to.
  */
 const WIDGETS = {
   'surplus-lab': mountSurplusLab,
@@ -36,13 +38,13 @@ const WIDGETS = {
   'disequilibrium': mountSurplusLab,
   'elasticity-explorer': mountElasticityExplorer,
   'cost-curves': mountCostCurves,
+  'shift-move': mountShiftMove,
+  'det-sorter': mountDetSorter,
+  'two-market': mountTwoMarket,
 };
 
-const NOT_BUILT = {
-  'shift-move': 'a shift-versus-movement explorer',
-  'det-sorter': 'a determinant sorter',
-  'two-market': 'a two-market tracer',
-};
+/** Ids a lesson may refer to that have no diagram yet. Empty — every one is built. */
+const NOT_BUILT = {};
 
 /* ---------------------------------------------------------------- pieces -- */
 

@@ -313,6 +313,104 @@
   color: var(--ink-faint); margin: var(--sp-2) 0 0;
 }
 
+/* --------------------------------------------- determinant buttons (shift-move) -- */
+
+.wg-dets { flex: 1 1 100%; margin-top: var(--sp-2); }
+.wg-dets-head {
+  font-family: var(--font-mono); font-size: var(--fs-3xs); letter-spacing: .1em;
+  text-transform: uppercase; color: var(--ink-faint); margin: 0 0 var(--sp-2);
+}
+.wg-dets-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: var(--sp-3); }
+.wg-det-btn {
+  min-height: 40px; padding: 8px 12px; cursor: pointer;
+  font-family: var(--font-body); font-size: var(--fs-sm); text-align: left;
+  background: var(--surface-alt); color: var(--ink);
+  border: 1px solid var(--rule); border-radius: var(--r-sm);
+}
+.wg-det-btn:hover { border-color: var(--ink-soft); }
+.wg-det-btn:focus-visible { outline: 2.5px solid var(--focus-ring); outline-offset: 2px; }
+
+/* ------------------------------------------------------ determinant sorter -- */
+
+.wg-sorter { padding: var(--sp-5); }
+.sorter-head {
+  display: flex; align-items: center; gap: var(--sp-4);
+  margin-bottom: var(--sp-4); flex-wrap: wrap;
+}
+.sorter-head .wg-seg { flex: 1 1 220px; }
+.sorter-score {
+  font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--ink-faint);
+  white-space: nowrap;
+}
+.sorter-good {
+  font-family: var(--font-mono); font-size: var(--fs-3xs); letter-spacing: .12em;
+  text-transform: uppercase; color: var(--ink-faint); margin: 0 0 var(--sp-1);
+}
+.sorter-text {
+  font-family: var(--font-display); font-weight: 600; font-size: var(--fs-lg);
+  line-height: 1.3; margin: 0 0 var(--sp-5); max-width: 46ch;
+}
+.sorter-q {
+  font-family: var(--font-mono); font-size: var(--fs-3xs); letter-spacing: .1em;
+  text-transform: uppercase; color: var(--ink-faint); margin: var(--sp-4) 0 var(--sp-2);
+}
+.sorter-bins, .sorter-dirs { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.sorter-bin {
+  min-height: 44px; padding: 9px 14px; cursor: pointer;
+  font-family: var(--font-body); font-size: var(--fs-sm);
+  background: var(--surface-alt); color: var(--ink);
+  border: 1.5px solid var(--rule); border-radius: var(--r-sm);
+}
+.sorter-bin:hover:not([disabled]) { border-color: var(--ink-soft); }
+.sorter-bin.is-chosen { border-color: var(--ink); background: var(--surface); font-weight: 600; }
+/* Verdict colours, deliberately not the curve colours. */
+.sorter-bin.is-correct { border-color: var(--correct); background: var(--correct-tint); }
+.sorter-bin.is-wrong { border-color: var(--incorrect); background: var(--incorrect-tint); }
+.sorter-bin.is-dim { opacity: .45; }
+.sorter-bin:focus-visible { outline: 2.5px solid var(--focus-ring); outline-offset: 2px; }
+
+.sorter-after {
+  margin-top: var(--sp-5); padding-top: var(--sp-4);
+  border-top: 1px solid var(--rule-soft);
+}
+.sorter-verdict {
+  display: inline-block; margin: 0 0 var(--sp-2);
+  font-family: var(--font-mono); font-size: var(--fs-2xs); font-weight: 600;
+  letter-spacing: .12em; text-transform: uppercase;
+  padding: 6px 12px; border-radius: var(--r-pill);
+}
+.sorter-verdict.is-ok { background: var(--correct-tint); color: var(--correct); border: 1px solid var(--correct-border); }
+.sorter-verdict.is-no { background: var(--incorrect-tint); color: var(--incorrect); border: 1px solid var(--incorrect-border); }
+.sorter-why { font-size: var(--fs-md); max-width: 58ch; margin: 0 0 var(--sp-2); }
+.sorter-correct { font-size: var(--fs-sm); color: var(--ink-soft); margin: 0; }
+.sorter-actions { margin-top: var(--sp-5); }
+
+/* ---------------------------------------------------------- two-market pair -- */
+
+.wg-twomarket { padding: var(--sp-5); }
+.wg-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-4); margin-top: var(--sp-4); }
+@media (max-width: 720px) { .wg-pair { grid-template-columns: 1fr; } }
+
+/* The panels are inside an outer card already, so they drop their own frame. */
+.wg-pair .wg {
+  border: 0; box-shadow: none; background: transparent;
+  padding: 0; margin: 0;
+}
+.wg-panel-name {
+  font-family: var(--font-mono); font-size: var(--fs-3xs); letter-spacing: .12em;
+  text-transform: uppercase; color: var(--ink-soft); margin: 0 0 var(--sp-1);
+  padding-bottom: var(--sp-1); border-bottom: 1px solid var(--rule-soft);
+}
+
+/* The written chain. A graph on its own is marked incomplete, so it is always shown. */
+.wg-steps {
+  margin: var(--sp-5) 0 0; padding-left: 20px;
+  font-size: var(--fs-sm); line-height: 1.55; max-width: 66ch;
+}
+.wg-steps li { margin-bottom: var(--sp-2); }
+.wg-step-idle { color: var(--ink-soft); list-style: none; margin-left: -20px; }
+
 /* --------------------------------------------------------------- motion -- */
 
 @media (prefers-reduced-motion: no-preference) {
