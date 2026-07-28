@@ -15,7 +15,17 @@
  *   #/errata                 the course's own errors
  */
 
-import * as store from './lib/store.js';
+// Plain named imports, no aliases and no namespace import. The offline bundler
+// concatenates every module into one scope and strips the import statements, so a binding
+// that only exists because of an import clause — `* as store`, or `init as storeInit` —
+// has nothing to refer to afterwards. Rebuilding the namespace by hand works in both builds.
+import {
+  init, get, update, subscribe, flushNow, exportAll, importAll, resetAll, isEphemeral,
+} from './lib/store.js';
+
+const store = {
+  init, get, update, subscribe, flushNow, exportAll, importAll, resetAll, isEphemeral,
+};
 import { applyAnswer, deriveState, newSkillRecord, STATE } from './core/mastery.js';
 import { UNITS, SKILLS, UNIT_BY_ID, LESSON_BY_ID, SKILLS_FOR_UNIT } from '../content/course.js';
 
