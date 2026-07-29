@@ -1248,10 +1248,10 @@
     }
    ],
    "provenance": {
-    "level": "extension",
-    "legacy": "Q309"
-   },
-   "beyond": true
+    "level": "source",
+    "legacy": "Q309",
+    "notesRef": "10-module-11-market-failure.md"
+   }
   },
   {
    "id": "m11.rem.q310",
@@ -1328,10 +1328,10 @@
     }
    ],
    "provenance": {
-    "level": "extension",
-    "legacy": "Q310"
-   },
-   "beyond": true
+    "level": "source",
+    "legacy": "Q310",
+    "notesRef": "10-module-11-market-failure.md"
+   }
   },
   {
    "id": "m11.rem.q311",
@@ -1476,10 +1476,10 @@
     }
    ],
    "provenance": {
-    "level": "extension",
-    "legacy": "Q312"
-   },
-   "beyond": true
+    "level": "source",
+    "legacy": "Q312",
+    "notesRef": "10-module-11-market-failure.md"
+   }
   },
   {
    "id": "m11.info.q313",
@@ -1556,10 +1556,10 @@
     }
    ],
    "provenance": {
-    "level": "extension",
-    "legacy": "Q313"
-   },
-   "beyond": true
+    "level": "source",
+    "legacy": "Q313",
+    "notesRef": "10-module-11-market-failure.md"
+   }
   },
   {
    "id": "m11.info.q314",
@@ -1632,10 +1632,10 @@
     }
    ],
    "provenance": {
-    "level": "extension",
-    "legacy": "Q314"
-   },
-   "beyond": true
+    "level": "source",
+    "legacy": "Q314",
+    "notesRef": "10-module-11-market-failure.md"
+   }
   },
   {
    "id": "m11.info.q315",
