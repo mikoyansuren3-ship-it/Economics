@@ -232,8 +232,35 @@ function highlightNav(path) {
 
 /* ------------------------------------------------------------------- boot -- */
 
+/**
+ * Build the sidebar's unit links from the course data.
+ *
+ * These used to be hand-written in index.html, and adding a unit at the front left the
+ * sidebar showing the old numbering while every page showed the new one. Generating them
+ * removes the possibility.
+ */
+function buildUnitNav() {
+  const host = document.getElementById('unit-nav');
+  if (!host) return;
+  host.replaceChildren();
+
+  for (const unit of UNITS) {
+    const link = document.createElement('a');
+    link.className = 'navlink';
+    link.dataset.nav = '';
+    link.href = `#/u/${unit.id}`;
+
+    const n = document.createElement('em');
+    n.textContent = String(unit.n).padStart(2, '0');
+
+    link.append(n, document.createTextNode(unit.title));
+    host.appendChild(link);
+  }
+}
+
 export function boot() {
   const result = store.init();
+  buildUnitNav();
 
   if (!result.ok) {
     banner('Your saved progress could not be upgraded. Nothing was deleted — export it from the progress page and it can be recovered.', 'warn');
