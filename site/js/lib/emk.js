@@ -198,6 +198,11 @@ function mathNodes(src) {
   };
 
   while (i < src.length) {
+    // Escapes work inside a math span too. A formula about money routinely contains an
+    // escaped currency sign — `$\$5Q = \$2,000,000$` — and without this the backslash
+    // renders literally.
+    if (src[i] === '\\' && i + 1 < src.length) { buffer += src[i + 1]; i += 2; continue; }
+
     // frac(a,b) — split on the top-level comma so frac(Delta TC, Delta Q) works.
     if (src.startsWith('frac(', i)) {
       const close = matchParen(src, i + 4);
