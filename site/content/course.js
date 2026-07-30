@@ -16,8 +16,47 @@
 
 export const UNITS = [
   {
-    id: 'markets',
+    id: 'foundations',
     n: 1,
+    title: 'The economic way of thinking',
+    modules: [1],
+    promise: 'The four assumptions every later model rests on, and why a market of self-interested strangers produces things you actually want.',
+    lessons: [
+      {
+        id: 'what-micro-studies',
+        title: 'What microeconomics studies',
+        objective: 'Say which questions are microeconomic ones, and name the two tools used to answer them.',
+        skills: ['m1.scope'],
+      },
+      {
+        id: 'scarcity-and-choice',
+        title: 'Scarcity, and why choice is forced',
+        objective: 'Explain why unlimited wants against limited resources makes choosing unavoidable.',
+        skills: ['m1.scarcity'],
+      },
+      {
+        id: 'opportunity-cost',
+        title: 'Opportunity cost',
+        objective: 'Identify what a choice actually costs — the best thing given up, not the money spent.',
+        skills: ['m1.oppcost'],
+      },
+      {
+        id: 'the-assumptions',
+        title: 'What the theory assumes about people',
+        objective: 'State the neoclassical assumptions, and say what each one buys and what it costs.',
+        skills: ['m1.assume'],
+      },
+      {
+        id: 'self-interest',
+        title: 'Self-interest and the invisible hand',
+        objective: 'Explain how self-interested behaviour ends up benefiting strangers, and what keeps it in check.',
+        skills: ['m1.selfint'],
+      },
+    ],
+  },
+  {
+    id: 'markets',
+    n: 2,
     title: 'How markets work',
     modules: [2, 3, 4],
     promise: 'Given any headline about a market, say which curve moves, which way, and what happens to price and quantity — and draw it the way it gets graded.',
@@ -86,7 +125,7 @@ export const UNITS = [
   },
   {
     id: 'elasticity',
-    n: 2,
+    n: 3,
     title: 'Elasticity',
     modules: [5],
     promise: 'Put a number on how responsive buyers are, and use it to decide whether raising a price raises revenue.',
@@ -131,7 +170,7 @@ export const UNITS = [
   },
   {
     id: 'surplus',
-    n: 3,
+    n: 4,
     title: 'Surplus, efficiency, and intervention',
     modules: [6],
     promise: 'Measure what a market is worth to the people in it, and measure what a price control destroys.',
@@ -164,7 +203,7 @@ export const UNITS = [
   },
   {
     id: 'costs',
-    n: 4,
+    n: 5,
     title: 'Inside the firm: short-run costs',
     modules: [7],
     promise: 'Fill in any cost table, draw all four per-unit curves, and justify every feature of their shape.',
@@ -203,7 +242,7 @@ export const UNITS = [
   },
   {
     id: 'structures',
-    n: 5,
+    n: 6,
     title: 'Market structures',
     modules: [8, 9, 10],
     promise: 'One method — MR = MC for quantity, demand for price, ATC for cost — applied to three market structures that differ in exactly one thing.',
@@ -290,7 +329,7 @@ export const UNITS = [
   },
   {
     id: 'failure',
-    n: 6,
+    n: 7,
     title: 'When markets fail',
     modules: [11],
     promise: 'Four ways a market gets the signal wrong, and the remedy that matches each one.',
@@ -337,6 +376,14 @@ export const UNITS = [
  * cover notes content that had no questions at all — most of Module 11's second half.
  */
 export const SKILLS = {
+  // Module 1. The notes skip it entirely — they begin at Module 2 — so this unit is built
+  // from the course reading alone.
+  'm1.scope': { title: 'What microeconomics studies', can: 'I can tell a microeconomic question from a macroeconomic one, and name the two tools used to answer it.' },
+  'm1.scarcity': { title: 'Scarcity and choice', can: 'I can explain why limited resources against unlimited wants forces every choice.' },
+  'm1.oppcost': { title: 'Opportunity cost', can: 'I can name what a decision actually costs — the best alternative given up.' },
+  'm1.assume': { title: 'The behavioural assumptions', can: 'I can state what the theory assumes about people and say what each assumption is for.' },
+  'm1.selfint': { title: 'Self-interest and the invisible hand', can: 'I can explain how self-interested behaviour benefits strangers, and distinguish it from enlightened self-interest and altruism.' },
+
   'm2.dq': { title: 'Demand vs. quantity demanded', can: 'I can tell whether a sentence is about the whole curve or one point on it.' },
   'm2.eff': { title: 'Why demand slopes down', can: 'I can explain the substitution and income effects without confusing the income effect with the income determinant.' },
   'm2.sm': { title: 'Shift vs. movement', can: 'I ask whose price changed, and get shift versus movement right every time.' },

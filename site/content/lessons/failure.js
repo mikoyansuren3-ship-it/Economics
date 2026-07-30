@@ -1,9 +1,10 @@
 /**
  * Unit 6 — When markets fail (Module 11).
  *
- * Source order: the student's Module 11 notes first, the legacy site's prose second (it is the
- * only source for disclosure theory, the regulation weakness, and the two stated reasons
- * economists prefer the corrective tax), the pedagogy report third.
+ * Source order: the Module 11 course reading first, the student's notes second, the pedagogy
+ * report third. The reading confirms disclosure theory, the regulation weakness and the two
+ * reasons economists prefer the corrective tax — all of which the notes had omitted, and which
+ * were briefly mis-filed as outside the course.
  *
  * Three things this unit builds that neither source builds:
  *   - the corrective-tax geometry (recon-pedagogy-gaps §3.16), including the mirrored subsidy
@@ -206,6 +207,8 @@ export const LESSONS = {
 
     { t: 'trap', x: 'The tragedy reads like a story about greed, which suggests the fix is to persuade people to behave better. Nobody in the story is misbehaving. Each user is responding correctly to a cost signal that leaves out everyone else’s losses. Change the signal — an owner, or a charge — and the behavior changes without anyone becoming a better person.' },
 
+    { t: 'key', x: 'A charge only fixes congestion if it falls on the thing that causes it. The reading contrasts two: a **toll**, higher at rush hour, and a **gasoline tax**. The gasoline tax is the **inferior** policy — it would reduce driving in general, but it does not reduce driving *at the peak*, which is when the congestion actually happens. The same logic sets peak-period fees in National Parks.' },
+
     { t: 'exam', x: 'Two fixes, and the course wants both named: assigning property rights, and charging for use. "Regulation" is the remedy list for externalities, not the phrasing used here.' },
   ],
 
@@ -217,6 +220,8 @@ export const LESSONS = {
     { t: 'p', x: '**Asymmetric information** is the case where one party to a transaction knows more than the other. **George Akerlof** won the Nobel Prize for analyzing it in the used car market — the **lemons problem**.' },
 
     { t: 'h', x: 'The lemons argument, one step at a time' },
+
+    { t: 'example', title: 'A car that loses \\$5,000 in a month', x: 'You buy a new car for \\$25,000. A month later you want your old car and the money back, so you ask what yours is worth: about \\$20,000. It is in perfect condition with under 1,000 miles on it, and it has lost **\\$5,000** in a month. Nothing happened to the car. What changed is who knows what — a buyer now has to ask why a month-old car is for sale, and cannot rule out that it is a lemon. That \\$5,000 is the price of the buyer’s doubt.' },
 
     { t: 'p', x: 'The course names the lemons problem without walking it. It is worth walking, because the conclusion is stronger than it first looks: the market can unravel even when every single seller is honest.' },
 

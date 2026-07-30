@@ -227,6 +227,18 @@ export const LESSONS = {
       'It faces the **entire market demand curve**, which slopes downward.',
     ] },
     { t: 'p', x: 'Perfect competition and monopoly are the two ends of the spectrum. Same optimisation rule, opposite demand curve shape, and every difference in outcome follows from that one difference.' },
+
+    { t: 'p', x: 'The reading gives its own list of five recognisable characteristics, worded slightly differently from the one above. If a question asks for "the characteristics of a monopoly", this is the list it is quoting.' },
+
+    { t: 'table', head: ['The reading’s five', 'What it means'], rows: [
+      ['**Profit maximiser**', 'With no competition the firm can hold price above the competitive level.'],
+      ['**Price maker**', 'It sets price by choosing quantity — the two are not independent choices.'],
+      ['**High barriers to entry**', 'Other sellers cannot get in.'],
+      ['**Single seller**', 'One firm produces all the output. For practical purposes the firm *is* the industry.'],
+      ['**Price discrimination**', 'It can vary price and quantity across buyers, which a price taker cannot do.'],
+    ] },
+
+    { t: 'exam', x: 'Two lists for one concept is a marking hazard. "Unique product with no close substitutes" and "faces the entire market demand curve" are on the characteristics list at the top; "profit maximiser" and "price discrimination" are on the reading’s five. They describe the same structure. Give whichever list the question’s wording is drawn from, and if in doubt, name **single seller, blocked entry, price maker** — those three appear on both.' },
     { t: 'p', x: 'Pure monopoly is rare. What you actually meet is **monopoly power** — partial rather than absolute control over price and output. The near-monopoly examples the course gives are Microsoft Windows, patented prescription drugs and cable companies.' },
 
     { t: 'h', x: 'What a price maker cannot do' },
@@ -244,6 +256,18 @@ export const LESSONS = {
       ] },
     { t: 'p', x: 'The patent argument is worth stating in full because the course asks for it: developing a new drug or chip can cost millions, and without patent protection competitors would **free ride** on the discovery, so nobody would invent in the first place. The patent buys years of monopoly profit as the price of the invention existing.' },
     { t: 'p', x: 'Natural monopoly has a test hiding inside it, once you have $LRATC$: a natural monopoly exists when **market demand crosses $LRATC$ while $LRATC$ is still falling**. Minimum efficient scale is large relative to the whole market, so one firm at full scale beats two firms at half scale each. That is what "cheaper for one firm" means precisely.' },
+    { t: 'example', title: 'Where economies of scale come from — the reading’s challenge problem', x: 'A firm has start-up costs of **\\$2,000,000** and a marginal cost that stays constant at **\\$20 a unit**. So $TC = \\$2,000,000 + \\$20Q$, and average total cost is that divided by $Q$.' },
+
+    { t: 'table', head: ['Output', 'Total cost', '$ATC$'], rows: [
+      ['10,000', '\\$2,000,000 + \\$200,000 = \\$2,200,000', '**\\$220**'],
+      ['50,000', '\\$2,000,000 + \\$1,000,000 = \\$3,000,000', '**\\$60**'],
+      ['100,000', '\\$2,000,000 + \\$2,000,000 = \\$4,000,000', '**\\$40**'],
+    ] },
+
+    { t: 'p', x: 'Marginal cost never moves — every unit costs \\$20 to make, at any scale. Average total cost collapses from \\$220 to \\$40 anyway, because the \\$2,000,000 is being spread over more and more units. That is $AFC$ falling toward zero, the asymptote from Module 7, and here it *is* the economies of scale. At a \\$25 price the firm breaks even where $\\$25Q = \\$2,000,000 + \\$20Q$, so $\\$5Q = \\$2,000,000$ and $Q = $ **400,000 units** — and $ATC$ at 400,000 is exactly \\$25, which is what breaking even means.' },
+
+    { t: 'key', x: 'A cost structure like this is what makes a natural monopoly natural. One firm at 400,000 units has average cost \\$25; two firms at 200,000 each pay the \\$2,000,000 twice and land at \\$30 apiece. Splitting the market makes the good more expensive to produce, which is the whole argument for letting one firm serve it.' },
+
     { t: 'p', x: 'The course adds its own caveat to the third kind: **control of a resource is rarely durable**. Goods trade internationally, resources are widely owned, and close substitutes tend to appear. De Beers going from 80 percent to under 40 is the illustration.' },
     { t: 'p', x: 'The One Minute Economics video refuses the easy verdict: barriers are **complex and context-dependent, not good or bad in themselves**. Heavy barriers everywhere would mean startups could never get a foothold and incumbents would get a competition-free ride. But where lives are at stake barriers are justified — **air travel** is the example, since you do not want anyone launching an airline without meeting safety, capital and regulatory standards.' },
 
@@ -366,12 +390,34 @@ export const LESSONS = {
   'mon-comp': [
     { t: 'p', x: 'After this page you can define monopolistic competition, place its demand curve on the contrast chain between the other two structures, and graph its short run using the method you already have.' },
     { t: 'p', x: 'One of the assigned videos calls it the **"love child" of perfect competition and monopoly**, and the framing is worth keeping because it is accurate. From perfect competition it borrows many firms and free entry. From monopoly it borrows a downward-sloping demand curve. It sits closer to competition.' },
-    { t: 'list', ordered: false, x: [
-      '**Many firms** — close to perfect competition on this dimension.',
-      '**Differentiated products** that are nonetheless highly similar and highly substitutable — neither identical, as in perfect competition, nor unique, as in monopoly.',
-      '**Easy entry and exit.**',
-      'Each firm has **a little, but not much, market power.**',
+    { t: 'key', x: 'The reading builds the whole theory on **three** characteristics, and names them in this order: **product differentiation**, **many sellers**, **free entry**. If you are asked to list them, list three. Everything else — the flat downward-sloping demand curve, the sliver of market power, zero profit in the long run — is a consequence of those three rather than a fourth item alongside them.' },
+
+    { t: 'h', x: 'Product differentiation' },
+
+    { t: 'p', x: '**Product differentiation** is the accentuation of unique product qualities, real or perceived, to develop a specific product identity. Read that definition twice, because the load-bearing phrase is _real or perceived_.' },
+
+    { t: 'key', x: 'What matters is the **buyer’s belief** that the products are not the same — whether or not they actually differ. Aspirin is aspirin, and store-brand cold medicine is chemically the same as the branded box beside it, but the brands sell at different prices because buyers treat them as different goods. Coke or Pepsi is the same question. Differentiation is a fact about demand, not about chemistry.' },
+
+    { t: 'p', x: 'That is what gives each seller its own downward-sloping demand curve. If buyers thought every coffee shop was identical, one shop raising its price would lose every customer — the perfectly elastic case from perfect competition. Because buyers believe the shops differ, a price rise loses some customers and keeps others. The reading names four sources.' },
+
+    { t: 'table', head: ['Source', 'What it is', 'The reading’s examples'], rows: [
+      ['**Physical differences**', 'The primary source. The goods genuinely differ in a way buyers can taste, feel or use.', 'Dreyer’s and Breyers ice cream; Nike and Asics running shoes; Taco Bell and Del Taco'],
+      ['**Prestige**', 'Buyers want to be seen with a particular brand — or deliberately with the off brand. Matters most for gifts.', 'Cuban cigars, Godiva chocolates, Rolex watches'],
+      ['**Location**', 'A major differentiator in retail, because shoppers will not travel far for a near-identical item.', 'Convenience stores and service-station mini-marts; gasoline, where brands barely differ so the corner decides; restaurants with a view of the city, ocean or mountains'],
+      ['**Service**', 'Speed, friendliness, and return policy.', 'Lenient returns; how fast and how well a restaurant serves you'],
     ] },
+
+    { t: 'trap', x: 'Gasoline looks like the textbook homogeneous product — most buyers agree the brands barely differ — so it is tempting to file petrol stations under perfect competition. The reading uses it as a **location** example instead. The product is undifferentiated; the *seller* is differentiated, by being the one at the junction you are already sitting at. Differentiation does not have to live in the good itself.' },
+
+    { t: 'h', x: 'Many sellers, and why it matters' },
+
+    { t: 'p', x: 'With many firms competing for the same customers, any one firm has little control over — or even interest in — what the others do. A restaurant can change its prices or improve its service **without a retaliatory move** from its competitors. The reading gives the reason in cost terms: the time and effort needed to learn about a rival’s change would carry a marginal cost greater than the marginal benefit of knowing. So nobody bothers watching.' },
+
+    { t: 'key', x: 'No retaliation is the dividing line. A monopolistically competitive firm sets its price against its own demand curve and ignores everyone else. That is why this structure has no strategic behaviour in it — each firm optimises alone.' },
+
+    { t: 'h', x: 'Free entry, and why it matters' },
+
+    { t: 'p', x: 'Entry is relatively unrestricted: a new firm can easily start producing a close substitute for an existing product, as happens constantly with restaurants, styling salons, barber shops and retail generally. The consequence is the one that matters for the graph: **because entry is relatively free, economic profits tend to be eliminated in the long run, exactly as in perfect competition.** The long-run result later in this unit is not a new fact — it is this characteristic, drawn.' },
     { t: 'p', x: 'This is the structure that describes most of the businesses you actually deal with. The course’s examples: restaurants, clothing stores, beauty salons, video stores, hardware stores, coffee houses. A coffee house has many rivals and low barriers, which is the competitive side, and differs by location, décor, products and service, which is the sliver of market power. A restaurant holds a "monopoly" over its own name, menu, service and location while competing with everyone else selling prepared meals. The episode series runs the **toothbrush** example: dozens of brands, all recognisably the same product, each slightly different.' },
     { t: 'p', x: 'Sellers here can be regarded as monopolists of their own particular brands — but competing against many firms selling brands that are similar without being identical.' },
 

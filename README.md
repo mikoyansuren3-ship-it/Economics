@@ -1,7 +1,7 @@
 # Principles of Microeconomics
 
 An interactive course rebuilt from a semester of notes — lesson articles, manipulable
-diagrams, and 406 exercises with hint ladders and worked solutions.
+diagrams, and 424 exercises with hint ladders and worked solutions.
 
 ```bash
 npm run dev            # serve at http://localhost:4173
@@ -11,9 +11,9 @@ npm run build:offline  # one self-contained HTML file in dist/
 
 ## What this is
 
-The course is Modules 2–11 of a Principles of Microeconomics class: demand, supply,
-equilibrium, elasticity, surplus and deadweight loss, short-run costs, and the three market
-structures, finishing with market failure. It is rebuilt from the student's own notes, so it
+The course is Modules 1–11 of a Principles of Microeconomics class: the economic way of
+thinking, then demand, supply, equilibrium, elasticity, surplus and deadweight loss,
+short-run costs, and the three market structures, finishing with market failure. It is rebuilt from the student's own notes, so it
 teaches the course **as taught**, including its idiosyncrasies — the instructor's determinant
 lists, her graded graphing conventions, and the specific worked examples she uses.
 
@@ -38,7 +38,7 @@ site/
     plot/econ.js          economic models            (no DOM)
     widgets/              interactive diagrams
   content/
-    course.js             6 units, 43 lessons, 64 skills
+    course.js             7 units, 48 lessons, 70 skills
     items/<unit>.json     the exercise bank
     lessons/<unit>.js     lesson articles
 tools/
@@ -83,7 +83,7 @@ The rebuild makes the bad state unrepresentable rather than asking authors to be
 Content fixes applied during migration, all traceable to `docs/recon-bank-audit.md`: two items
 dropped (one asserted a fabricated "fifth determinant of elasticity" and keyed the false claim
 that a sole supplier faces inelastic demand), one re-keyed (shortage adjustment is
-buyer-initiated per the notes), nine quarantined as beyond-the-course, ten de-attributed where
+buyer-initiated per the notes), four quarantined as beyond-the-course, ten de-attributed where
 a claim about a named source could not be verified.
 
 Defects are matched on prompt **text**, not index, and the build fails if a rule stops matching

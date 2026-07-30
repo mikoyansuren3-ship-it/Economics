@@ -1,0 +1,1525 @@
+{
+ "v": 2,
+ "unit": "foundations",
+ "items": [
+  {
+   "id": "m1.scope.n01",
+   "skill": "m1.scope",
+   "unit": "foundations",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Microeconomics studies the behaviour and interactions of:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The economy as a whole, measured by growth and inflation",
+      "correct": false,
+      "feedback": "That is macroeconomics. It works with economy-wide aggregates rather than with the individual buyers and sellers this course is about."
+     },
+     {
+      "id": "o2",
+      "text": "Individual actors \u2014 people, households and single firms",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Government policy and the taxes used to fund it",
+      "correct": false,
+      "feedback": "Policy shows up later as something acting on a market, but the field is defined by whose decisions it studies, not by who is doing the regulating."
+     },
+     {
+      "id": "o4",
+      "text": "Only very small businesses and low-value transactions",
+      "correct": false,
+      "feedback": "Size is not the criterion. The national labour market is enormous and is still microeconomics, because it is one market with buyers and sellers in it."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The name points at the wrong thing. Ask what kind of decision-maker the field is about rather than how big anything is.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The reading names three kinds of actor: an individual person, an individual household, an individual firm.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options describe something other than a decision-maker \u2014 an aggregate, a policy, and a size class.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Microeconomics is about individual economic actors and the individual markets they meet in.",
+    "steps": [
+     {
+      "t": "The field is defined by whose behaviour it studies."
+     },
+     {
+      "t": "The reading names individual people, individual households, and individual firms."
+     },
+     {
+      "t": "Those actors interact by buying and selling, and those exchanges happen in markets \u2014 so the field studies individual markets too."
+     },
+     {
+      "t": "Growth and inflation are economy-wide aggregates, which is macroeconomics."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.scope.n02",
+   "skill": "m1.scope",
+   "unit": "foundations",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which two tools does microeconomics use to analyse individual markets?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Demand and supply",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Growth and inflation",
+      "correct": false,
+      "feedback": "Those are things macroeconomics measures, not tools for analysing a single market."
+     },
+     {
+      "id": "o3",
+      "text": "Taxes and subsidies",
+      "correct": false,
+      "feedback": "Both appear later, but as things that shift a curve. They are not the tools doing the analysing."
+     },
+     {
+      "id": "o4",
+      "text": "Profit and revenue",
+      "correct": false,
+      "feedback": "Both matter from Module 7 onward, but they are quantities a firm computes rather than the framework used on every market."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The answer is the pair you will be drawing in almost every module after this one.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The reading says microeconomics uses these as its tools of analysis for studying decisions and outcomes.",
+     "reveals": "rule"
+    },
+    {
+     "t": "One curve answers what buyers will buy; the other answers what firms will produce.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Demand and supply are the tools of analysis, applied to one market at a time.",
+    "steps": [
+     {
+      "t": "Microeconomics asks two questions: how much will an individual buyer buy, and how much will an individual firm produce and sell."
+     },
+     {
+      "t": "Demand is the tool for the first; supply is the tool for the second."
+     },
+     {
+      "t": "Every later module is one of those curves, or the two together."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.scope.n03",
+   "skill": "m1.scope",
+   "unit": "foundations",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which of these is a microeconomic question?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Why has the national unemployment rate risen this year?",
+      "correct": false,
+      "feedback": "An economy-wide aggregate, so macroeconomics. Note that the *labour market* would be microeconomics \u2014 it is the aggregation that moves it across."
+     },
+     {
+      "id": "o2",
+      "text": "Why did the price of eggs rise in the last three months?",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "How fast is the country's total output growing?",
+      "correct": false,
+      "feedback": "Total output across every industry is an aggregate. Output of one firm or one industry would be microeconomics."
+     },
+     {
+      "id": "o4",
+      "text": "What caused the overall price level to increase?",
+      "correct": false,
+      "feedback": "The overall price level is inflation, which is macroeconomics. One good's price is microeconomics \u2014 the word *overall* is what moves it."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Look for the option about one good or one market rather than about everything at once.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Microeconomics studies individual markets \u2014 cars, smoothies, labour. Macroeconomics studies aggregates.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three of these contain a word like national, total, or overall. One names a single good.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "One good, one market, one firm is microeconomics. Aggregates across the whole economy are macroeconomics.",
+    "steps": [
+     {
+      "t": "Check what each question is about: a single market, or the economy in aggregate."
+     },
+     {
+      "t": "Eggs are one good traded in one market."
+     },
+     {
+      "t": "Unemployment, total output and the overall price level are all economy-wide."
+     },
+     {
+      "t": "The giveaway words are national, total and overall."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.scope.n04",
+   "skill": "m1.scope",
+   "unit": "foundations",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In this course, a market is best described as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A physical building where goods are displayed for sale",
+      "correct": false,
+      "feedback": "Too narrow. The reading explicitly allows virtual markets, so a shop building is one example rather than the definition."
+     },
+     {
+      "id": "o2",
+      "text": "Any place, physical or virtual, where buyers and sellers meet to trade",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The total value of everything a country produces in a year",
+      "correct": false,
+      "feedback": "That is national output, a macroeconomic aggregate, not the place where an exchange happens."
+     },
+     {
+      "id": "o4",
+      "text": "A government body that sets prices for goods and services",
+      "correct": false,
+      "feedback": "Prices in a market come from the interaction of buyers and sellers. A body setting them from outside is a price control, which is Module 6."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask what has to be present for a market to exist, and whether it has to be somewhere you could physically stand.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The reading defines markets as locations \u2014 physical or virtual \u2014 where buyers and sellers meet to buy and sell goods, services and resources.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The definition needs two parties and an exchange. Only one option has both without adding a restriction.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "A market is wherever buyers and sellers meet to trade \u2014 physical or virtual.",
+    "steps": [
+     {
+      "t": "A market needs buyers, sellers, and something being exchanged."
+     },
+     {
+      "t": "The reading is explicit that the location may be virtual, so a website is a market."
+     },
+     {
+      "t": "This matters because it is what lets one framework cover eggs, cars, labour and cloud computing."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.scope.n05",
+   "skill": "m1.scope",
+   "unit": "foundations",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "The labour market for an entire country involves millions of people. Studying it is still microeconomics because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "employment is too small a topic to count as macroeconomics",
+      "feedback": "Employment is a major topic in both fields. Importance is not what sorts a question into one or the other."
+     },
+     {
+      "id": "o2",
+      "text": "it is one market, with identifiable buyers and sellers in it",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "each worker in it is an individual person acting alone",
+      "feedback": "True but not the reason. Every market is made of individuals, including the ones macroeconomics studies."
+     },
+     {
+      "id": "o4",
+      "text": "wages are a price, and every price belongs to microeconomics",
+      "feedback": "Close, but it proves too much \u2014 the overall price level is also made of prices and is squarely macroeconomic."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The question is testing a rule of thumb that is nearly right. Work out what the actual criterion is.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The dividing line is individual markets and individual actors against economy-wide aggregates.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask whether the labour market has identifiable buyers and sellers meeting to trade something. If it does, it is a market.",
+     "reveals": "arith"
+    },
+    {
+     "t": "Then check the wrong options against a counter-example: does the reason given also apply to something clearly macroeconomic?",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "The criterion is individual markets against aggregates, not small against large.",
+    "steps": [
+     {
+      "t": "\"Micro means small\" is a useful mnemonic and the wrong criterion."
+     },
+     {
+      "t": "The labour market has buyers (employers) and sellers (workers) trading one thing (labour). That makes it a market."
+     },
+     {
+      "t": "Microeconomics studies individual markets, however large \u2014 the reading names the labour market as an example."
+     },
+     {
+      "t": "The unemployment *rate* is different: it aggregates across every market at once, which is what makes it macroeconomic."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.scarcity.n01",
+   "skill": "m1.scarcity",
+   "unit": "foundations",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Scarcity, as economists use the word, is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The gap between unlimited wants and limited resources",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "A temporary shortage caused by a supply disruption",
+      "correct": false,
+      "feedback": "That is a shortage, which is a market condition at one price and can be corrected. Scarcity is permanent and holds at every price."
+     },
+     {
+      "id": "o3",
+      "text": "The condition of being poor and unable to afford goods",
+      "correct": false,
+      "feedback": "Poverty is a fact about one person's resources. Scarcity applies to everyone, including the very rich, because time is limited too."
+     },
+     {
+      "id": "o4",
+      "text": "A situation where a good has been almost entirely used up",
+      "correct": false,
+      "feedback": "Depletion is about the quantity of one resource. Scarcity is about the relationship between wants and resources in general."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Two things have to appear in the definition, and one of them is about wants rather than about goods.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The reading pairs limited resources with unlimited wants, and says that pairing is what forces choice.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options describe a fact about quantity. The right one describes a relationship.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Scarcity is limited resources set against unlimited wants \u2014 a relationship, not a quantity.",
+    "steps": [
+     {
+      "t": "Resources are limited. Wants are not."
+     },
+     {
+      "t": "So there is a permanent gap between what people want and what can be produced."
+     },
+     {
+      "t": "That gap is scarcity, and it does not go away as a society gets richer, because wants expand as well."
+     },
+     {
+      "t": "It is why choice is forced, which is the reason economics exists as a subject."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.scarcity.n02",
+   "skill": "m1.scarcity",
+   "unit": "foundations",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "According to the reading, individuals are forced to make choices because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "governments restrict what may be bought and sold",
+      "feedback": "Regulation limits some choices but does not create the need to choose. The need is there in an unregulated market too."
+     },
+     {
+      "id": "o2",
+      "text": "resources are limited while wants are unlimited",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "prices change constantly and cannot be predicted",
+      "feedback": "Price changes affect which option you pick. They are not the reason you have to pick at all."
+     },
+     {
+      "id": "o4",
+      "text": "firms produce fewer goods than consumers ask for",
+      "feedback": "That describes a shortage in one market at one price. Choice would still be forced in a market that cleared perfectly."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The question is about why choosing is unavoidable, not about what makes one option better than another.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The reading gives one cause: scarcity, meaning limited resources against unlimited wants.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Test each option by asking whether removing it would remove the need to choose.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Scarcity forces choice: you cannot have everything, so you must select.",
+    "steps": [
+     {
+      "t": "Unlimited wants mean there is always something else you would like."
+     },
+     {
+      "t": "Limited resources mean you cannot have all of it."
+     },
+     {
+      "t": "So selecting is not optional \u2014 it is imposed by the situation."
+     },
+     {
+      "t": "Remove scarcity and nothing would have a price, because nothing would have to be given up."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.scarcity.n03",
+   "skill": "m1.scarcity",
+   "unit": "foundations",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "A billionaire can buy almost anything they want. Do they face scarcity?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "No, because scarcity means being unable to afford what you want",
+      "correct": false,
+      "feedback": "That defines scarcity as poverty. The reading defines it as limited resources against unlimited wants, and money is not the only limited resource."
+     },
+     {
+      "id": "o2",
+      "text": "Yes, because time and attention stay limited however much money there is",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "No, because unlimited money makes every want satisfiable at once",
+      "correct": false,
+      "feedback": "Money buys goods, but it does not buy more hours. Two things scheduled at the same time still cannot both be done."
+     },
+     {
+      "id": "o4",
+      "text": "Yes, but only when the goods they want are in short supply",
+      "correct": false,
+      "feedback": "That makes scarcity occasional and depletion-driven. It applies to a billionaire on an ordinary day, with everything freely available."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Check whether the definition of scarcity mentions money at all.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Scarcity is limited resources against unlimited wants. Resources means more than money.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Name a resource a billionaire has no more of than anyone else.",
+     "reveals": "arith"
+    },
+    {
+     "t": "There are 24 hours in their day too, so any evening spent one way is an evening not spent another.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Yes. Scarcity is not poverty \u2014 time is a limited resource for everyone.",
+    "steps": [
+     {
+      "t": "Scarcity is defined as limited resources against unlimited wants."
+     },
+     {
+      "t": "Money is one resource; time and attention are others, and wealth does not add hours."
+     },
+     {
+      "t": "So a billionaire choosing between two things on the same evening gives one up."
+     },
+     {
+      "t": "This is why the subject does not end when a society becomes rich. Scarcity is structural."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.oppcost.n01",
+   "skill": "m1.oppcost",
+   "unit": "foundations",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "The opportunity cost of a decision is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Money you paid for the option you chose",
+      "feedback": "That is the money cost. Opportunity cost is what you gave up, which is often not a payment at all."
+     },
+     {
+      "id": "o2",
+      "text": "Value of the best alternative you gave up",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Combined value of every alternative you gave up",
+      "feedback": "Only the best one counts, because you could only have done one other thing. Adding them counts options you were never taking."
+     },
+     {
+      "id": "o4",
+      "text": "Gap between what you paid and what it was worth",
+      "feedback": "That is closer to consumer surplus, which arrives in Module 6. It measures gain from a trade, not the cost of choosing."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Two options describe money and one describes a gain. Only one describes something given up.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Opportunity cost is the value of the best alternative sacrificed.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The word doing the work is *best* \u2014 singular.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Opportunity cost is the value of the single best alternative forgone.",
+    "steps": [
+     {
+      "t": "Every choice rules out other choices."
+     },
+     {
+      "t": "The cost of the one you took is the one you would otherwise have taken."
+     },
+     {
+      "t": "Only the best alternative counts, since you could only have done one."
+     },
+     {
+      "t": "It is often not a money cost, which is exactly why it gets missed."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.oppcost.n02",
+   "skill": "m1.oppcost",
+   "unit": "foundations",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "You go to a concert that costs nothing to attend. What is the opportunity cost?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Nothing, because no money changed hands at any point",
+      "correct": false,
+      "feedback": "Free of charge is not free of cost. The evening was spent, and it could have been spent another way."
+     },
+     {
+      "id": "o2",
+      "text": "Whatever you would otherwise have done with that evening",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The price the organisers would normally charge for a ticket",
+      "correct": false,
+      "feedback": "What someone else might have charged is not what you gave up. Your cost is your forgone alternative, not their forgone revenue."
+     },
+     {
+      "id": "o4",
+      "text": "The cost of travelling to the venue and parking there",
+      "correct": false,
+      "feedback": "Those are real money costs and belong in the total, but they are payments made rather than alternatives sacrificed."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Something was definitely consumed here even though nothing was paid. Work out what.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Opportunity cost is the best alternative given up, and time is a resource like any other.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask what you would have been doing during those hours if the concert had not existed.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "The cost is the best thing that evening could otherwise have been used for.",
+    "steps": [
+     {
+      "t": "The ticket price was zero, so the money cost is zero."
+     },
+     {
+      "t": "The evening was still spent, and hours are scarce."
+     },
+     {
+      "t": "So the cost is whatever you would otherwise have chosen to do \u2014 a shift at work, an evening with friends, sleep."
+     },
+     {
+      "t": "Free of charge is not free of cost. Anything consuming time has an opportunity cost."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.oppcost.n03",
+   "skill": "m1.oppcost",
+   "unit": "foundations",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A firm runs its business from a building it already owns and pays no rent. In economic terms the building is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Free, since the firm owns it and makes no payment",
+      "correct": false,
+      "feedback": "No payment is made, so an accountant records nothing. But the firm gives up the rent it could have collected, and that is a real cost."
+     },
+     {
+      "id": "o2",
+      "text": "Costly, because the rent it could have charged is forgone",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Costly, but only once the mortgage on it is paid off",
+      "correct": false,
+      "feedback": "The forgone rent is there whether or not there is a mortgage. Financing arrangements do not create or remove an opportunity cost."
+     },
+     {
+      "id": "o4",
+      "text": "Free now, though it was costly at the time of purchase",
+      "correct": false,
+      "feedback": "The purchase price is spent and gone. The cost that matters now is the ongoing alternative: renting it to somebody else."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask what else the firm could be doing with the building right now.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Opportunity cost is the best forgone alternative, whether or not any money moves.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The alternative use of a building you own is to let someone else use it and charge them.",
+     "reveals": "arith"
+    },
+    {
+     "t": "So the cost equals the rent forgone, even though no invoice is ever issued.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Using your own building costs the rent you could have charged for it.",
+    "steps": [
+     {
+      "t": "The firm makes no payment, so the accounts show no expense."
+     },
+     {
+      "t": "The building could have been let to someone else for rent."
+     },
+     {
+      "t": "Occupying it means giving that rent up, which is an opportunity cost."
+     },
+     {
+      "t": "This gap between costs paid and costs incurred is what separates accounting profit from economic profit in Module 8."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.oppcost.n04",
+   "skill": "m1.oppcost",
+   "unit": "foundations",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Instead of studying tonight you could work a shift worth $60, watch a film you value at $15, or sleep, which you value at $25. The opportunity cost of studying is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$100, which is the sum of all three forgone options",
+      "correct": false,
+      "feedback": "Adding them counts alternatives you were never going to take. Only one of the three could actually have happened."
+     },
+     {
+      "id": "o2",
+      "text": "$60, the value of the best single alternative",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$15, the value of the least attractive alternative",
+      "correct": false,
+      "feedback": "The lowest-valued option is the one you would have given up anyway. It cannot measure what choosing to study cost you."
+     },
+     {
+      "id": "o4",
+      "text": "$0, because studying involves no payment to anyone",
+      "correct": false,
+      "feedback": "No money leaves your pocket, but the evening is spent. The cost is what that evening would otherwise have produced."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "You had one evening and three possible uses for it. How many of them could you actually have done?",
+     "reveals": "orient"
+    },
+    {
+     "t": "Opportunity cost is the value of the best alternative forgone \u2014 one alternative, not all of them.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Rank the three: the shift, sleep, then the film.",
+     "reveals": "arith"
+    },
+    {
+     "t": "Take the top of that ranking and ignore the rest, because the rest were never available alongside it.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "$60 \u2014 the highest-valued alternative, not the sum of all of them.",
+    "steps": [
+     {
+      "t": "List the alternatives with their values: shift $60, sleep $25, film $15."
+     },
+     {
+      "t": "Only one could have happened, since they all need the same evening."
+     },
+     {
+      "t": "Had you not studied, you would have picked the most valuable, which is the $60 shift."
+     },
+     {
+      "t": "So studying cost $60. Summing to $100 double-counts options that were mutually exclusive."
+     }
+    ]
+   },
+   "misconceptions": [
+    {
+     "when": "o1",
+     "tag": "sums-alternatives",
+     "feedback": "Summing treats the alternatives as though you could have had all three. They compete for the same evening, so only the best one was ever really on the table."
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.assume.n01",
+   "skill": "m1.assume",
+   "unit": "foundations",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "In economics, describing someone as self-interested means they:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Act to further their own goals, whatever those goals are",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Care only about money and ignore everyone else's welfare",
+      "correct": false,
+      "feedback": "The reading blocks this reading directly: many acts of selfless behaviour may be self-interested. The assumption says nothing about what a person values."
+     },
+     {
+      "id": "o3",
+      "text": "Behave selfishly and refuse to help people around them",
+      "correct": false,
+      "feedback": "Selfishness is a moral description. Self-interest is a claim about acting on your own preferences, which can include wanting others to do well."
+     },
+     {
+      "id": "o4",
+      "text": "Always choose whichever option has the lowest price",
+      "correct": false,
+      "feedback": "Price is one consideration among many. A self-interested buyer might pay more for better quality, or for a brand they prefer."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The question is whether the term describes what people want or only that they act on it.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Self-interest means seeking your own gain. It puts no restriction on what counts as gain.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options smuggle in a claim about content \u2014 money, selfishness, low prices. One does not.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Self-interest means acting on your own preferences, whatever they happen to be.",
+    "steps": [
+     {
+      "t": "The assumption is that people act to further their own interests."
+     },
+     {
+      "t": "It is silent on what those interests are \u2014 they may include other people's wellbeing."
+     },
+     {
+      "t": "The reading says outright that selfless acts may be self-interested."
+     },
+     {
+      "t": "So charity and volunteering fit the assumption; they do not contradict it."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.assume.n02",
+   "skill": "m1.assume",
+   "unit": "foundations",
+   "difficulty": 2,
+   "type": "multi",
+   "prompt": "Which of these does the reading list among the assumptions neoclassical economics makes about individuals?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Self-interested in what they pursue",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Maximising: seeking gains and avoiding losses",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Rational, using full information on past and present",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "In agreement about what is worth wanting",
+      "feedback": "Nothing requires shared preferences. Buyers differ, which is why one person pays for a brand another ignores."
+     },
+     {
+      "id": "o5",
+      "text": "Able to predict future prices reliably",
+      "feedback": "The reading says past and present, not future. Expectations appear later as a determinant, and they can be wrong."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Three of these are on the reading's list. Two add something it never claims.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The listed assumptions are self-interest, maximising, rationality with full information about past and present, awareness of opportunity cost, and scarcity.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Check the tense on the information assumption, and check whether anything requires people to want the same things.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Self-interested, maximising, and rational on past and present information. Not agreement, and not foresight.",
+    "steps": [
+     {
+      "t": "The reading assumes individuals are self-interested."
+     },
+     {
+      "t": "It assumes they maximise gains and minimise losses."
+     },
+     {
+      "t": "It assumes rationality, using full information about the past and present."
+     },
+     {
+      "t": "It never assumes shared preferences \u2014 differing tastes are what make markets interesting."
+     },
+     {
+      "t": "And it says past and present, not future. Nobody is assumed to foresee prices."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.assume.n03",
+   "skill": "m1.assume",
+   "unit": "foundations",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Economists call the thing an individual seeks to maximise:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Revenue",
+      "correct": false,
+      "feedback": "Revenue is a firm's sales income, and it arrives in Module 8. It is far narrower than what an individual is maximising."
+     },
+     {
+      "id": "o2",
+      "text": "Utility",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Equity",
+      "correct": false,
+      "feedback": "Equity is about fairness of distribution. It is a standard for judging outcomes, not the thing an actor is assumed to pursue."
+     },
+     {
+      "id": "o4",
+      "text": "Surplus",
+      "correct": false,
+      "feedback": "Surplus measures gain from a trade and arrives in Module 6. It is a result of choosing well rather than the objective itself."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The word has to be broad enough to cover money, comfort, time and satisfaction all at once.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The reading calls the wealth or pleasure an actor seeks to gain by one name.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options name specific quantities from later modules. One names the general objective.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Utility \u2014 deliberately broad, covering any kind of gain.",
+    "steps": [
+     {
+      "t": "Individuals are assumed to seek as much wealth or pleasure as they can."
+     },
+     {
+      "t": "That is called utility."
+     },
+     {
+      "t": "The vagueness is deliberate: utility can be money, time, comfort, or someone else's wellbeing."
+     },
+     {
+      "t": "Adam Smith's phrase for the same idea is bettering their condition."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.assume.n04",
+   "skill": "m1.assume",
+   "unit": "foundations",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "The reading notes that in a traditional society people may be content and entertain no thought of bettering their condition. What does this qualify?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Maximising describes market societies, not all humans everywhere",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "People in traditional societies ignore prices entirely",
+      "feedback": "The passage is about the drive to better one\u2019s condition, not about whether prices are noticed."
+     },
+     {
+      "id": "o3",
+      "text": "The assumptions fail whenever someone is content with their income",
+      "feedback": "Too strong. Being content with income does not stop someone weighing costs and benefits when they do choose."
+     },
+     {
+      "id": "o4",
+      "text": "Traditional societies face no scarcity to contend with",
+      "feedback": "Scarcity is universal \u2014 resources are limited everywhere. The passage is about motivation, not resource availability."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask what claim the passage is narrowing, and how far it narrows it.",
+     "reveals": "orient"
+    },
+    {
+     "t": "It appears immediately after the statement that individual actors are maximisers.",
+     "reveals": "rule"
+    },
+    {
+     "t": "So it is qualifying maximising \u2014 the question is whether it limits it by place, by person, or by type of society.",
+     "reveals": "arith"
+    },
+    {
+     "t": "The passage says economics is concerned with the kind of behaviour found in a market society, which tells you the scope of the limit.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "It scopes the maximising assumption to market societies rather than claiming it as universal.",
+    "steps": [
+     {
+      "t": "The passage follows directly from the claim that individual actors are maximisers."
+     },
+     {
+      "t": "It observes that in a traditional society people may not seek to better their condition at all."
+     },
+     {
+      "t": "So maximising is being offered as a description of behaviour in a market society."
+     },
+     {
+      "t": "That is a weaker and more defensible claim than asserting it of all people everywhere \u2014 and worth noticing, because it shows the assumptions are chosen rather than discovered."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.selfint.n01",
+   "skill": "m1.selfint",
+   "unit": "foundations",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "In Adam Smith's example, why does the baker bake bread for you?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "From concern for whether their neighbours have eaten",
+      "correct": false,
+      "feedback": "This is precisely what Smith denies. His line is that we expect dinner not from benevolence but from regard to their own interest."
+     },
+     {
+      "id": "o2",
+      "text": "From regard to their own interest in earning a living",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Because a regulation obliges bakeries to supply bread",
+      "correct": false,
+      "feedback": "Nothing compels the baker. The exchange is voluntary on both sides, which is what makes the argument work."
+     },
+     {
+      "id": "o4",
+      "text": "Because baking is the trade they were assigned to follow",
+      "correct": false,
+      "feedback": "In a market economy resources are directed by voluntary decisions, not assignment. The baker chose this as the best way to earn."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Smith's line is a denial of one particular motive. Work out which one.",
+     "reveals": "orient"
+    },
+    {
+     "t": "It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The sentence continues with what we *do* expect it from.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Self-interest. The baker bakes to earn a living, not out of concern for you.",
+    "steps": [
+     {
+      "t": "Smith denies benevolence as the motive."
+     },
+     {
+      "t": "He names regard to their own interest instead."
+     },
+     {
+      "t": "The baker wants to feed their family and buy what they want; baking is the most effective way they have found."
+     },
+     {
+      "t": "You get dinner anyway \u2014 that is the point of the example, not an objection to it."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.selfint.n02",
+   "skill": "m1.selfint",
+   "unit": "foundations",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The reading calls it a miracle of the market system that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Self-interest produces behaviour that benefits other people",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "People set their own interests aside when trading with strangers",
+      "correct": false,
+      "feedback": "The argument needs nobody to set anything aside. Self-interest is retained throughout \u2014 that is what makes the result surprising."
+     },
+     {
+      "id": "o3",
+      "text": "Competition eventually removes the need to make any choices",
+      "correct": false,
+      "feedback": "Competition disciplines sellers. Choice remains forced by scarcity regardless of how competitive a market is."
+     },
+     {
+      "id": "o4",
+      "text": "Governments coordinate producers so that shortages never arise",
+      "correct": false,
+      "feedback": "The opposite: in a market economy government plays a small role, and the coordination happens without anyone directing it."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The surprise is about the relationship between one person's motive and another person's benefit.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The baker aims at their own gain and produces something valuable to you.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Look for the option where the motive stays selfish and the outcome is still good for others.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Self-interest produces behaviour that benefits others \u2014 nobody has to intend it.",
+    "steps": [
+     {
+      "t": "The baker's aim is their own income."
+     },
+     {
+      "t": "The exchange is voluntary, so you only hand over money if the bread is worth it to you."
+     },
+     {
+      "t": "So the only way for the baker to serve their own interest is to make something you want."
+     },
+     {
+      "t": "The benefit to you is a by-product of their pursuing their own gain, not a goal anyone set."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.selfint.n03",
+   "skill": "m1.selfint",
+   "unit": "foundations",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Helping a colleague now because you expect they may help you later is best described as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Altruism, since you gave your time to somebody else",
+      "correct": false,
+      "feedback": "Altruism expects nothing back. Here a return is expected \u2014 later and indirectly, but expected."
+     },
+     {
+      "id": "o2",
+      "text": "Enlightened self-interest, since the return is real but deferred",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Irrational behaviour, since the benefit is not guaranteed",
+      "correct": false,
+      "feedback": "Acting on an expected future benefit is ordinary rational behaviour. Nothing in the theory requires outcomes to be certain."
+     },
+     {
+      "id": "o4",
+      "text": "Competition, since you are improving your standing at work",
+      "correct": false,
+      "feedback": "Competition is rivalry between sellers for customers. This is about why one person helps another."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Sort on one question: do you expect anything back?",
+     "reveals": "orient"
+    },
+    {
+     "t": "Enlightened self-interest is helping others because you recognise it will benefit you in the long run.",
+     "reveals": "rule"
+    },
+    {
+     "t": "A return is expected here, but not immediately \u2014 which rules out both plain self-interest and altruism.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Enlightened self-interest \u2014 a real return, expected later and indirectly.",
+    "steps": [
+     {
+      "t": "Ask whether a return is expected. Here it is."
+     },
+     {
+      "t": "Ask whether it is immediate and direct. It is not \u2014 it comes later, if at all."
+     },
+     {
+      "t": "That combination is enlightened self-interest."
+     },
+     {
+      "t": "Altruism would mean valuing the colleague's wellbeing with no expectation of return."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.selfint.n04",
+   "skill": "m1.selfint",
+   "unit": "foundations",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "The reading asks how a market society stops self-interested individuals from holding their fellow citizens to ransom. Its answer is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Competition, which gives buyers somewhere else to go",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Regulation, which limits what any seller is permitted to charge",
+      "correct": false,
+      "feedback": "In a market economy government plays a small role. The reading names a mechanism inside the market rather than one imposed on it."
+     },
+     {
+      "id": "o3",
+      "text": "Benevolence, which stops sellers from exploiting their customers",
+      "correct": false,
+      "feedback": "Smith's whole point is that benevolence is not what we rely on. The mechanism has to work on people who are not benevolent."
+     },
+     {
+      "id": "o4",
+      "text": "Scarcity, which keeps everyone's resources too limited to exploit",
+      "correct": false,
+      "feedback": "Scarcity is why choice is forced. It creates the problem of allocation rather than solving the problem of exploitation."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The answer has to work on people who remain entirely self-interested, since that is the assumption in force.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The reading names two forces that run a market economy. Self-interest is the motivator; the other is the discipline.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask what happens to a baker who charges too much, when there is another baker down the road.",
+     "reveals": "arith"
+    },
+    {
+     "t": "The buyer walks. That threat is the whole check, and it needs nobody to be virtuous.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Competition. Self-interest motivates; competition disciplines.",
+    "steps": [
+     {
+      "t": "The reading names two forces in a market economy: self-interest and competition."
+     },
+     {
+      "t": "Self-interest alone would let a seller charge whatever they liked."
+     },
+     {
+      "t": "Competition means the buyer can go elsewhere, so charging too much loses the sale."
+     },
+     {
+      "t": "The check requires no virtue from anyone, which is why it works on the motivations actually assumed."
+     },
+     {
+      "t": "Remove competition and the check disappears \u2014 which is exactly the monopoly case in Module 9."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  },
+  {
+   "id": "m1.selfint.n05",
+   "skill": "m1.selfint",
+   "unit": "foundations",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Two people each give an hour to a food bank. One expects nothing at all; the other hopes it builds a reputation that helps them later. What separates the two cases?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The motive only, since the action taken is identical",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "The value of the hour each of them gave up",
+      "correct": false,
+      "feedback": "Both gave an hour and both bear an opportunity cost. The hour's value varies between people under either motive."
+     },
+     {
+      "id": "o3",
+      "text": "Whether the help provided actually reached anyone",
+      "correct": false,
+      "feedback": "The food bank receives the same hour of work either way. The effect on the recipient does not distinguish them."
+     },
+     {
+      "id": "o4",
+      "text": "Whether the person could afford to give the time away",
+      "correct": false,
+      "feedback": "Affordability might affect who volunteers, but a wealthy person can act from either motive and so can a poor one."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Compare what is observable from outside with what is not.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Enlightened self-interest expects a return eventually; altruism expects none.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Both descriptions here involve one hour given to the same organisation.",
+     "reveals": "arith"
+    },
+    {
+     "t": "So every observable feature matches, and the only difference left is why each person did it.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Only the motive. The two are indistinguishable from the outside.",
+    "steps": [
+     {
+      "t": "Both gave the same hour to the same cause, so the action and its effect are identical."
+     },
+     {
+      "t": "The first expects nothing back, which is altruism."
+     },
+     {
+      "t": "The second expects a deferred, indirect return, which is enlightened self-interest."
+     },
+     {
+      "t": "So the distinction is entirely about why, and no description of the behaviour alone can settle it."
+     },
+     {
+      "t": "This is why a question on the difference is always asking about motive."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 1 course reading"
+   }
+  }
+ ]
+}

@@ -88,6 +88,14 @@ test('a math span may contain prices without closing early', () => {
   assert.equal(out.textContent, 'CS = 1/2 × 4,000 × $8 = $16,000');
 });
 
+test('an escaped currency sign inside a math span is unescaped', () => {
+  // Formulas about money carry escaped dollars so the price does not close the span early.
+  // Without escape handling inside the span, the backslash reached the page.
+  assert.equal(text('$\\$5Q = \\$2,000,000$'), '$5Q = $2,000,000');
+  assert.equal(text('breaks even where $\\$25Q = \\$2,000,000 + \\$20Q$ holds'),
+    'breaks even where $25Q = $2,000,000 + $20Q holds');
+});
+
 test('cost abbreviations stay upright and single letters stay italic', () => {
   const out = render('$P >= AVC$');
   const classes = classesIn(out);
