@@ -8,17 +8,21 @@
  * course reading (OpenStax Principles of Microeconomics, ch. 3 "Demand and Supply", 3.1-3.3),
  * then the legacy site's prose for the same modules, then docs/recon-pedagogy-gaps.md.
  *
- * Module 3 is reconciled against the reading and both supply screencasts. Where the two
- * sources disagree, the lesson says so rather than picking:
+ * Modules 3 and 4 are reconciled against the reading and the screencasts — the two supply
+ * screencasts, and the four Module 4 ones (equilibrium, changes in demand, changes in supply,
+ * changes in both). Where the two sources disagree, the lesson says so rather than picking:
  *   - the reading calls a supply decrease an "upward" shift and a demand increase an
  *     "upward" shift, which is exactly why her rule is right/left only (graphing-rules)
  *   - the reading's summary figure has four supply shifters, not her six: it adds natural
  *     conditions, folds regulation in with taxes, and drops number of producers and
  *     expectations (supply-shifts)
- *   - the notes have buyers initiating the adjustment out of a shortage, the reading has
- *     sellers; the item bank keys the notes (disequilibrium)
- * And where it closes a gap, the gap note goes: simultaneous shifts were missing from the
- * screencasts and the reading works the Postal Service case (both-shift).
+ *   - the equilibrium screencast has buyers bidding the price up out of a shortage, the
+ *     reading has sellers posting a higher price; the item bank keys the screencast
+ *     (disequilibrium)
+ * And where a gap closes, the gap note goes. The simultaneous-changes screencast was once
+ * recorded as never received; it turned up, so both-shift now carries her three worked cases
+ * and her drawing rules (equal-magnitude shifts, four intersections, thicken the dot) instead
+ * of a note about missing material.
  *
  * Pedagogy gaps built here rather than asserted:
  *   §1.1  the two-way read of a curve — why "right = increase" is forced, not a convention
@@ -299,12 +303,14 @@ export const LESSONS = {
       '**Handwritten, longhand, on paper** for the QR assignments. A digital version is a model to copy from, not a submission.',
     ] },
     { t: 'exam', x: 'She has a name for an unexplained graph: a **"gray area."** The economics being right does not rescue it. Attach the chain in words — determinant named, cost or revenue effect, profit effect, direction of the shift, new $P*$ and $Q*$ — every time, even when the diagram looks self-evident to you.' },
+    { t: 'p', x: 'The handwriting rule has a reason attached, and it is about detail rather than nostalgia. Her hand-drawn answers carry $S_1$, $D_1$, $P*_1$, $P*_2$, $Q*_1$, $Q*_2$ and the arrows; the electronically generated ones she receives look neater and are routinely missing pieces of exactly that. Her summary is that it is far easier to include all of the detail by hand — so if you do work digitally, audit the diagram against the list above before submitting it, because tidiness is not what is being marked.' },
     { t: 'p', x: 'And the flowchart is a **sequence**, not a bag. Cause and effect has an order, so a list of true statements in no particular order is not the answer: technology affects per-unit cost, per-unit cost affects profit, profit is the incentive, the incentive is what moves supply. Written in that order it is an argument, and an argument is what she says the economics is — a good one, or a gray area.' },
     { t: 'p', x: 'Price on the vertical axis is worth one deliberate look, because it is backwards. Price is the variable doing the causing, and in mathematics the causing variable goes on the horizontal. The reading flags the reversal and does not defend it beyond noting that economics is not mathematics. Both curves use the same two axes that way, which is precisely what lets demand and supply be drawn on one diagram.' },
 
     { t: 'h', x: 'Set the graph up before you read the question' },
     { t: 'p', x: 'Her working procedure, which she narrates every time: draw and label the whole diagram — both axes, one curve named $S_1$ — **before** looking at what is being asked. It takes a couple of seconds, and then the labelling cannot be the thing you forget under pressure. Her test for whether the labels are done: an unlabelled diagram is not a graph, it is a sketch, and she will not read it.' },
-    { t: 'p', x: 'Then read the question, and only then decide which way anything moves.' },
+    { t: 'p', x: 'Then read the question, and only then decide which way anything moves. She also says the practical reason to keep drawing them: the graphs get faster with repetition until the set-up is muscle memory, and a set-up you do without thinking is a set-up you do not get wrong under time pressure.' },
+    { t: 'trap', x: 'She demonstrates the failure rather than describing it: a diagram with two curves and no labels on it. Which one was the starting curve? Did it shift right, or was the right-hand one there first and the shift was leftward? Nothing on the page answers either question. Her verdict is that you can understand perfectly what happened and still **reach the wrong conclusion from your own diagram** if you did not label as you went — and that an unlabelled drawing is not quite a graph.' },
 
     { t: 'h', x: 'Subscript notation' },
     { t: 'table', head: ['Symbol', 'Meaning'],
@@ -336,6 +342,11 @@ export const LESSONS = {
 
     { t: 'p', x: 'The equilibrium price is also called the **market-clearing price**: sellers sell everything they want to sell at that price, buyers buy everything they want to buy, nothing is left on the shelf and nobody is turned away.' },
 
+    { t: 'h', x: 'Why that price and no other' },
+    { t: 'p', x: 'The screencast defines equilibrium by what it does rather than by where it sits: it is the price that is **stable**, the one with no tendency to change, because it is where willingness to buy coincides with willingness to sell. Every other price has a reason to move, which is the next lesson.' },
+    { t: 'example', title: 'Her three-price schedule', x: 'A market where \\$1 brings out 1 unit and buyers want 5; \\$3 brings out 3 and buyers want 3; \\$5 brings out 5 and buyers want 1. Equilibrium is \\$3 and 3 units, and you can find it in the table without drawing anything — look for the row where the two quantities match. Plotting the same six numbers puts the crossing point in the same place.' },
+    { t: 'p', x: 'She makes a point of how that schedule was built: you can invent **any** numbers you like for a demand schedule as long as they obey one rule — as price goes up, quantity demanded must come down — and any numbers for supply as long as price and quantity supplied rise together. Everything else about the example is free. That is worth knowing when you are making up your own practice questions.' },
+
     { t: 'example', title: 'The hats market', x: 'Demand has a price intercept of \\$18, supply has a price intercept of \\$2, and the two cross at $P*$ = **\\$10** with $Q*$ = **4,000 hats**. At \\$10, hat buyers want 4,000 and hat sellers offer 4,000. At any other price those two numbers differ.' },
     { t: 'example', title: 'The chocolate-bar market', x: 'The market used through the Module 4 screencasts clears at $P*$ = **\\$1.20** with $Q*$ = **300 bars**. Both schedules run 250 units per dollar, so the diagram is symmetric: at \\$1.60, $QD$ = 200 and $QS$ = 400; at \\$0.80, $QD$ = 400 and $QS$ = 200. Those are the numbers the next lesson works with.' },
     { t: 'example', title: 'Gasoline', x: 'The textbook market — the same one whose supply schedule gave 500 million gallons at \\$1.00 — clears at **\\$1.40 a gallon and 600 million gallons**.' },
@@ -343,7 +354,7 @@ export const LESSONS = {
     { t: 'p', x: 'A market is **more often out of equilibrium than in it**, and equilibrium itself is constantly moving as demand and supply change. A given $P_1$ / $Q_1$ pair holds only for one set of market conditions; change the conditions and there is a new pair.' },
     { t: 'p', x: 'The equilibrium price also does not have to be the price you currently observe. Chocolate bars can be selling at \\$2.00 or at \\$0.40. The theory says the market returns to \\$1.20, not that it is there now — which is the whole subject of the next lesson.' },
 
-    { t: 'trap', x: 'In one of her numerical examples both $P*$ and $Q*$ come out to 3. That is a coincidence of the numbers she chose, not a property of equilibrium. Do not read anything into $P*$ and $Q*$ matching, and do not check your own answer by seeing whether they match.' },
+    { t: 'trap', x: 'In the schedule above both $P*$ and $Q*$ come out to **3**, and she flags it herself: that is a coincidence of the numbers she chose, not a property of equilibrium. Do not read anything into $P*$ and $Q*$ matching, and do not check your own answer by seeing whether they match.' },
 
     { t: 'widget', id: 'eq-sandbox' },
   ],
@@ -380,15 +391,16 @@ export const LESSONS = {
 
     { t: 'example', title: 'Working off a surplus', x: 'At \\$1.60 sellers cannot move 200 bars, so they have an incentive to cut price — some revenue beats none. The price falls to about \\$1.40: some suppliers exit as $TR$ and profit fall, so $QS$ drops to 350, while consumers slide down $D_1$ and $QD$ rises to 250. The surplus halves to 100. Another cut to \\$1.20 finishes it.' },
     { t: 'example', title: 'Working off a shortage', x: 'At \\$0.80 the shortage is 200. At about \\$1.00, $QS$ rises to **250** and $QD$ falls to 350, so the shortage shrinks to 100. At each step higher price -> higher $TR$ -> higher profit -> existing sellers produce more and outside sellers enter. Further increases reach \\$1.20.' },
-    { t: 'p', x: 'The two sources tell the first move differently, and it is worth knowing that they do. The notes have **buyers** competing for the units that exist and bidding the price up. The reading has **sellers** noticing that they can get more for the fuel they already have — eager buyers are queueing at the pumps — and posting a higher price. The pressure is upward either way, and both mechanisms are running at once in any real shortage.' },
-    { t: 'exam', x: 'If a question asks which side _initiates_ the adjustment out of a shortage, answer with the notes: the demand side, buyers bidding against one another. That is the course\'s own phrasing, and the Phoenix 2005 bidding wars below are it happening.' },
+    { t: 'p', x: 'The two sources tell the first move differently. The **screencast** is explicit and it is the graded version: at a price below equilibrium the buyers all want to purchase and there are not enough units, so buyers compete for what exists **by offering more money**, and the price rises. The **reading** puts it on the other side — sellers notice that eager buyers are queueing and post a higher price. The pressure is upward either way, and both mechanisms run at once in any real shortage.' },
+    { t: 'exam', x: 'If a question asks which side _initiates_ the adjustment out of a shortage, answer **the demand side**: buyers bidding against one another. That is the course\'s own mechanism, and the Phoenix 2005 bidding wars below are it happening.' },
     { t: 'p', x: 'The path is a staircase, not a jump. Sellers want the **maximum price they can get**, so they cut only as much as is needed — 2%, then 5%, then 10%. Both disequilibrium states are unsustainable under the theory, but neither clears in one move.' },
 
     { t: 'trap', x: 'Disequilibrium adjustment is a **movement along both curves**. It is not a shift. Curves shift only when a **determinant** changes, and in a shortage or surplus story no determinant has changed — the price is doing its job. The diagnostic: read back through the scenario and ask which item on either determinant list changed. If the answer is none, nothing shifts.' },
     { t: 'exam', x: 'The distractors on this item are "supply shifts left" and "demand shifts right", and they are attractive because the quantities really do change. Say instead: $QD$ and $QS$ both changed because the **price** changed, so both are movements along fixed $D_1$ and $S_1$.' },
 
 
-    { t: 'example', title: 'Phoenix housing, both cases in one market', x: 'In **2005** the price sat below equilibrium: shortage, bidding wars, homes selling within hours. In **2008** it sat above: surplus, homes sitting unsold for months, some abandoned. Same market, both disequilibrium states, three years apart.' },
+    { t: 'example', title: 'Phoenix housing, both cases in one market', x: 'In **2005** the price sat below equilibrium. The symptoms are what a shortage looks like from the street: homes snatched up often sight unseen, often within hours of listing, sometimes as the sign was going up, and new developments running **lotteries** to decide which buyers would be allowed to purchase. In **2008** the price sat above equilibrium: homes sitting for months and some for over a year, in pristine condition and freshly remodelled, and some sitting so long the owner simply walked away. Same market, both disequilibrium states, three years apart.' },
+    { t: 'p', x: 'Both halves answer the same question — when does the price stop moving? When the pressure is gone. Rising prices raise $QS$ and cut $QD$ until the shortage is used up; falling prices do the reverse until the surplus is. The market stops at $P_1$ because that is the price with nothing left pushing it.' },
 
     { t: 'widget', id: 'disequilibrium' },
   ],
@@ -402,11 +414,13 @@ export const LESSONS = {
 
     { t: 'h', x: 'The four steps' },
     { t: 'list', ordered: true, x: [
-      '**Draw the initial graph.** Label both axes, label $D_1$ and $S_1$, mark $P_1$ and $Q_1$.',
-      '**Identify the side.** Is the change a demand-side determinant or a supply-side determinant?',
-      '**Increase or decrease?** Shift that curve accordingly — increase right, decrease left.',
-      '**Read the new $P_2$ and $Q_2$** and state the conclusion in words.',
+      '**Draw the initial graph.** Label both axes, label $D_1$ and $S_1$, and mark the starting equilibrium — $P*_1$ on the vertical axis, $Q*_1$ on the horizontal.',
+      '**Identify the side.** Is the change a demand-side determinant or a supply-side determinant? Settle this **before** you touch the diagram, so you already know which curve you are about to move.',
+      '**Increase or decrease?** Whichever your written explanation arrives at — increase right, decrease left.',
+      '**Read the new $P*_2$ and $Q*_2$** off the new intersection and state the conclusion in words.',
     ] },
+    { t: 'key', x: '**Follow your explanation.** The flowchart decides what the graph does, not the other way round. She says it twice in one screencast: you write the chain, the chain ends in "supply increases", and _that_ is what you then draw. A diagram drawn first and justified afterwards is how a wrong direction survives to the end of the answer.' },
+    { t: 'p', x: 'The reverse of that is worth saying too. **You do not have to memorise the outcomes.** Asked whether you need to know in advance that a rightward supply shift lowers price and raises quantity, her answer is no: if you are comfortable graphing, the graph hands you the result. The determinant lists are the part that has to be memorised, because step 2 cannot be reconstructed from a diagram.' },
     { t: 'p', x: '**Step 2 is the one people skip.** Before deciding a direction, decide which list the determinant is on. "The price of a related good rose" is on the demand list. "The price of an input rose" is on the supply list. Both sentences are "a price went up", and they move different curves.' },
     { t: 'key', x: 'Step 4 says _state the conclusion_, which means a sentence, not two arrows. Marks are attached to the sentence.' },
     { t: 'p', x: 'The reading spells out what step 1 needs before you can draw anything: four standard pieces of information. The **law of demand**, which gives you the slope of $D_1$; the **law of supply**, which gives you the slope of $S_1$; and the two **determinant lists**, one per side, which are what step 2 consults. Then read $P_1$ and $Q_1$ off the crossing point.' },
@@ -421,21 +435,26 @@ export const LESSONS = {
         ['Supply decreases, $S_1$ -> $S_2$ left', 'Rises', 'Falls'],
       ] },
     { t: 'p', x: 'Rebuild this table rather than memorising it. Hold one curve still, slide the other, and follow the crossing point with your finger. Demand moving right walks the intersection **up along the fixed supply curve**, so both $P*$ and $Q*$ rise. Supply moving right walks it **down along the fixed demand curve**, so $P*$ falls while $Q*$ rises. Two traces and the table regenerates itself.' },
+    { t: 'p', x: 'One thing to be clear about while you trace. Once a determinant has moved a curve, the old curve **technically no longer exists** — the market is now $D_2$ against $S_1$, and $D_1$ stays on your page only to show a reader where you started. It is a record of the analysis, not part of the new market.' },
 
     { t: 'example', title: 'Demand side: coffee and a health report', x: 'News reports that caffeine has health benefits. Step 2: **demand side**, tastes and preferences. Step 3: favourable, so **increase**, $D_1$ shifts right to $D_2$ against an unchanged $S_1$. Step 4: the equilibrium moves from $E_1$ to $E_2$ — $P*$ rises and $Q*$ rises.' },
     { t: 'example', title: 'Supply side: the cost of roasting beans falls', x: 'Step 2: **supply side**, price of an input. Step 3: cost down -> profit up at every price -> **increase**, $S_1$ shifts right to $S_2$ against an unchanged $D_1$. Step 4: $P*$ falls and $Q*$ rises. Note that the same market moved in opposite price directions in these two examples — which is why step 2 has to come before step 3.' },
     { t: 'example', title: 'The reading\'s numbers: salmon, 2015', x: 'Heavy rain raised the rivers, cooler water grew more plankton, and calm seas cost the boats fewer fishing days. Step 2: **supply side**, natural conditions. Step 3: **increase**, $S_0$ shifts right to $S_1$. Step 4: the equilibrium price falls from **\\$3.25 to \\$2.50** a pound and the equilibrium quantity rises from **250,000 to 550,000** salmon.' },
     { t: 'p', x: 'The reading attaches one observation to that answer which is the whole movement-versus-shift distinction in a single line: the equilibrium **quantity demanded rose** — from 250,000 to 550,000 — even though the demand curve never moved. Buyers slid down $D_0$ to the lower price. Demand did not increase; quantity demanded did.' },
     { t: 'example', title: 'The reading\'s other case: print news', x: 'The share of Americans getting their news from digital sources rose from 24% to 39% between 2004 and 2012, while print fell from 55% of Americans in 1991 to 29% in 2012. Step 2: **demand side**, tastes and preferences, for the print product. Step 3: unfavourable, so **decrease**, $D_0$ shifts left to $D_1$. Step 4: $P*$ and $Q*$ both fall. This one is worked without numbers on the axes, which is allowed as long as the labels and the direction are there.' },
-    { t: 'table', head: ['Scenario', 'Determinant', 'Result'],
+    { t: 'table', head: ['Scenario', 'Determinant', 'The middle of her chain', 'Result'],
       rows: [
-        ['Bicycles, consumer income rises', 'Income (normal good)', '$D$ right -> $P*$ up, $Q*$ up'],
-        ['New cars, used-car prices rise', 'Price of a substitute', '$D$ right -> $P*$ up, $Q*$ up'],
-        ['Cars, gas prices rise', 'Price of a complement', '$D$ left -> $P*$ down, $Q*$ down'],
-        ['Cars, cost of capital equipment rises', 'Price of inputs', '$S$ left -> $P*$ up, $Q*$ down'],
+        ['Coffee, caffeine reported healthy', 'Tastes and preferences', 'Increased taste and preference for coffee', '$D$ right -> $P*$ up, $Q*$ up'],
+        ['Bicycles, consumer income rises', 'Income (normal good)', 'Increased **purchasing power**', '$D$ right -> $P*$ up, $Q*$ up'],
+        ['New cars, used-car prices rise', 'Price of a substitute', 'Consumers shift toward new cars', '$D$ right -> $P*$ up, $Q*$ up'],
+        ['Cars, gas prices rise', 'Price of a complement', 'Drive less, carpool, take the bus, buy a bike', '$D$ left -> $P*$ down, $Q*$ down'],
+        ['Coffee, roasting costs fall', 'Price of inputs', 'Cost of production down -> profit up', '$S$ right -> $P*$ down, $Q*$ up'],
+        ['Cars, cost of capital equipment rises', 'Price of inputs', 'Cost of production up -> profit down', '$S$ left -> $P*$ up, $Q*$ down'],
       ] },
+    { t: 'p', x: 'The middle column is the part that gets skipped and the part that is graded. "Income rises, so demand rises" is not a chain; **income rises, so purchasing power rises, so demand for bikes rises** is. On the gas-and-cars row she spells the middle out at length — drivers go out less, carpool, switch to transit, switch to bikes — and adds that finding those alternatives takes time, which is a caution against expecting the whole adjustment at once.' },
 
     { t: 'exam', x: 'Model the step-4 sentence and reuse its shape: _"Because tastes shifted toward home exercise equipment, demand increased from $D_1$ to $D_2$; the equilibrium moved from $E_1$ to $E_2$, raising both the equilibrium price and the equilibrium quantity."_ Determinant named, curve named with both labels, equilibrium named with both labels, and both variables reported.' },
+    { t: 'p', x: 'She closes every worked example the same way, and gives a reason for the habit beyond the marks: state where you started and where you ended up, because the follow-up question is often to trace the implications of the change, and a conclusion you have already written is the thing you build that on.' },
 
     { t: 'p', x: 'One list discrepancy to carry with you. The equilibrium screencast reviews the determinants and its **supply** list reads: cost of resources and factor inputs (land, labour, capital, natural resources), technology, taxes, subsidies, **government regulation**, expectations. "Government regulation" is not in the canonical six from Module 3. Its demand list reads: tastes and preferences, consumer income, number and composition of consumers, price of related goods, expectations. Neither list is wrong — they are grouped differently, and knowing that stops a mismatch from reading as an error mid-exam.' },
 
@@ -447,16 +466,27 @@ export const LESSONS = {
    * ------------------------------------------------------------------------ */
 
   'both-shift': [
-    { t: 'p', x: 'After this page you can take any pair of simultaneous shifts — all four combinations, not only the one the course worked — and say which of price and quantity is determined and which is ambiguous, without memorising a table.' },
+    { t: 'p', x: 'After this page you can take any pair of simultaneous shifts — all four combinations, including the one the course does not work — and say which of price and quantity is determined and which is ambiguous, without memorising a table. You can also draw the pair the way she requires, which is a separate skill and carries its own marks.' },
 
-    { t: 'h', x: 'The case the course gives you' },
-    { t: 'p', x: 'When demand and supply both shift in the **same direction**, the change in **quantity is definite** and the change in **price is ambiguous**, because the two shifts push price in opposite directions and the outcome depends on which shift is larger. Draw the equal-shift case as _one possible_ outcome, and say in the prose that the price result is not guaranteed.' },
-    { t: 'p', x: 'McGlasson\'s screencast specifically on simultaneous changes was never received, and neither were this module\'s graphing practice sets — but the reading covers the case, and it agrees. Its rule: when both curves shift, you can usually determine the effect on **price or on quantity, but not on both**. Which one you get is what the rest of this page works out.' },
-    { t: 'p', x: 'The reading\'s method is worth copying because it is the four-step process run **twice**, not a new technique. Two disturbances, two separate diagrams, each analysed on its own; then lay one over the other and combine.' },
-    { t: 'example', title: 'The reading\'s case: the Postal Service', x: 'Two things happen at once. Postal workers\' compensation rises most years with the cost of living — a **production cost**, so supply shifts left, which on its own lowers $Q*$ and raises $P*$. And people move to email, text and social media — **tastes**, so demand shifts left, which on its own lowers $Q*$ and lowers $P*$. Both shifts are to the left, so $Q*$ **definitely falls**. On price they pull against each other, so without the magnitudes the price effect is **unclear**. The reading says so in as many words, and does not pick a direction.' },
-    { t: 'p', x: 'That is the same-direction case, so it confirms the rule above rather than extending it. The rest of this page derives the other three so a question that inverts the pattern does not catch you.' },
+    { t: 'h', x: 'The rule' },
+    { t: 'p', x: 'Every simultaneous change comes out the same shape: **one variable is determined by the two directions and the other is not.** When the two curves shift the **same way**, quantity is the determined one. When they shift **opposite ways**, price is. The reading states the general form — with both curves moving you can usually settle the effect on price or on quantity, but not on both — and her three worked cases are instances of it.' },
+    { t: 'p', x: 'The method is the four-step process run **twice**, not a new technique. Two changes, two chains, each analysed on its own; then put both shifts on one diagram and read the crossing point.' },
 
-    { t: 'h', x: 'Deriving the other three' },
+    { t: 'h', x: 'Three things she requires on the page' },
+    { t: 'p', x: '**Do not stop at the first new intersection.** After the first shift you are at $D_2$ against $S_1$, and that crossing is not an equilibrium and not a stopping point — it is a market that never existed, because both changes are happening at once. Run both shifts, then identify one new equilibrium.' },
+    { t: 'p', x: '**Shift both curves by the same amount.** She draws the two shifts deliberately equal, and says why: with equal shifts the offsetting variable comes out visibly unchanged, so the diagram shows you which variable is the determined one. It is a drawing convention that makes the answer legible, not a claim that real shifts are equal.' },
+    { t: 'p', x: '**Label, because there are now four intersections.** Two curves each drawn twice gives four crossing points on the page, and only one of them is the answer. With $D_1$, $D_2$, $S_1$, $S_2$, $P*_1$ and $P*_2$ all named, the right one is unambiguous; without the labels you are guessing at your own diagram.' },
+    { t: 'exam', x: 'When your hand-drawn shifts come out slightly unequal, the crossing point will sit a little above or below where it should. Her fix is not to redraw: **thicken the intersection dot** and report the variable as relatively constant. Reading a small drawing error as a real price change is the mistake that convention exists to prevent.' },
+
+    { t: 'h', x: 'The three cases she works' },
+    { t: 'example', title: 'Laptops: income up, business taxes down', x: 'Consumer income rises — **income**, so purchasing power rises and demand for laptops shifts right. State and local governments hand tech firms tax breaks — **taxes**, so cost of production falls, profit rises, and supply shifts right. Both curves move right by the same amount. **Quantity rises.** Price comes back to where it started, because the demand shift pushes it up and the supply shift pushes it down: **relatively constant**.' },
+    { t: 'example', title: 'Cars: capital costs up, transit fares down', x: 'The cost of capital equipment rises — **price of inputs**, so cost of production up, profit down, supply shifts left. Public transport gets cheaper — **price of a substitute**, so some drivers switch and demand for cars shifts left. Both curves move left. **Quantity definitely falls.** Price is pushed up by the supply shift and down by the demand shift: **relatively constant**, or ambiguous.' },
+    { t: 'example', title: 'Cars: office rents down, buyers expecting a price fall', x: 'Office rent falls — a **cost of production** for the carmaker, so profit rises and supply shifts right. Buyers expect car prices to fall later — **expectations**, so they wait, and demand today shifts left. This pair moves in **opposite directions**, and it inverts the answer: both shifts push price **down**, so **price definitely falls**, while quantity is pushed up by supply and down by demand and comes out relatively constant.' },
+    { t: 'p', x: 'She flags the office-rent example herself as a stretch — it is not obvious that office space is an input to building cars — and says she will use more obvious examples in future. Take the mechanism from it and not the plausibility: **any** cost of production, however far from the factory floor, is a supply determinant.' },
+    { t: 'key', x: 'Her vocabulary for the undetermined variable is **"relatively constant"**, and she offers **"ambiguous"** as the alternative. Both are acceptable; what is not acceptable is picking a direction. In the real world one shift is usually bigger than the other, which is exactly why the answer is not a direction.' },
+    { t: 'p', x: 'Three of the four combinations are worked there: both right, both left, and supply right with demand left. The fourth — supply left with demand right — is derived below, and it is the one an exam is most likely to use precisely because she did not draw it.' },
+
+    { t: 'h', x: 'Deriving all four for yourself' },
     { t: 'p', x: 'You already have the two facts you need, from the four-step lesson. An **increase in demand** raises $P*$ **and** raises $Q*$. An **increase in supply** lowers $P*$ **but** raises $Q*$. Decreases reverse each.' },
     { t: 'p', x: 'So for any pair of shifts, check each variable on its own: write down which way each shift pushes price, then which way each pushes quantity.' },
     { t: 'key', x: 'The variable both shifts push the same way is **determined**. The variable they push against each other on is **ambiguous**, and depends on which shift is bigger.' },
@@ -482,7 +512,7 @@ export const LESSONS = {
 
     { t: 'example', title: 'The graded assignment: e-bikes', x: 'Two changes at once. A technology breakthrough lowers production costs — supply determinant **technology** — so $S_1$ shifts right to $S_2$. City infrastructure expansion raises consumer preference — demand determinant **tastes and preferences** — so $D_1$ shifts right to $D_2$. Equilibrium moves from $E_1$ to $E_2$. Both curves moved right, so **quantity definitely rises** and **the price direction is ambiguous**, depending on which shift is larger. Longhand on paper.' },
 
-    { t: 'trap', x: 'The one case the course worked is the same-direction case, so "quantity definite, price ambiguous" gets stored as the rule for all four. Apply it to _"a drought hits coffee while a study reports health benefits"_ and you get it backwards: the drought moves $S$ left, the study moves $D$ right, both push price **up**, so **price is definite and quantity is ambiguous**. Opposite-direction shifts always invert which variable is pinned.' },
+    { t: 'trap', x: 'Two of her three worked cases are same-direction, so "quantity definite, price ambiguous" gets stored as the rule for all four. Apply it to _"a drought hits coffee while a study reports health benefits"_ — the missing fourth combination — and you get it backwards: the drought moves $S$ left, the study moves $D$ right, both push price **up**, so **price is definite and quantity is ambiguous**. Opposite-direction shifts always invert which variable is pinned, which is the point of her third example and easy to miss because it is the one that looks like a special case.' },
     { t: 'exam', x: 'Do not dodge an ambiguous answer by picking a direction. Name the definite variable, name the ambiguous one, and say what it depends on: _"Quantity definitely rises. The effect on price is ambiguous — it depends on whether the demand shift or the supply shift is larger."_ Then draw one case and label it as one possibility.' },
 
     { t: 'widget', id: 'eq-sandbox' },
