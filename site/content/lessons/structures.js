@@ -1,5 +1,5 @@
 /**
- * Unit 5 — Market structures. Modules 8, 9 and 10.
+ * Unit 6 — Market structures. Modules 8, 9 and 10.
  *
  * Source order: the student's Module 8/9/10 notes first, the legacy site's prose second
  * (it carries the output-effect/price-effect decomposition, the shutdown cases, the

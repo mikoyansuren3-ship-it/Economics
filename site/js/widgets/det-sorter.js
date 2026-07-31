@@ -29,6 +29,12 @@ const DEMAND_BINS = [
   'None — this is a movement',
 ];
 
+/**
+ * Her six, plus one. `Natural conditions` is not on her list — it is on the reading's list of
+ * four, and the reading's own examples (a drought, a good fishing season) have nowhere to go
+ * without it. The lesson tells the student to learn the union of the two lists, so the drill
+ * has to accept the union too.
+ */
 const SUPPLY_BINS = [
   'Price of resources',
   'Number of producers',
@@ -36,6 +42,7 @@ const SUPPLY_BINS = [
   'Taxes',
   'Subsidies',
   'Expectations',
+  'Natural conditions',
   'None — this is a movement',
 ];
 
@@ -81,8 +88,14 @@ const DRILL_SCENARIOS = [
     why: 'Expecting a lower price later, producers push output into the market now, so supply rises today.' },
   { side: 'supply', good: 'wheat', text: 'The market price of wheat rises.', bin: 'None — this is a movement', dir: 0,
     why: 'Own price again. You slide up the curve: quantity supplied rises, supply does not change.' },
-  { side: 'supply', good: 'steel', text: 'A drought raises energy costs at every mill.', bin: 'Price of resources', dir: -1,
+  { side: 'supply', good: 'steel', text: 'Electricity prices rise at every mill.', bin: 'Price of resources', dir: -1,
     why: 'Any production-cost factor counts. Costs up means supply left.' },
+
+  // --- supply, from the reading's own examples ---
+  { side: 'supply', good: 'wheat', text: 'The region growing most of the crop has its worst drought in 50 years.', bin: 'Natural conditions', dir: -1,
+    why: 'The reading names natural conditions as a shifter; her list of six has no entry for weather. Either way, less is supplied at every price.' },
+  { side: 'supply', good: 'salmon', text: 'Rain raises the rivers, cooler seas grow more plankton, and calm weather costs the boats fewer fishing days.', bin: 'Natural conditions', dir: +1,
+    why: 'Good conditions raise what can be caught at any price, so supply shifts right — and the equilibrium price falls as a result.' },
 ];
 
 const DIRECTIONS = [

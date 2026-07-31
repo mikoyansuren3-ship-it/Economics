@@ -1,11 +1,24 @@
 /**
- * Unit 1 · How markets work — lesson articles.
+ * Unit 2 · How markets work — lesson articles.
  *
  * Modules 2 (Demand), 3 (Supply), 4 (Equilibrium & Disequilibrium).
  *
  * Sources, in priority order: the student's own notes (01-module-02, 02-module-03,
- * 03-module-04, reference/graphing-conventions.md, reference/source-corrections.md), then
- * the legacy site's prose for the same modules, then docs/recon-pedagogy-gaps.md.
+ * 03-module-04, reference/graphing-conventions.md, reference/source-corrections.md), then the
+ * course reading (OpenStax Principles of Microeconomics, ch. 3 "Demand and Supply", 3.1-3.3),
+ * then the legacy site's prose for the same modules, then docs/recon-pedagogy-gaps.md.
+ *
+ * Module 3 is reconciled against the reading and both supply screencasts. Where the two
+ * sources disagree, the lesson says so rather than picking:
+ *   - the reading calls a supply decrease an "upward" shift and a demand increase an
+ *     "upward" shift, which is exactly why her rule is right/left only (graphing-rules)
+ *   - the reading's summary figure has four supply shifters, not her six: it adds natural
+ *     conditions, folds regulation in with taxes, and drops number of producers and
+ *     expectations (supply-shifts)
+ *   - the notes have buyers initiating the adjustment out of a shortage, the reading has
+ *     sellers; the item bank keys the notes (disequilibrium)
+ * And where it closes a gap, the gap note goes: simultaneous shifts were missing from the
+ * screencasts and the reading works the Postal Service case (both-shift).
  *
  * Pedagogy gaps built here rather than asserted:
  *   §1.1  the two-way read of a curve — why "right = increase" is forced, not a convention
@@ -32,6 +45,7 @@ export const LESSONS = {
 
     { t: 'h', x: 'Two words that are not the same' },
     { t: 'p', x: '**Demand** is the entire curve: the whole schedule of price-and-quantity pairs across a range of prices. **Quantity demanded** ($QD$) is one point on that curve, at one price.' },
+    { t: 'p', x: 'The reading\'s definition has two halves, and both are load-bearing: demand is what consumers are **willing and able** to purchase at each price. Willingness comes from tastes and preferences — no want, no purchase, and to an economist a need and a want are the same thing. Ability comes from income: someone who cannot pay has no _effective_ demand, which is why the reading says a homeless person has no effective demand for shelter. Those two halves become the first and fourth determinants in the next lesson.' },
     { t: 'p', x: 'So "demand fell" and "quantity demanded fell" are two different claims, and only one of them involves the curve moving. This distinction is the backbone of the whole course. It comes back in Module 3 for supply, in Module 4 for equilibrium, and again every time a determinant appears.' },
     { t: 'key', x: 'Demand is the whole curve. Quantity demanded is one point on it. Everything else in this unit is bookkeeping on that difference.' },
 
@@ -69,7 +83,7 @@ export const LESSONS = {
     { t: 'p', x: 'After this page you can hear any scenario, name the determinant it changes, and say whether the curve moves or you move along it — without hesitating over the cases where a price changed but not the good\'s own price.' },
 
     { t: 'h', x: 'The test that settles every question' },
-    { t: 'p', x: 'The chapter calls the confusion here the number-one mistake students make. The fix is one question asked before anything else: **whose price changed?**' },
+    { t: 'p', x: 'The chapter names this confusion — a shift of a curve mistaken for a movement along it — as a common mistake in applying the whole demand-and-supply framework, and gives it a page of its own. The fix is one question asked before anything else: **whose price changed?**' },
     { t: 'key', x: 'Own price -> movement along the curve -> say "quantity demanded". Anything else, including a related good\'s price -> shift of the whole curve -> say "demand".' },
     { t: 'p', x: 'Notice what the determinant list below leaves out: the good\'s own price. That omission is deliberate and it is the entire point of the list.' },
 
@@ -156,9 +170,13 @@ export const LESSONS = {
     { t: 'p', x: 'As price rises, quantity supplied rises. The relationship is **positive**, so the supply curve slopes **upward from left to right** — the mirror of demand.' },
     { t: 'key', x: 'Positive **and causal**. A price rise actively leads to a rise in quantity supplied; it does not merely move alongside it. She wants that causal phrasing in your written answers.' },
 
+    { t: 'p', x: 'Both sources attach the same clause to the law, and it is the easiest thing on the page to skim past: the law holds **only with every other variable that affects supply held constant**. The reading names the assumption — **ceteris paribus**, "other things being equal" — and states it strictly. A supply curve is a relationship between two variables and only two: quantity on the horizontal axis, price on the vertical, everything else pinned. The law of demand carries the identical clause.' },
+    { t: 'p', x: 'That assumption is what makes the next lesson possible rather than what limits it. When several things change at once — the price rises _and_ wages rise — you take them one at a time, holding the rest still, and combine the results at the end. Two effects, analysed separately, then added.' },
+
     { t: 'h', x: 'Supply and quantity supplied' },
     { t: 'p', x: 'Same structure as demand. **Supply** is the entire curve — the whole price-quantity relationship. **Quantity supplied** ($QS$) is one point on it at one price.' },
-    { t: 'p', x: 'Terminology: she uses **producers**, **suppliers** and **firms** interchangeably. A quiz may swap between them mid-question; they all mean the same thing.' },
+    { t: 'p', x: 'The reading\'s two definitions are worth putting side by side, because they are **not** symmetric. Demand is what a consumer is willing **and able** to purchase at each price — ability to pay is written into it, which is what makes demand _effective_ demand. Supply is only what a producer is **willing to supply** at each price; there is no matching ability clause. And from this side of the market, **price** is what the producer _receives_ for selling one unit.' },
+    { t: 'p', x: 'Terminology: she uses **producers**, **suppliers**, **firms** and **businesses** interchangeably. A quiz may swap between them mid-question; they all mean the same thing.' },
 
     { t: 'h', x: 'The chain that explains the slope' },
     { t: 'chain', x: ['price or cost changes', '$TR$ (= $P times Q$) or $TC$ changes', 'profit (= $TR$ − $TC$) changes', 'incentive to produce changes', '$QS$ or supply changes'] },
@@ -168,7 +186,15 @@ export const LESSONS = {
     { t: 'example', title: 'Gasoline: one curve, two points', x: 'At \\$1.00 a gallon suppliers offer **500 million gallons**. At \\$2.20 a gallon they offer **720 million**. The higher price makes expanding output more profitable, so quantity supplied rises. Only the own price changed, which means these are two points on **one** curve — a movement, not a shift.' },
     { t: 'p', x: 'Read that example twice. Nothing about the firms changed between the two rows: not their costs, not their number, not their technology. The only thing that moved is the price on the vertical axis, so the only thing that can have happened is a slide along $S_1$.' },
 
-    { t: 'p', x: '_Beyond the course._ The chain is a **motivation**, not a derivation. It tells you the firm wants to make more at a higher price; it does not tell you how much more, or why the incentive ever runs out rather than producing without limit. Unit 5 answers that from the cost curves: a price taker produces where $MR = MC$, so its supply curve **is** its marginal-cost curve above minimum $AVC$. Both answers are correct. The chain is the one McGlasson grades.' },
+    { t: 'h', x: 'What "supply more" actually consists of' },
+    { t: 'p', x: 'The chain says the firm wants more output. The reading says what wanting more output looks like on the ground. When the price of gasoline rises, profit-seeking firms expand exploration for oil reserves, drill for more oil, invest in more pipelines and tankers to move crude to the refineries, build new refineries, buy additional trucks to ship gasoline to stations, and open more stations or keep the ones they have open longer hours.' },
+    { t: 'p', x: 'That list is worth a second look, because it holds two different kinds of thing: getting more out of the plant you already have — longer hours — and building plant that does not exist yet. Both are "quantity supplied rose". Unit 5 is about the **short run**, where the plant you have is the plant you have, so only the first kind is available there; a new refinery is the long-run version of the same response.' },
+
+    { t: 'h', x: 'What one point on the curve means' },
+    { t: 'p', x: 'Read the curve the other way — pick a quantity, go up to the curve — and the reading tells you what you have found: the **minimum price a firm will accept** to produce that quantity. It splits that price into two parts. First, the cost of producing the unit at the margin: for a pizza, the dough, sauce, cheese and pepperoni, plus the oven, the shop rent and the wages. Second, the profit margin the firm wants, which depends on what margins are normal in that line of business. Add the two and you have the price the firm will set.' },
+    { t: 'p', x: 'Keep this. It is why a cost increase moves the curve **by the size of the cost increase** in the next lesson, and it is where producer surplus comes from in Unit 4.' },
+
+    { t: 'p', x: '_Beyond the course._ The chain is a **motivation**, not a derivation. It tells you the firm wants to make more at a higher price; it does not tell you how much more, or why the incentive ever runs out rather than producing without limit. Unit 6 answers that from the cost curves: a price taker produces where $MR = MC$, so its supply curve **is** its marginal-cost curve above minimum $AVC$. Both answers are correct. The chain is the one McGlasson grades.' },
 
     { t: 'widget', id: 'shift-move' },
   ],
@@ -190,19 +216,48 @@ export const LESSONS = {
         ['5', 'Subsidies', 'Wind-energy subsidy -> cost per unit down -> profit up', '**Right**'],
         ['6', 'Expectations about future prices', 'Gas-car makers expect a future price drop -> expect lower future revenue -> produce more **now**, while the price is still high', '**Right today**'],
       ] },
-    { t: 'example', title: 'Technology, with her numbers', x: 'Before: 100 units an hour at \\$100 of total cost is **\\$1 per unit**. New technology lets you make 200 units an hour for the same \\$100, so cost falls to **\\$0.50 per unit**. The market price has not moved, so the margin on every unit doubles. Profit per unit up -> incentive up -> supply shifts right, $S_1$ to $S_2$.' },
-    { t: 'p', x: 'Two asides she attaches to her own examples. The oil tax is **hypothetical** — oil is actually subsidised in reality, not taxed. And determinant 6 reads backwards until you run the chain: expecting a _lower_ price later is a reason to sell _more_ now, while the price is still high, so supply increases **today**.' },
-    { t: 'key', x: 'Taxes and subsidies are mirror images, and both produce **parallel shifts** — same slope, different intercept. A tax adds to cost per unit and moves $S_1$ left; a subsidy subtracts from cost per unit and moves it right.' },
+    { t: 'p', x: 'Four of the six run through **cost** — 1, 3, 4 and 5 — which is why the chain looks the same every time. The other two do not, and knowing which is which stops you inventing a step. **Number of producers** has no cost box at all: her flowchart for it is two boxes long — more producers, therefore more supplied at every price. **Expectations** goes through the _revenue_ side instead: expected price, expected revenue, expected profit.' },
 
-    { t: 'h', x: 'What the textbook adds' },
+    { t: 'h', x: 'Why a technology ever gets adopted' },
+    { t: 'p', x: 'She draws a line the word "technology" hides. **Not all invention becomes innovation.** An invention has merely been worked out; an innovation is a technology that actually gets introduced into the marketplace. What decides which inventions cross that line is the promise of profit, and that promise is a promise about **per-unit cost**. A firm does not adopt a technology, however clever, that it does not expect to pay.' },
+    { t: 'example', title: 'Technology, with her numbers', x: 'Before: 100 units an hour at \\$100 of total cost is **\\$1 per unit**. New technology lets you make 200 units an hour for the same \\$100, so cost falls to **\\$0.50 per unit**. The market price has not moved, so the margin on every unit doubles. Profit per unit up -> incentive up -> supply shifts right, $S_1$ to $S_2$.' },
+    { t: 'p', x: 'Two things she says about that example. She **assumes the technology is free**, so its own cost never enters the \\$0.50 — which is exactly the comparison a real adoption decision turns on. And the advantage is **temporary**: while rivals still make units for \\$1 and you make them for \\$0.50 you earn a higher-than-average rate of profit, and you keep earning it until other firms decide they want to be in your market. That is determinant 2 arriving later as a consequence of determinant 3 — a second event, analysed separately, not part of this shift.' },
+
+    { t: 'h', x: 'One event, one step' },
+    { t: 'p', x: 'She stops her own EV answer in the middle on purpose. GM and Ford enter, so supply increases — and the obvious next thought is that all those new vehicles will push the price down. Her reply is that this is absolutely true, and that we are not there yet. The question asked what happens to supply. Entry increases supply; the price consequence is the **next** event.' },
+    { t: 'p', x: 'The reading turns that discipline into a rule, and names the failure it prevents as a common mistake in applying the whole model: **a shift in one curve never shifts the other curve.** It causes a **movement along** the other curve. The reading walks a student through the error — a drought shifts supply left, so price rises, so supply shifts back right, so demand shifts left — and shows that only the first step is right, because a price change never shifts either curve. Its own advice: keep the timeline straight. What happens first, what happens next, what is cause and what is effect.' },
+    { t: 'key', x: 'Answer the event you were given. If your answer contains a second shift caused by the first shift\'s price change, delete it.' },
+
+    { t: 'h', x: 'Taxes and subsidies, per unit' },
+    { t: 'key', x: 'Taxes and subsidies are mirror images, and both produce **parallel shifts** — same slope, different intercept. A tax adds to cost per unit and moves $S_1$ left; a subsidy subtracts from cost per unit and moves it right.' },
+    { t: 'example', title: 'Her arithmetic, on one unit', x: 'Take a unit that costs the firm \\$1.00 to make. A per-unit **tax** of five cents makes it \\$1.05 — the cost of production plus the tax. A per-unit **subsidy** of five cents makes it \\$0.95, because the government is paying part of the bill. Same size, opposite sign, and neither one touches the slope.' },
+    { t: 'p', x: 'Her account of why a subsidy exists at all: in theory, because production is not profitable without it. If a unit costs \\$1.00 to make and the product is only worth making at \\$0.95, the five cents is what brings it into existence. **In practice** she is blunt that this is not mostly what subsidies do — the largest go to oil and to agriculture, and within agriculture to very large farms rather than to small Midwest farmers, and some agricultural subsidies pay firms for _not_ producing. Her oil **tax** example is hypothetical for the same reason: oil is subsidised in reality, not taxed.' },
+    { t: 'p', x: 'The reading is slightly broader than she is on what counts. It treats a direct payment **or a reduction in the firm\'s taxes** as a subsidy, as long as the firm does something specified in return — so a tax break is a subsidy, not only a cheque per unit. Its tax example is the roughly \\$8 billion a year collected from alcohol producers, with the general principle that **businesses treat taxes as costs**.' },
+    { t: 'p', x: 'Determinant 6 has a notational habit worth copying: she puts the word **expected** in front of every term. Expected total revenue = expected price × expected quantity; expected profit = expected total revenue − expected total cost. None of those numbers exists yet, and dropping the word invites you to treat next year\'s price as though it were the one on the axis. She adds one caveat: there is no guarantee the firm _can_ produce more today. The determinant is about the incentive, not the capacity.' },
+    { t: 'p', x: 'Determinant 6 also reads backwards until you run the chain: expecting a _lower_ price later is a reason to sell _more_ now, while the price is still high, so supply increases **today**.' },
+
+    { t: 'h', x: 'The textbook\'s list is a different list' },
+    { t: 'p', x: 'The reading has its own summary figure of what shifts supply, and it does not match hers. It groups the shifters into **four**, and the mismatch runs in both directions.' },
+    { t: 'table', head: ['The reading\'s four', 'Its increase case', 'On her six?'],
+      rows: [
+        ['Natural conditions for production', 'Favourable weather', '**No** — she has no weather item'],
+        ['Input prices', 'A fall in input prices', 'Yes, determinant 1'],
+        ['Technology', 'Improved technology', 'Yes, determinant 3'],
+        ['Product taxes and regulations', 'Lower taxes, cheaper regulation', 'Her 4 and 5, plus regulation'],
+      ] },
+    { t: 'p', x: 'So the reading **adds** natural conditions, folds regulation in with taxes, and **omits** two of hers outright: number of producers and expectations. Learn the union of the two lists. Revise only the book\'s four and you are missing two determinants she names; revise only her six and you have no answer when a drought turns up.' },
+    { t: 'exam', x: 'This settles a discrepancy the course leaves open. The Module 4 equilibrium screencast reviews the determinants and its supply list includes **government regulation**, which is not in her canonical six from this module — and the reading has regulation too, filed as a cost: rules requiring a cleaner environment or a safer workplace are money the firm has to spend. The seventh item is not a slip. Name it when a scenario calls for it.' },
+    { t: 'p', x: 'The reading also files the whole subject differently. Instead of a numbered list it organises around **cost of production and profit** — costs fall, profit rises, firms supply more at every price, the curve shifts right — which is her chain with the boxes drawn in a different order. Same content, different filing system.' },
+    { t: 'p', x: '**Neither list is closed.** Any production-cost factor qualifies, including ones that appear on nobody\'s list — advertising costs, for instance. Do not reject a valid determinant because it is not one of the six words.' },
+
+    { t: 'h', x: 'The reading\'s worked cases' },
+    { t: 'example', title: 'Steel, and the supply of cars', x: 'On the original curve $S_0$, \\$20,000 a car brings out 18 million cars and \\$22,000 brings out 20 million. That pair is a **movement along** $S_0$ — the price moved, nothing else. Now steel gets more expensive. At the same \\$20,000 the quantity supplied falls to 16.5 million, on a new curve $S_1$ to the **left**. Cheaper steel instead raises it to 19.8 million, on $S_2$ to the **right**. One price, three quantities: that is what "at every price" means.' },
+    { t: 'example', title: 'Cheese, and the price of a pizza', x: 'The reading works a cost increase from the seller\'s side. A point on the supply curve is the minimum price the shop will accept for that quantity. Cheese then rises by 75 cents a pizza. The shop wants 75 cents more for that same quantity, so the new curve passes through a point exactly 75 cents above the old one. A per-unit cost increase moves the curve **by the size of the cost increase**.' },
     { t: 'list', x: [
-      '**Natural conditions and weather** — drought damaging Chinese wheat, corn and soybean supply.',
-      '**Government policy generally** — taxes and regulations raise costs and shift supply left; subsidies lower costs and shift it right.',
-      'Its own worked cases: Green Revolution seeds lowering production costs (technology, right), and the price of steel affecting the supply of cars (inputs).',
+      '**Green Revolution seeds** — improved wheat and rice bred from the 1960s. By the early 1990s more than two-thirds of the wheat and rice grown in low-income countries used them, at twice the harvest per acre. Technology, so supply right.',
+      '**The Manchurian Plain drought, 2014** — the region grows most of China\'s wheat, corn and soybeans, and had its worst drought in 50 years. Natural conditions, so supply left.',
+      '**Good weather for salmon, 2015** — heavy rain, cooler water, calm seas, so more fishing days. Natural conditions, so supply right. The Module 4 lesson works this one through to the new equilibrium.',
     ] },
-    { t: 'p', x: 'OpenStax organises all of this around **cost of production and firm profits** rather than a numbered list — costs fall, profit rises, firms supply more at every price, curve shifts right. Same content, different filing system.' },
-    { t: 'p', x: '**The list is not closed.** Any production-cost factor qualifies, including ones that appear on nobody\'s list of six — advertising costs, for instance. Do not reject a valid determinant because it is not one of the six words.' },
-    { t: 'exam', x: 'A seventh item appears in Module 4. The equilibrium screencast\'s supply list includes **government regulation**, which is not in her canonical six from this module. Both are defensible. Know that the two lists differ so a mismatch on a quiz does not read to you as an error.' },
 
     { t: 'trap', x: '"An increase shifts the curve up" works for demand and then fails for supply. A subsidy to solar-panel makers **increases** supply, and that shift is **down and to the right** — a lower price is now acceptable for any given quantity. Judge direction on the **quantity** axis only. She hammers this twice, once for computer chips and once for oil taxes, which is a signal she tests it.' },
 
@@ -222,15 +277,19 @@ export const LESSONS = {
 
     { t: 'h', x: 'Right is an increase. Left is a decrease.' },
     { t: 'p', x: 'Judge the direction by where the curve lands on the **horizontal (quantity) axis**, never by how high it looks on the price axis. That single sentence is the rule as the course states it.' },
+    { t: 'key', x: 'The vocabulary is part of the rule. For a sloped curve there are exactly two words: **right** and **left**. Not in or out, not up or down. Say "supply decreased, a shift left", and the direction of your answer cannot be misread.' },
+    { t: 'p', x: 'Her own argument for why left has to be the decrease: keep sliding a curve left and the quantities it describes head toward zero and then past it, into a negative range we never draw, because these diagrams only ever use the north-east quadrant. Left is the direction of less. It does not matter if that feels counter-intuitive on the page — the two words are what get graded.' },
 
     { t: 'h', x: 'Why the rule is "right" and not "up"' },
     { t: 'p', x: 'This reads like an arbitrary grading preference. It is not — it is forced by what a demand curve is. Every shift can be read two ways, and both readings describe the same shift.' },
     { t: 'p', x: '**Horizontally, at a fixed price.** _How much more do they want at this same price?_ In the hats market, demand runs from a \\$18 price intercept through $P*$ = \\$10 at $Q*$ = 4,000. An increase in demand means that at the unchanged price of \\$10, buyers now want **6,000** hats instead of 4,000. Further right.' },
     { t: 'p', x: '**Vertically, at a fixed quantity.** _What is the most they would pay for this same quantity?_ The same increase means that at $Q$ = 4,000, buyers are now willing to pay up to **\\$14** instead of \\$10. Further up.' },
     { t: 'key', x: 'Demand is defined as quantity as a function of price, so the horizontal read is the one that matches the definition. And only the horizontal read survives both curves: an increase in **demand** is right _and up_, but an increase in **supply** is right _and down_. "Up = increase" gives the wrong answer for supply. "Right" is the only rule that works for both.' },
-    { t: 'p', x: 'Keep the vertical read. It is not a curiosity. Unit 3 asks you to read the demand curve **in reverse** to get willingness to pay, and to read supply in reverse for the minimum price a seller will accept — both are the vertical read. Unit 6 draws the social-cost curve **above** private supply, which is a purely vertical statement about one quantity. Learn it once here and those two are recall rather than new work.' },
+    { t: 'p', x: 'Keep the vertical read. It is not a curiosity. Unit 4 asks you to read the demand curve **in reverse** to get willingness to pay, and to read supply in reverse for the minimum price a seller will accept — both are the vertical read. Unit 7 draws the social-cost curve **above** private supply, which is a purely vertical statement about one quantity. Learn it once here and those two are recall rather than new work.' },
 
     { t: 'trap', x: 'A decreased supply curve sits visibly **higher** on the price axis than the original. A student reading the price axis calls that an increase and loses the question. Put your finger on one price, slide across to each curve, and compare the two quantities. That comparison never lies.' },
+    { t: 'p', x: 'The reading is where that trap gets set, because it uses the banned words itself and uses them inconsistently. A cost increase, it says, produces an **upward** — or leftward — shift of supply, and its figure caption has the supply curve shifting upward to a new price level. Five pages earlier in the same chapter, a rise in income produces an **upward** — or rightward — shift of demand. Same word, opposite verdicts: on supply it means a decrease, on demand an increase.' },
+    { t: 'key', x: 'Both of the reading\'s "upward"s are correct about the picture and useless as directions. Its own parenthesis is the usable half. Read the book\'s upward shifts, then write left or right.' },
 
     { t: 'h', x: 'McGlasson\'s non-negotiables' },
     { t: 'list', ordered: true, x: [
@@ -240,6 +299,12 @@ export const LESSONS = {
       '**Handwritten, longhand, on paper** for the QR assignments. A digital version is a model to copy from, not a submission.',
     ] },
     { t: 'exam', x: 'She has a name for an unexplained graph: a **"gray area."** The economics being right does not rescue it. Attach the chain in words — determinant named, cost or revenue effect, profit effect, direction of the shift, new $P*$ and $Q*$ — every time, even when the diagram looks self-evident to you.' },
+    { t: 'p', x: 'And the flowchart is a **sequence**, not a bag. Cause and effect has an order, so a list of true statements in no particular order is not the answer: technology affects per-unit cost, per-unit cost affects profit, profit is the incentive, the incentive is what moves supply. Written in that order it is an argument, and an argument is what she says the economics is — a good one, or a gray area.' },
+    { t: 'p', x: 'Price on the vertical axis is worth one deliberate look, because it is backwards. Price is the variable doing the causing, and in mathematics the causing variable goes on the horizontal. The reading flags the reversal and does not defend it beyond noting that economics is not mathematics. Both curves use the same two axes that way, which is precisely what lets demand and supply be drawn on one diagram.' },
+
+    { t: 'h', x: 'Set the graph up before you read the question' },
+    { t: 'p', x: 'Her working procedure, which she narrates every time: draw and label the whole diagram — both axes, one curve named $S_1$ — **before** looking at what is being asked. It takes a couple of seconds, and then the labelling cannot be the thing you forget under pressure. Her test for whether the labels are done: an unlabelled diagram is not a graph, it is a sketch, and she will not read it.' },
+    { t: 'p', x: 'Then read the question, and only then decide which way anything moves.' },
 
     { t: 'h', x: 'Subscript notation' },
     { t: 'table', head: ['Symbol', 'Meaning'],
@@ -250,6 +315,7 @@ export const LESSONS = {
         ['$P_1$ / $P_2$, $Q_1$ / $Q_2$', 'Original and new price and quantity'],
         ['$P*$ / $Q*$', 'Equilibrium price and quantity — sometimes written with a bar instead'],
       ] },
+    { t: 'p', x: 'The subscripts mark **where you started and where you ended up**, and nothing else. $P_1$ is your starting price wherever it sits — it can be the higher of the two on the axis, or the lower, or close to the origin. A reader looking at $P_1$ and $P_2$ learns the order of events, not which number is bigger. Same for $Q$, and same for the curves.' },
 
     { t: 'p', x: 'The QR page format is graded as well: name, course and date header; the question restated in italics; line-by-line work shown; **answers underlined**; labelled, colour-coded graphs; and the written explanation in your own plain voice.' },
 
@@ -306,14 +372,16 @@ export const LESSONS = {
         ['\\$1.00', '350', '250', 'Shortage = 100'],
         ['\\$0.80', '400', '200', 'Shortage = 200'],
       ] },
-    { t: 'key', x: 'A shortage or a surplus is a **quantity** — a number of bars, hats, gallons. It is never a dollar amount. Unit 3 contains a screencast that states a shortage in dollars; it is wrong on both the unit and the number.' },
+    { t: 'key', x: 'A shortage or a surplus is a **quantity** — a number of bars, hats, gallons. It is never a dollar amount. Unit 4 contains a screencast that states a shortage in dollars; it is wrong on both the unit and the number.' },
 
     { t: 'h', x: 'How the market corrects itself' },
     { t: 'p', x: 'Nobody coordinates the correction. Individual buyers and sellers act in their own interest and collectively push the market back — the crossing of the two curves is what Adam Smith called the **invisible hand**.' },
     { t: 'p', x: 'The two sides run on machinery you already have. On the demand side it is the **income and substitution effects** from the first lesson, running in reverse when price rises. On the supply side it is the **profit chain** from Module 3: price change -> $TR$ changes -> profit changes -> producers expand and enter, or cut back and exit.' },
 
     { t: 'example', title: 'Working off a surplus', x: 'At \\$1.60 sellers cannot move 200 bars, so they have an incentive to cut price — some revenue beats none. The price falls to about \\$1.40: some suppliers exit as $TR$ and profit fall, so $QS$ drops to 350, while consumers slide down $D_1$ and $QD$ rises to 250. The surplus halves to 100. Another cut to \\$1.20 finishes it.' },
-    { t: 'example', title: 'Working off a shortage', x: 'At \\$0.80 the shortage is 200, and this time the supply side initiates: sellers raise the price, nominally to ration what is available, really because they know buyers will pay more. At about \\$1.00, $QS$ rises to **250** and $QD$ falls to 350, so the shortage shrinks to 100. At each step higher price -> higher $TR$ -> higher profit -> existing sellers produce more and outside sellers enter. Further increases reach \\$1.20.' },
+    { t: 'example', title: 'Working off a shortage', x: 'At \\$0.80 the shortage is 200. At about \\$1.00, $QS$ rises to **250** and $QD$ falls to 350, so the shortage shrinks to 100. At each step higher price -> higher $TR$ -> higher profit -> existing sellers produce more and outside sellers enter. Further increases reach \\$1.20.' },
+    { t: 'p', x: 'The two sources tell the first move differently, and it is worth knowing that they do. The notes have **buyers** competing for the units that exist and bidding the price up. The reading has **sellers** noticing that they can get more for the fuel they already have — eager buyers are queueing at the pumps — and posting a higher price. The pressure is upward either way, and both mechanisms are running at once in any real shortage.' },
+    { t: 'exam', x: 'If a question asks which side _initiates_ the adjustment out of a shortage, answer with the notes: the demand side, buyers bidding against one another. That is the course\'s own phrasing, and the Phoenix 2005 bidding wars below are it happening.' },
     { t: 'p', x: 'The path is a staircase, not a jump. Sellers want the **maximum price they can get**, so they cut only as much as is needed — 2%, then 5%, then 10%. Both disequilibrium states are unsustainable under the theory, but neither clears in one move.' },
 
     { t: 'trap', x: 'Disequilibrium adjustment is a **movement along both curves**. It is not a shift. Curves shift only when a **determinant** changes, and in a shortage or surplus story no determinant has changed — the price is doing its job. The diagnostic: read back through the scenario and ask which item on either determinant list changed. If the answer is none, nothing shifts.' },
@@ -341,6 +409,8 @@ export const LESSONS = {
     ] },
     { t: 'p', x: '**Step 2 is the one people skip.** Before deciding a direction, decide which list the determinant is on. "The price of a related good rose" is on the demand list. "The price of an input rose" is on the supply list. Both sentences are "a price went up", and they move different curves.' },
     { t: 'key', x: 'Step 4 says _state the conclusion_, which means a sentence, not two arrows. Marks are attached to the sentence.' },
+    { t: 'p', x: 'The reading spells out what step 1 needs before you can draw anything: four standard pieces of information. The **law of demand**, which gives you the slope of $D_1$; the **law of supply**, which gives you the slope of $S_1$; and the two **determinant lists**, one per side, which are what step 2 consults. Then read $P_1$ and $Q_1$ off the crossing point.' },
+    { t: 'trap', x: 'Running the steps a second time on your own answer. A shift in one curve **never** shifts the other — it produces a movement along it — so once you have read $P_2$ and $Q_2$ you are finished. The reading takes a student through the failure in detail: a drought shifts supply left, price rises, and the student then shifts supply back right because a higher price means more supplied, and shifts demand left because a higher price means less demanded. Both of those extra moves are wrong. A price change is a movement, every time.' },
 
     { t: 'h', x: 'Reading the new equilibrium' },
     { t: 'table', head: ['Change', 'Equilibrium price', 'Equilibrium quantity'],
@@ -354,6 +424,9 @@ export const LESSONS = {
 
     { t: 'example', title: 'Demand side: coffee and a health report', x: 'News reports that caffeine has health benefits. Step 2: **demand side**, tastes and preferences. Step 3: favourable, so **increase**, $D_1$ shifts right to $D_2$ against an unchanged $S_1$. Step 4: the equilibrium moves from $E_1$ to $E_2$ — $P*$ rises and $Q*$ rises.' },
     { t: 'example', title: 'Supply side: the cost of roasting beans falls', x: 'Step 2: **supply side**, price of an input. Step 3: cost down -> profit up at every price -> **increase**, $S_1$ shifts right to $S_2$ against an unchanged $D_1$. Step 4: $P*$ falls and $Q*$ rises. Note that the same market moved in opposite price directions in these two examples — which is why step 2 has to come before step 3.' },
+    { t: 'example', title: 'The reading\'s numbers: salmon, 2015', x: 'Heavy rain raised the rivers, cooler water grew more plankton, and calm seas cost the boats fewer fishing days. Step 2: **supply side**, natural conditions. Step 3: **increase**, $S_0$ shifts right to $S_1$. Step 4: the equilibrium price falls from **\\$3.25 to \\$2.50** a pound and the equilibrium quantity rises from **250,000 to 550,000** salmon.' },
+    { t: 'p', x: 'The reading attaches one observation to that answer which is the whole movement-versus-shift distinction in a single line: the equilibrium **quantity demanded rose** — from 250,000 to 550,000 — even though the demand curve never moved. Buyers slid down $D_0$ to the lower price. Demand did not increase; quantity demanded did.' },
+    { t: 'example', title: 'The reading\'s other case: print news', x: 'The share of Americans getting their news from digital sources rose from 24% to 39% between 2004 and 2012, while print fell from 55% of Americans in 1991 to 29% in 2012. Step 2: **demand side**, tastes and preferences, for the print product. Step 3: unfavourable, so **decrease**, $D_0$ shifts left to $D_1$. Step 4: $P*$ and $Q*$ both fall. This one is worked without numbers on the axes, which is allowed as long as the labels and the direction are there.' },
     { t: 'table', head: ['Scenario', 'Determinant', 'Result'],
       rows: [
         ['Bicycles, consumer income rises', 'Income (normal good)', '$D$ right -> $P*$ up, $Q*$ up'],
@@ -378,7 +451,10 @@ export const LESSONS = {
 
     { t: 'h', x: 'The case the course gives you' },
     { t: 'p', x: 'When demand and supply both shift in the **same direction**, the change in **quantity is definite** and the change in **price is ambiguous**, because the two shifts push price in opposite directions and the outcome depends on which shift is larger. Draw the equal-shift case as _one possible_ outcome, and say in the prose that the price result is not guaranteed.' },
-    { t: 'p', x: '_A gap in the source._ McGlasson\'s screencast specifically on simultaneous changes was never received, and neither were this module\'s graphing practice sets. The rule above is what the assigned work actually delivered. The rest of this page derives the other three cases so a question that inverts the pattern does not catch you.' },
+    { t: 'p', x: 'McGlasson\'s screencast specifically on simultaneous changes was never received, and neither were this module\'s graphing practice sets — but the reading covers the case, and it agrees. Its rule: when both curves shift, you can usually determine the effect on **price or on quantity, but not on both**. Which one you get is what the rest of this page works out.' },
+    { t: 'p', x: 'The reading\'s method is worth copying because it is the four-step process run **twice**, not a new technique. Two disturbances, two separate diagrams, each analysed on its own; then lay one over the other and combine.' },
+    { t: 'example', title: 'The reading\'s case: the Postal Service', x: 'Two things happen at once. Postal workers\' compensation rises most years with the cost of living — a **production cost**, so supply shifts left, which on its own lowers $Q*$ and raises $P*$. And people move to email, text and social media — **tastes**, so demand shifts left, which on its own lowers $Q*$ and lowers $P*$. Both shifts are to the left, so $Q*$ **definitely falls**. On price they pull against each other, so without the magnitudes the price effect is **unclear**. The reading says so in as many words, and does not pick a direction.' },
+    { t: 'p', x: 'That is the same-direction case, so it confirms the rule above rather than extending it. The rest of this page derives the other three so a question that inverts the pattern does not catch you.' },
 
     { t: 'h', x: 'Deriving the other three' },
     { t: 'p', x: 'You already have the two facts you need, from the four-step lesson. An **increase in demand** raises $P*$ **and** raises $Q*$. An **increase in supply** lowers $P*$ **but** raises $Q*$. Decreases reverse each.' },

@@ -1,5 +1,5 @@
 /**
- * Unit 6 — When markets fail (Module 11).
+ * Unit 7 — When markets fail (Module 11).
  *
  * Source order: the Module 11 course reading first, the student's notes second, the pedagogy
  * report third. The reading confirms disclosure theory, the regulation weakness and the two

@@ -1,7 +1,7 @@
 # Principles of Microeconomics
 
 An interactive course rebuilt from a semester of notes — lesson articles, manipulable
-diagrams, and 424 exercises with hint ladders and worked solutions.
+diagrams, and 450 exercises with hint ladders and worked solutions.
 
 ```bash
 npm run dev            # serve at http://localhost:4173
