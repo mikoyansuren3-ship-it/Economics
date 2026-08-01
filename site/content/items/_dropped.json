@@ -1,0 +1,12 @@
+[
+  {
+    "id": "Q114",
+    "prompt": "The course reading adds a fifth factor beyond the standard four:",
+    "reason": "The notes enumerate exactly four determinants of elasticity and go out of their way to name what is NOT on the list. There is no fifth. The keyed option also asserts that \"a sole supplier faces inelastic demand\", which is false — a profit-maximising monopolist always operates on the elastic portion of demand, because MR = P(1 - 1/|E|) must be >= 0."
+  },
+  {
+    "id": "Q257",
+    "prompt": "Which real-world case from Module 8 is an example of price discrimination?",
+    "reason": "Keys the Fulton Fish Market finding as price discrimination, while another item keys the same fact as a failure of perfect information. The notes describe it only as imperfect information. Two items cannot key one fact to two different concepts."
+  }
+]

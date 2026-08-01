@@ -1,0 +1,3123 @@
+{
+ "v": 2,
+ "unit": "costs",
+ "items": [
+  {
+   "id": "m7.run.q156",
+   "v": 2,
+   "skill": "m7.run",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "The distinction between short run and long run is about:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A fixed block of time, since the short run runs under a year",
+      "feedback": "There is no calendar rule. A firm that leases everything reaches its long run in weeks; a utility building a plant is short-run for years."
+     },
+     {
+      "id": "o2",
+      "text": "How long it takes the firm to vary every one of its inputs",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Whether the firm is currently making a profit or a loss",
+      "feedback": "Profit never enters the definition. A firm losing money is still in its short run until its fixed inputs can be changed."
+     },
+     {
+      "id": "o4",
+      "text": "The size of the firm, since big firms plan further ahead",
+      "feedback": "Size is not the test. A large firm that rents all its equipment reaches its long run faster than a small firm that owns its building."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The short run is the horizon in which at least one input is still fixed, and its length is set by the firm, not the calendar.",
+    "steps": [
+     {
+      "t": "Ask what the firm can change, not how much time has passed."
+     },
+     {
+      "t": "Short run: at least one input is fixed. The firm can work the plant it has harder; it cannot change the plant."
+     },
+     {
+      "t": "Long run: every input, plant and equipment included, can be varied."
+     },
+     {
+      "t": "So the calendar length differs firm by firm. A consultant renting a laptop is in the long run within a month; a utility building a power station is short-run for years."
+     },
+     {
+      "t": "This is also what makes a fixed cost fixed: it is the price of the input that cannot be varied yet."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The answer is about what the firm is free to change, not about how much time has passed.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Short run: at least one input is fixed. Long run: every input can be varied.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Test each option by asking whether two firms in the same calendar month could differ on it. The right definition survives that test; a length of time, a profit level and a headcount do not.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q156"
+   }
+  },
+  {
+   "id": "m7.run.q157",
+   "v": 2,
+   "skill": "m7.run",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "In the short run a firm can:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Build a new plant, since capital is the fastest input to add",
+      "feedback": "Plant capacity is the standard fixed input. Being able to build a new plant is what defines the long run."
+     },
+     {
+      "id": "o2",
+      "text": "Hire more workers, but not add the plant capacity it lacks",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Change nothing at all, because every input is locked in place",
+      "feedback": "At least one input is always variable. The firm can add a shift or buy more flour today. What it cannot change is the plant."
+     },
+     {
+      "id": "o4",
+      "text": "Vary every input freely, the way it can over a long horizon",
+      "feedback": "That is the long run. In the short run at least one input, usually plant and equipment, is stuck."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "In the short run the firm adjusts its flexible inputs against a plant it is stuck with.",
+    "steps": [
+     {
+      "t": "Sort the inputs into what the firm can change this week and what it cannot."
+     },
+     {
+      "t": "Labor, hours and materials adjust almost immediately."
+     },
+     {
+      "t": "Plant, heavy equipment and a signed lease do not. That is what makes the horizon short-run."
+     },
+     {
+      "t": "So the firm varies labor against a fixed plant. It is neither frozen nor free."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Something can be changed and something cannot. Look for the option that says both.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Short run means at least one input is fixed and at least one is variable.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Strike the two extremes first, nothing changes and everything changes. Then ask which of the remaining inputs is the slow one to acquire.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q157"
+   }
+  },
+  {
+   "id": "m7.fv.q158",
+   "v": 2,
+   "skill": "m7.fv",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Fixed costs are best described as costs that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Change with output, so they rise as the firm produces more",
+      "feedback": "That is the definition of a variable cost. Fixed cost is the bill that stays the same when output moves."
+     },
+     {
+      "id": "o2",
+      "text": "Do not change with output and cannot be avoided in the short run",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Are zero until production starts, then appear all at once",
+      "feedback": "At q = 0 total cost equals fixed cost. The rent is owed on a day the machines never run."
+     },
+     {
+      "id": "o4",
+      "text": "Apply only in the long run, when every input can be varied",
+      "feedback": "It is the reverse. In the long run every input is variable, so nothing is fixed; fixed costs are a short-run idea."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Fixed cost does not vary with output and is owed in the short run whatever the firm makes.",
+    "steps": [
+     {
+      "t": "Apply the only test that classifies a cost: does the amount paid change when output changes?"
+     },
+     {
+      "t": "If output doubles and the bill is identical, the cost is fixed."
+     },
+     {
+      "t": "The reading’s examples: rent locked in by a lease, machinery and equipment, R&D, brand advertising."
+     },
+     {
+      "t": "A manager’s salary is fixed too, even though it is paid to a person. The output test decides, not the category of spending."
+     },
+     {
+      "t": "At q = 0, TC = FC. The bill does not disappear when the line stops."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "One question sorts every cost: what happens to it when output changes?",
+     "reveals": "orient"
+    },
+    {
+     "t": "A fixed cost is unchanged by the level of output and is committed for the length of the short run.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options describe a bill that moves or vanishes. Rule those out, then ask which of the rest is still true at q = 0 as well as at q = 1,000.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q158"
+   }
+  },
+  {
+   "id": "m7.fv.q159",
+   "v": 2,
+   "skill": "m7.fv",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Variable costs:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Change with the level of output, like the cheese on each pizza",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Stay the same no matter how much output the firm produces",
+      "feedback": "That describes fixed cost. A variable cost is defined by moving with output."
+     },
+     {
+      "id": "o3",
+      "text": "Arise only in the long run, once plant size can be changed",
+      "feedback": "Variable costs are the short-run costs a firm can actually control; wages and materials are paid week to week."
+     },
+     {
+      "id": "o4",
+      "text": "Equal total cost, because fixed cost is sunk and left out",
+      "feedback": "TC = FC + VC. Variable cost equals total cost only at the point where fixed cost is zero, which is not the short run."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Variable cost is the part of cost that moves with output: wages, materials, power.",
+    "steps": [
+     {
+      "t": "Run the output test again: does the bill move when quantity moves?"
+     },
+     {
+      "t": "If it does, the cost is variable. Wages and raw materials are the standard cases."
+     },
+     {
+      "t": "For the pizza shop these are cheese, dough, sauce and toppings, plus the hours worked."
+     },
+     {
+      "t": "Variable cost is not the whole of cost. TC = FC + VC, and the fixed part is still there."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Ask which bills a manager could cut this afternoon by making fewer units.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Variable cost changes with output; fixed cost does not.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Wages, raw materials and electricity move with production. The oven and the lease do not. Pick the option that draws that line and nothing more.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q159"
+   },
+   "example": "pizza-shop"
+  },
+  {
+   "id": "m7.fv.q160",
+   "v": 2,
+   "skill": "m7.fv",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "The pizza shop’s oven is an example of:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Variable cost — the oven costs more as more pizzas are baked",
+      "feedback": "The electricity to run the oven is variable; the oven itself is not. You buy one oven and its price does not change with the night’s orders."
+     },
+     {
+      "id": "o2",
+      "text": "Marginal cost — it is what the next pizza adds to total cost",
+      "feedback": "Marginal cost is a change in total cost per extra unit. The oven is a lump of capital, not a per-unit change."
+     },
+     {
+      "id": "o3",
+      "text": "Fixed cost — one oven is paid for whether you make 1 or 1,000",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Average cost — the oven’s price spread over the pizzas made",
+      "feedback": "Spreading the oven’s cost across output gives average fixed cost. The oven itself is the fixed cost being spread."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "You own one oven no matter how many pizzas you sell, so the oven is a fixed cost.",
+    "steps": [
+     {
+      "t": "Classify by the output test, not by what the money bought."
+     },
+     {
+      "t": "The oven costs the same on a slow night and a busy one, so it is fixed."
+     },
+     {
+      "t": "What runs through the oven — dough, cheese, the electricity — does move with output, so those are variable."
+     },
+     {
+      "t": "Watch the neighboring trap: a manager’s salary is also fixed, even though it is paid to a person."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Two of these options name a category of cost; two name a per-unit calculation. Decide which kind of answer the question wants first.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A cost is fixed if it does not change with output, variable if it does.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask what the oven costs on a night with 1 pizza and on a night with 1,000. Same number both nights, which settles the category.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q160"
+   },
+   "example": "pizza-shop"
+  },
+  {
+   "id": "m7.fv.q161",
+   "v": 2,
+   "skill": "m7.fv",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Total cost equals:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Fixed cost plus variable cost, the only two kinds there are",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Fixed cost minus variable cost, netting the two against each other",
+      "feedback": "Costs add, they do not cancel. Subtracting would make total cost fall as the firm produced more."
+     },
+     {
+      "id": "o3",
+      "text": "Average cost times price, scaling the per-unit figure by price",
+      "feedback": "Price belongs to revenue, not cost. The scaling that works is ATC × Q, since ATC is TC ÷ Q."
+     },
+     {
+      "id": "o4",
+      "text": "Marginal cost times price, pricing out the last unit produced",
+      "feedback": "MC × P mixes a cost with a price and gives a number with no meaning. MC is the change in TC for one more unit."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TC = FC + VC, because fixed and variable are the only two kinds of cost.",
+    "steps": [
+     {
+      "t": "Every cost is either fixed or variable; nothing is both and nothing is neither."
+     },
+     {
+      "t": "So the total is the sum of the two: TC = FC + VC."
+     },
+     {
+      "t": "Check at q = 0: VC = 0, so TC = FC. The firm still owes the rent."
+     },
+     {
+      "t": "Divide the identity by Q and you get the average version: ATC = AFC + AVC."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "There are exactly two kinds of cost in this module. The identity adds them together.",
+     "reveals": "orient"
+    },
+    {
+     "t": "TC = FC + VC.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Check your pick at q = 0, where variable cost is zero. Total cost there has to equal fixed cost, and only one option delivers that.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q161"
+   }
+  },
+  {
+   "id": "m7.fv.q162",
+   "v": 2,
+   "skill": "m7.fv",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which business would you expect to have very low fixed costs?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Semiconductor fabrication, where a clean room costs billions",
+      "feedback": "A fab is the extreme opposite case. The plant is paid for whether or not a single wafer ships, which is fixed cost at its largest."
+     },
+     {
+      "id": "o2",
+      "text": "Renting trucks by the day, a mover pays only on days it works",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Airlines, which own their fleets and hold gate leases all year",
+      "feedback": "An owned aircraft costs the same parked as flying, and the gate lease runs whether or not the flight sells. Both are fixed."
+     },
+     {
+      "id": "o4",
+      "text": "Steel mills, whose furnaces stand ready whether orders come or not",
+      "feedback": "The furnace and the plant are committed capital. The ore and the labor are variable, but the mill itself is not."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Renting by the day converts what would be fixed cost into variable cost, so nothing is owed on an idle day.",
+    "steps": [
+     {
+      "t": "Fixed cost is what you owe at zero output, so test each business at zero output."
+     },
+     {
+      "t": "A fab, an airline and a steel mill all owe for plant, aircraft and furnaces on a day with no orders."
+     },
+     {
+      "t": "The mover who rents trucks by the day owes nothing on a day with no jobs."
+     },
+     {
+      "t": "Same truck, same money per working day, different category: renting rather than owning moves the expense from fixed to variable."
+     },
+     {
+      "t": "That is why low-fixed-cost firms can ride out a slow quarter, while a fab keeps paying whatever it ships."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "You are looking for the firm whose bills mostly stop when the work stops.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A cost is fixed if it is owed at zero output. Fixed cost is low when little is committed in advance.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Run that test on each option: what does a fab, an airline, a steel mill and a mover each owe in a week with no customers?",
+     "reveals": "setup"
+    },
+    {
+     "t": "Three of these firms own or lease their capital for a year at a time. One acquires its capital by the day, which converts the same expense into a different category.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q162"
+   }
+  },
+  {
+   "id": "m7.fv.q163",
+   "v": 2,
+   "skill": "m7.fv",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The barbershop has fixed cost of $160 per day, and each barber costs $80 per day. Total cost with two barbers is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$160",
+      "feedback": "That is the fixed cost alone. The two barbers have to be paid on top of it."
+     },
+     {
+      "id": "o2",
+      "text": "$240",
+      "feedback": "You counted one barber. Variable cost here is barbers × $80, and there are two of them."
+     },
+     {
+      "id": "o3",
+      "text": "$320",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$480",
+      "feedback": "You doubled the whole daily bill. Only the wage bill scales with the number of barbers; the $160 is paid once no matter how many chairs are staffed."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TC = $160 fixed + 2 × $80 of wages = $320 for the day.",
+    "steps": [
+     {
+      "t": "Identify the fixed part: $160 per day for space and equipment, owed whatever staffing you choose."
+     },
+     {
+      "t": "Identify the variable part: labor is the only one, at $80 per barber per day."
+     },
+     {
+      "t": "With two barbers, VC = 2 × $80 = $160."
+     },
+     {
+      "t": "TC = FC + VC = $160 + $160 = $320."
+     },
+     {
+      "t": "Two barbers produce 40 haircuts in this example, so ATC = $320 ÷ 40 = $8. That figure in the reading is correct; the reading’s five-barber figure is not."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Split the day’s bill into the part that depends on how many barbers work and the part that does not.",
+     "reveals": "orient"
+    },
+    {
+     "t": "TC = FC + VC, and here VC = number of barbers × the daily wage.",
+     "reveals": "rule"
+    },
+    {
+     "t": "TC = $160 + 2 × $80.",
+     "reveals": "setup"
+    },
+    {
+     "t": "The wage bill is 2 × $80 = $160, and the shop owes its $160 of fixed cost on top of that.",
+     "reveals": "arith"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q163"
+   },
+   "example": "barbershop"
+  },
+  {
+   "id": "m7.avg.q164",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Average total cost is calculated as:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Total cost divided by Q, the cost per unit of what was made",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Q times total cost, scaling the total by the units produced",
+      "feedback": "Multiplying makes the number grow with output, which is backwards. Multiplication is the box method run the other way: TC = ATC × Q."
+     },
+     {
+      "id": "o3",
+      "text": "Total cost minus Q, netting quantity out of the cost figure",
+      "feedback": "You cannot subtract units from dollars. An average is always a division."
+     },
+     {
+      "id": "o4",
+      "text": "The change in total cost divided by the change in quantity",
+      "feedback": "That is marginal cost, the cost of the next unit. Average total cost spreads the whole bill over every unit made."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "ATC = TC ÷ Q, the cost per unit of output.",
+    "steps": [
+     {
+      "t": "An average spreads a total across the number of items, so the operation is division."
+     },
+     {
+      "t": "ATC = TC ÷ Q."
+     },
+     {
+      "t": "The same division applied to each piece of TC gives AFC = FC ÷ Q and AVC = VC ÷ Q."
+     },
+     {
+      "t": "Do not confuse it with MC = ΔTC ÷ ΔQ, which divides changes rather than totals. That difference is what makes MC cut ATC at its minimum."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The word average tells you the operation before you look at any option.",
+     "reveals": "orient"
+    },
+    {
+     "t": "ATC = TC ÷ Q. Compare it with MC = ΔTC ÷ ΔQ, which divides changes, not totals.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options are not divisions at all. Of the two that are, one divides totals and one divides changes; the question asks for the per-unit cost of everything produced.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q164"
+   }
+  },
+  {
+   "id": "m7.avg.q165",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Average variable cost equals:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "FC divided by Q, the fixed cost carried by each unit",
+      "feedback": "That is average fixed cost. AVC uses the variable part of cost, the part that moves with output."
+     },
+     {
+      "id": "o2",
+      "text": "Q divided by VC, output per dollar of variable cost",
+      "feedback": "You inverted the ratio. That would be units per dollar; an average cost is dollars per unit."
+     },
+     {
+      "id": "o3",
+      "text": "VC divided by Q, the variable cost carried by each unit",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "TC divided by Q, the cost per unit of everything produced",
+      "feedback": "That is average total cost. It includes fixed cost, so it always sits above AVC."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "AVC = VC ÷ Q, the variable cost per unit of output.",
+    "steps": [
+     {
+      "t": "Averages divide a total by Q; the only question is which total."
+     },
+     {
+      "t": "Variable cost is the total that moves with output, so AVC = VC ÷ Q."
+     },
+     {
+      "t": "The family: AFC = FC ÷ Q, AVC = VC ÷ Q, ATC = TC ÷ Q."
+     },
+     {
+      "t": "Since TC = FC + VC, dividing everything by Q gives AFC + AVC = ATC. That identity is the fastest check on any of the three."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Only one of the three cost totals belongs in the numerator. The word variable names it.",
+     "reveals": "orient"
+    },
+    {
+     "t": "AVC = VC ÷ Q. Every average cost is that same total divided by the same Q.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options use the wrong total, one flips the ratio upside down. Keep dollars on top and units underneath.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q165"
+   }
+  },
+  {
+   "id": "m7.avg.q166",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "The identity linking the three averages is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The fixed part nets back out, so ATC = AVC − AFC",
+      "feedback": "Subtracting would put ATC below AVC. Fixed cost is a cost the firm bears, so it has to add to the per-unit total."
+     },
+     {
+      "id": "o2",
+      "text": "Total cost is variable plus fixed, so ATC = AVC + AFC",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The two components multiply, so ATC = AVC × AFC",
+      "feedback": "Multiplying dollars per unit by dollars per unit gives squared dollars. Averages of the parts add to the average of the whole."
+     },
+     {
+      "id": "o4",
+      "text": "Fixed cost is the biggest of the three, so AFC = ATC + AVC",
+      "feedback": "This makes AFC larger than ATC, which is impossible: fixed cost is only one piece of total cost. Rearranged correctly it reads AFC = ATC − AVC."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "ATC = AVC + AFC, which is TC = FC + VC divided through by Q.",
+    "steps": [
+     {
+      "t": "Start from the totals: TC = FC + VC."
+     },
+     {
+      "t": "Divide every term by the same Q: TC ÷ Q = FC ÷ Q + VC ÷ Q."
+     },
+     {
+      "t": "Rename each term: ATC = AFC + AVC."
+     },
+     {
+      "t": "Rearranged, AFC = ATC − AVC. That is the version you use to read AFC off a graph as the gap between the two curves."
+     },
+     {
+      "t": "Because AFC is positive at every output, ATC always sits above AVC, and the gap closes as output grows."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The identity for the three averages comes straight from the identity for the three totals.",
+     "reveals": "orient"
+    },
+    {
+     "t": "TC = FC + VC. Divide every term by Q.",
+     "reveals": "rule"
+    },
+    {
+     "t": "TC ÷ Q = FC ÷ Q + VC ÷ Q, and each of those three terms has a name. Match the names to the terms.",
+     "reveals": "setup"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q166"
+   }
+  },
+  {
+   "id": "m7.avg.q167",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Pizza Shack has TFC of $1,600 and TVC of $2,400 producing 800 pizzas. ATC is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$2",
+      "feedback": "That is AFC: $1,600 ÷ 800. You used only the fixed part of cost."
+     },
+     {
+      "id": "o2",
+      "text": "$3",
+      "feedback": "That is AVC: $2,400 ÷ 800. Average total cost needs both pieces of cost in the numerator."
+     },
+     {
+      "id": "o3",
+      "text": "$5",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$8",
+      "feedback": "This is the barbershop’s ATC at 40 haircuts, a different firm with different parameters. Module 7 runs four separate cost examples and their numbers never transfer."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TC = $1,600 + $2,400 = $4,000, so ATC = $4,000 ÷ 800 = $5 per pizza.",
+    "steps": [
+     {
+      "t": "Add the two totals first: TC = TFC + TVC = $1,600 + $2,400 = $4,000."
+     },
+     {
+      "t": "Divide by output: ATC = $4,000 ÷ 800 = $5."
+     },
+     {
+      "t": "Check with the identity: AFC = $1,600 ÷ 800 = $2, AVC = $2,400 ÷ 800 = $3, and $2 + $3 = $5."
+     },
+     {
+      "t": "Keep this firm separate from the others in the module. Pizza Shack’s fixed cost is $1,600; the pizza shop’s is $20 and Clifford’s is $10."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Average total cost needs a total. Check whether you have one yet, or only two pieces of one.",
+     "reveals": "orient"
+    },
+    {
+     "t": "ATC = TC ÷ Q, and TC = TFC + TVC.",
+     "reveals": "rule"
+    },
+    {
+     "t": "ATC = ($1,600 + $2,400) ÷ 800.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Total cost is $4,000, and you are dividing it across 800 pizzas.",
+     "reveals": "arith"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q167"
+   },
+   "example": "pizza-shack"
+  },
+  {
+   "id": "m7.avg.q168",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "For the same Pizza Shack figures — TFC $1,600, TVC $2,400, 800 pizzas — AVC is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$3",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "$2",
+      "feedback": "That is AFC, $1,600 ÷ 800. You divided the fixed total instead of the variable one."
+     },
+     {
+      "id": "o3",
+      "text": "$5",
+      "feedback": "That is ATC, the whole $4,000 spread over 800 pizzas. AVC leaves the fixed $1,600 out."
+     },
+     {
+      "id": "o4",
+      "text": "$8",
+      "feedback": "This number belongs to the barbershop example, not to Pizza Shack. Each Module 7 example carries its own parameters."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "AVC = $2,400 ÷ 800 = $3 per pizza.",
+    "steps": [
+     {
+      "t": "Pick the right numerator: variable cost is $2,400."
+     },
+     {
+      "t": "AVC = $2,400 ÷ 800 = $3."
+     },
+     {
+      "t": "The fixed $1,600 plays no part here. It shows up in AFC and in ATC, not in AVC."
+     },
+     {
+      "t": "Sanity check against the identity: AVC $3 + AFC $2 = ATC $5."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Only one of the two dollar totals in the prompt belongs in this calculation.",
+     "reveals": "orient"
+    },
+    {
+     "t": "AVC = TVC ÷ Q.",
+     "reveals": "rule"
+    },
+    {
+     "t": "AVC = $2,400 ÷ 800.",
+     "reveals": "setup"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q168"
+   },
+   "example": "pizza-shack"
+  },
+  {
+   "id": "m7.avg.q169",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "For the same Pizza Shack figures — TFC $1,600, TVC $2,400, 800 pizzas — AFC is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$8",
+      "feedback": "That figure comes from a different Module 7 example. Divide this firm’s own fixed cost by this firm’s own output."
+     },
+     {
+      "id": "o2",
+      "text": "$5",
+      "feedback": "That is ATC, both totals over 800. AFC uses the fixed total alone."
+     },
+     {
+      "id": "o3",
+      "text": "$2",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$3",
+      "feedback": "That is AVC, $2,400 ÷ 800. You divided the variable total instead of the fixed one."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "AFC = $1,600 ÷ 800 = $2 per pizza, and $2 + $3 = the $5 ATC.",
+    "steps": [
+     {
+      "t": "AFC = TFC ÷ Q = $1,600 ÷ 800 = $2."
+     },
+     {
+      "t": "Check the identity: AFC $2 + AVC $3 = ATC $5. All three agree."
+     },
+     {
+      "t": "That check is worth running every time. If the three do not add up, one of the divisions used the wrong numerator."
+     },
+     {
+      "t": "Note what happens if Pizza Shack sells 1,600 pizzas instead: AFC halves to $1, while AVC stays near $3. Only the fixed piece thins out."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "This is the third division on the same two totals. Choose the fixed one.",
+     "reveals": "orient"
+    },
+    {
+     "t": "AFC = TFC ÷ Q.",
+     "reveals": "rule"
+    },
+    {
+     "t": "AFC = $1,600 ÷ 800.",
+     "reveals": "setup"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q169"
+   },
+   "example": "pizza-shack"
+  },
+  {
+   "id": "m7.avg.q170",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Average fixed cost as output rises:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Rises steadily, since the fixed bill grows with the operation",
+      "feedback": "The fixed bill does not grow at all; that is what makes it fixed. Only the number of units it is divided among changes."
+     },
+     {
+      "id": "o2",
+      "text": "Stays constant, since the fixed cost itself never changes",
+      "feedback": "Total fixed cost stays constant. Average fixed cost is that constant divided by a rising Q, so it must fall."
+     },
+     {
+      "id": "o3",
+      "text": "Falls at first, then rises the way the other averages do",
+      "feedback": "ATC and AVC turn back up because variable cost per unit eventually rises. Nothing pushes AFC back up: the numerator is frozen."
+     },
+     {
+      "id": "o4",
+      "text": "Falls toward zero, since a set amount is split among more units",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "AFC = FC ÷ Q with FC frozen, so it falls toward zero and never turns back up.",
+    "steps": [
+     {
+      "t": "AFC = FC ÷ Q. The numerator is a constant; only the denominator moves."
+     },
+     {
+      "t": "Dividing a set amount by larger and larger quantities gives smaller and smaller results."
+     },
+     {
+      "t": "It approaches zero without ever reaching it. That is what makes AFC an asymptote to the horizontal axis."
+     },
+     {
+      "t": "This is why ATC is so high at low output and why the gap between ATC and AVC narrows as output grows."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Write the formula and ask which part of it changes as Q grows.",
+     "reveals": "orient"
+    },
+    {
+     "t": "AFC = FC ÷ Q, with FC constant.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Try the numbers: a fixed cost of $1,600 over 800 units, then over 1,600, then over 16,000. Follow the direction and ask whether anything can ever turn it around.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q170"
+   }
+  },
+  {
+   "id": "m7.avg.q171",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "AVC always lies below ATC because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "AVC leaves out labor, the firm’s single largest expense",
+      "feedback": "Labor is a variable cost, so it is inside AVC. What AVC leaves out is the fixed cost."
+     },
+     {
+      "id": "o2",
+      "text": "ATC = AVC + AFC and AFC is positive, so ATC sits higher",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "AVC is measured per unit while ATC is measured per dollar",
+      "feedback": "Both are dollars per unit. They are measured the same way; they differ in which costs go into the numerator."
+     },
+     {
+      "id": "o4",
+      "text": "ATC is a long-run idea, and long-run costs are always higher",
+      "feedback": "Both curves are short-run. And long-run costs are typically lower, since every input can be adjusted to fit the output."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "ATC = AVC + AFC and AFC is always positive, so ATC sits above AVC and the gap narrows as AFC shrinks.",
+    "steps": [
+     {
+      "t": "Start from ATC = AVC + AFC."
+     },
+     {
+      "t": "AFC = FC ÷ Q is positive at every positive output, so ATC exceeds AVC everywhere."
+     },
+     {
+      "t": "The size of the gap is exactly AFC."
+     },
+     {
+      "t": "As Q rises, AFC shrinks toward zero, so the two curves converge without ever touching."
+     },
+     {
+      "t": "On a graph this is how you read AFC: the vertical distance between the two curves at that quantity."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The reason is arithmetic, not a difference in what the two curves measure.",
+     "reveals": "orient"
+    },
+    {
+     "t": "ATC = AVC + AFC.",
+     "reveals": "rule"
+    },
+    {
+     "t": "AFC = FC ÷ Q is positive at every output, however large Q gets. Ask what that forces about the two curves, and what it implies about the gap as Q grows.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q171"
+   }
+  },
+  {
+   "id": "m7.avg.q172",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "The vertical distance between the ATC and AVC curves equals:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Marginal cost, the cost added by the last unit produced",
+      "feedback": "MC is its own curve, and it cuts through both averages at their minimums. The distance between two average curves is another average."
+     },
+     {
+      "id": "o2",
+      "text": "Average fixed cost, the part of ATC that AVC leaves out",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Total fixed cost, the whole fixed bill at that output",
+      "feedback": "The axis is dollars per unit, so anything read as a vertical distance is per unit. Multiply that gap by Q to get total fixed cost."
+     },
+     {
+      "id": "o4",
+      "text": "Profit per unit, the gap between price and cost per unit",
+      "feedback": "Profit per unit is P − ATC and needs a price. There is no price on a cost diagram."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "ATC − AVC = AFC, so the gap between the two curves is average fixed cost.",
+    "steps": [
+     {
+      "t": "The gap between two curves is the difference of the two values at that quantity."
+     },
+     {
+      "t": "ATC − AVC = AFC, straight from the identity."
+     },
+     {
+      "t": "The vertical axis is dollars per unit, so the gap is a per-unit figure, not a total."
+     },
+     {
+      "t": "To recover total fixed cost, multiply that gap by the quantity: FC = AFC × Q."
+     },
+     {
+      "t": "The gap narrows as output rises, because AFC is heading toward zero."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "A vertical distance between two curves is the difference between the two quantities they plot.",
+     "reveals": "orient"
+    },
+    {
+     "t": "ATC = AVC + AFC, so ATC − AVC = AFC.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Check the units. The vertical axis is dollars per unit, so the answer must be a per-unit figure, which eliminates any total.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q172"
+   }
+  },
+  {
+   "id": "m7.avg.q173",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Why does ATC start high at low levels of output?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Fixed cost is spread over a tiny quantity, so cost per unit is huge",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Wages are at their highest early on, before workers speed up",
+      "feedback": "Wage rates do not fall as output grows; the firm pays the same rate all along. What changes is how many units the fixed cost is divided among."
+     },
+     {
+      "id": "o3",
+      "text": "Marginal cost is at its highest at the very first unit produced",
+      "feedback": "MC falls before it rises, so it is not at its highest at the first unit. And the height of ATC at low output is driven by AFC, not by MC."
+     },
+     {
+      "id": "o4",
+      "text": "Firms are disorganized at first and waste inputs on early units",
+      "feedback": "Even a perfectly run firm sees ATC blow up at q = 1, because the entire fixed cost lands on that one unit. This is arithmetic, not sloppiness."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "At low output the whole fixed cost lands on very few units, so AFC and therefore ATC start enormous.",
+    "steps": [
+     {
+      "t": "Split ATC into its two pieces: AFC = FC ÷ Q and AVC = VC ÷ Q."
+     },
+     {
+      "t": "At q = 1 the denominator is 1, so the entire fixed cost is charged to a single unit."
+     },
+     {
+      "t": "In Clifford’s table (FC = $10) that gives AFC = $10 at q = 1, against AFC = $2 at q = 5."
+     },
+     {
+      "t": "AVC changes far less over that range, so the collapse in AFC is what pulls ATC down."
+     },
+     {
+      "t": "ATC keeps falling until rising AVC outweighs the shrinking AFC. That crossover is the bottom of the U."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "ATC has two components. Ask which of them is doing something extreme at q = 1.",
+     "reveals": "orient"
+    },
+    {
+     "t": "ATC = AFC + AVC, where AFC = FC ÷ Q.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Take Clifford’s firm, with FC = $10. At q = 1 the fixed piece alone is $10 per unit; by q = 5 it is $2. Watch which component collapses and which barely moves.",
+     "reveals": "arith"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q173"
+   }
+  },
+  {
+   "id": "m7.mc.q174",
+   "v": 2,
+   "skill": "m7.mc",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Marginal cost is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Total cost divided by quantity, the cost of a typical unit",
+      "feedback": "That is average total cost, which looks backward over everything made. MC looks forward at the next unit only."
+     },
+     {
+      "id": "o2",
+      "text": "The change in total cost from producing one more unit",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Fixed cost per unit, the overhead carried by each unit",
+      "feedback": "That is AFC. Fixed cost never appears in MC at all, because fixed cost does not change when output changes."
+     },
+     {
+      "id": "o4",
+      "text": "Revenue minus cost, what the firm keeps on the last unit",
+      "feedback": "That is profit on the last unit. MC is a cost concept; no revenue enters it."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "MC = ΔTC ÷ ΔQ: what total cost rises by when the firm makes one more unit.",
+    "steps": [
+     {
+      "t": "MC compares two adjacent rows of a cost table, not one row against its quantity."
+     },
+     {
+      "t": "MC = ΔTC ÷ ΔQ, and with a step of one unit that is the difference in total cost."
+     },
+     {
+      "t": "Since FC does not change from row to row, ΔTC = ΔVC. Fixed cost drops out of marginal cost entirely."
+     },
+     {
+      "t": "That is why MC is the cost concept the produce-one-more decision turns on."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Marginal means one more. The answer describes a change, not a level.",
+     "reveals": "orient"
+    },
+    {
+     "t": "MC = ΔTC ÷ ΔQ.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options divide totals rather than changes, and one brings revenue into a cost definition. Eliminate those and read what remains.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q174"
+   }
+  },
+  {
+   "id": "m7.mc.q175",
+   "v": 2,
+   "skill": "m7.mc",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Why is there no marginal cost at Q = 0?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Fixed cost is zero at that point, leaving nothing to divide",
+      "feedback": "Fixed cost is at its full value at Q = 0; TC = FC there. In Clifford’s table TC is $10 with nothing produced."
+     },
+     {
+      "id": "o2",
+      "text": "Output is undefined at zero, so the ratio cannot be formed",
+      "feedback": "Zero output is perfectly well defined and sits on the first row of the table. What is missing is an earlier row to compare it with."
+     },
+     {
+      "id": "o3",
+      "text": "There is no previous unit to measure the change in cost from",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Price is zero when nothing is sold, so cost cannot be judged",
+      "feedback": "Price plays no part in marginal cost. MC compares two total-cost figures and never touches revenue."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "MC is a difference between two rows, and the Q = 0 row has no row before it.",
+    "steps": [
+     {
+      "t": "MC = ΔTC ÷ ΔQ compares the current row with the one above it."
+     },
+     {
+      "t": "The Q = 0 row is the top of the table, so there is no earlier total cost to subtract."
+     },
+     {
+      "t": "This is not because cost is zero there. At Q = 0, TC = FC — $10 in Clifford’s table, $20 for the pizza shop."
+     },
+     {
+      "t": "MC first exists at Q = 1, where it equals TC(1) − TC(0)."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The reason is about what the formula needs, not about the firm’s situation.",
+     "reveals": "orient"
+    },
+    {
+     "t": "MC = ΔTC ÷ ΔQ, and a Δ always needs two rows.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Look at the first row of any cost table: it has a TC value but a dash in the MC column. Ask what the dash is standing in for.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q175"
+   }
+  },
+  {
+   "id": "m7.mc.q176",
+   "v": 2,
+   "skill": "m7.mc",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "A firm is deciding whether to make one more unit. Which cost measure speaks directly to that decision?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Average total cost, the cost per unit averaged over all output",
+      "feedback": "ATC answers a different question — how the firm is doing per unit overall. It is dragged around by units already made, so it misprices the next one."
+     },
+     {
+      "id": "o2",
+      "text": "Average fixed cost, the overhead each unit has to carry",
+      "feedback": "AFC is bookkeeping: it says how the committed cost is being shared out. It cannot change what the next unit costs to make."
+     },
+     {
+      "id": "o3",
+      "text": "Marginal cost, the cost the extra unit itself adds",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Total fixed cost, the bill owed before any unit is made",
+      "feedback": "TFC is owed whether or not the extra unit is made, so it is identical in both branches of the decision and drops out of it."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Of the short-run cost measures, marginal cost is the one that prices the next unit — which is why it drives the output decision.",
+    "steps": [
+     {
+      "t": "Six short-run totals and averages get defined in this module: TC, TFC, TVC, ATC, AFC, AVC. None of them describes the next unit."
+     },
+     {
+      "t": "MC does: it is the amount total cost rises by if that unit gets made."
+     },
+     {
+      "t": "Anything unchanged by the decision is irrelevant to it, which removes both fixed-cost measures immediately."
+     },
+     {
+      "t": "ATC still matters, but for a different question: it tells you the cost per unit at a chosen output, which is what you compare with price to size profit."
+     },
+     {
+      "t": "Two curves carry the decisions in Modules 8 to 10: MC for how much to make, ATC for how much is made on it."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The decision is about one specific unit, the next one. Ask which measure is about exactly that unit.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Marginal means one more; average means spread over all. Only one of those matches a decision about a single extra unit.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two of these options are fixed-cost measures, and fixed cost is the same whether the unit gets made or not. Drop them, then choose between the marginal figure and the average.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q176",
+    "unverifiedAttribution": true
+   },
+   "example": "clifford"
+  },
+  {
+   "id": "m7.mc.q177",
+   "v": 2,
+   "skill": "m7.mc",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the pizza shop table (FC = $20), total cost is $40 at one pizza and $54 at two. Marginal cost of the second pizza is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$54",
+      "feedback": "That is total cost at two pizzas, not the increase. Marginal cost is the difference between the two rows."
+     },
+     {
+      "id": "o2",
+      "text": "$40",
+      "feedback": "That is total cost at one pizza. You read a level where the question asked for a change."
+     },
+     {
+      "id": "o3",
+      "text": "$14",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$20",
+      "feedback": "Two things sit at $20 here and neither is the answer: the shop’s fixed cost, and the marginal cost of the first pizza ($40 − $20). The second pizza is a different step."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "MC is the change in total cost: $54 − $40 = $14 for the second pizza.",
+    "steps": [
+     {
+      "t": "Marginal cost compares adjacent rows: MC = TC(2) − TC(1)."
+     },
+     {
+      "t": "MC = $54 − $40 = $14."
+     },
+     {
+      "t": "The first pizza cost more at the margin: TC went from $20 (which is FC, at zero output) to $40, so MC(1) = $20."
+     },
+     {
+      "t": "So this table shows MC dipping from $20 to $14 before it climbs again at the third and fourth pizzas. That is the U-shape appearing in a table rather than on a graph."
+     },
+     {
+      "t": "Keep this firm apart from the others: the pizza shop’s fixed cost is $20, and none of these figures apply to Clifford’s firm or the barbershop."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Both dollar figures in the prompt are levels. Marginal cost is not a level.",
+     "reveals": "orient"
+    },
+    {
+     "t": "MC = ΔTC ÷ ΔQ, and ΔQ = 1 here, so MC is the difference between the two total costs.",
+     "reveals": "rule"
+    },
+    {
+     "t": "MC = $54 − $40.",
+     "reveals": "setup"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q177"
+   },
+   "example": "pizza-shop"
+  },
+  {
+   "id": "m7.shape.q178",
+   "v": 2,
+   "skill": "m7.shape",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "The marginal cost curve is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Always rising, since each unit costs more than the one before",
+      "feedback": "MC eventually rises, but not from the start. Early units get cheaper as the firm gets more out of each added worker."
+     },
+     {
+      "id": "o2",
+      "text": "Always falling, since the firm keeps getting more efficient",
+      "feedback": "Efficiency gains run out. With plant fixed, added workers eventually get in each other’s way and MC turns up."
+     },
+     {
+      "id": "o3",
+      "text": "U-shaped, falling over low output and rising after that",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Horizontal, since every unit costs the same amount to make",
+      "feedback": "A flat MC would mean output could expand forever at one price per unit. With at least one input fixed, that cannot hold."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "MC falls over low output and rises after that, tracing a U.",
+    "steps": [
+     {
+      "t": "Over low output, extra workers can specialize, so each added unit costs less than the last and MC falls."
+     },
+     {
+      "t": "Past some point the fixed plant binds, extra workers add less and less output, and MC rises."
+     },
+     {
+      "t": "Together those give the U: down, then up."
+     },
+     {
+      "t": "The pizza shop’s table shows it numerically: MC of $20, $14, $16, $30 across the first four pizzas."
+     },
+     {
+      "t": "The rising leg is what makes MC cut AVC and ATC at their minimums, and it is what makes the supply curve slope upward in Module 8."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Picture the whole curve, not one stretch of it. It does two different things at low and high output.",
+     "reveals": "orient"
+    },
+    {
+     "t": "MC falls first, then rises, and the two legs have different causes.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Check it against a table rather than a picture: the pizza shop’s MC runs $20, $14, $16, $30. Read the shape off that sequence.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q178"
+   }
+  },
+  {
+   "id": "m7.shape.q179",
+   "v": 2,
+   "skill": "m7.shape",
+   "unit": "costs",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "What explains the FALLING portion of the marginal cost curve?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Diminishing marginal returns as more workers are added",
+      "feedback": "That is the cause of the RISING leg. Course materials compress the whole U-shape into diminishing returns, but diminishing returns make each extra unit cost more, which cannot produce a falling curve."
+     },
+     {
+      "id": "o2",
+      "text": "Specialization raises marginal product, so each unit adds less",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Input prices fall as the firm buys materials in larger lots",
+      "feedback": "A bulk discount would lower cost at every output level rather than produce a dip and then a climb. Input prices are held constant behind these curves."
+     },
+     {
+      "id": "o4",
+      "text": "Fixed cost gets spread across more units as output grows",
+      "feedback": "Spreading fixed cost is why AFC and ATC fall. Fixed cost is not in MC at all: MC is the change in total cost, and the fixed part never changes."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Specialization raises marginal product over low output, and rising marginal product is falling marginal cost.",
+    "steps": [
+     {
+      "t": "MC falling means the next unit adds less to cost than the last one did."
+     },
+     {
+      "t": "With the wage fixed, that can only happen if the extra worker produces more than the previous extra worker: MC = wage ÷ marginal product."
+     },
+     {
+      "t": "Over low output, extra workers make specialization possible — one person on dough, one on the oven, instead of both doing everything. Marginal product rises and MC falls."
+     },
+     {
+      "t": "Once the fixed plant binds, marginal product turns down and MC turns up. Two legs, two mechanisms."
+     },
+     {
+      "t": "Note the source problem: Clifford’s video attributes the entire U-shape to the law of diminishing marginal returns. That is the right answer for the rising leg only, and this question is the exception the site flags."
+     },
+     {
+      "t": "Marginal product is not defined anywhere in the course materials, so this is enrichment. If a test asks only about the upward-sloping portion, diminishing returns is the answer wanted."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Falling MC means each extra unit is adding less to total cost than the one before. Ask what could make an added worker more productive than the last.",
+     "reveals": "orient"
+    },
+    {
+     "t": "MC and marginal product move in opposite directions: MC = wage ÷ marginal product. Rising marginal product means falling MC.",
+     "reveals": "rule"
+    },
+    {
+     "t": "So the falling leg requires marginal product to be RISING over low output. Two options cannot deliver that: one names the cause of the other leg, and one puts fixed cost inside MC, where it never appears.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Early on, adding people lets each of them do a narrower job instead of every job at once. Name what that does to output per added worker.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "correction",
+    "legacy": "Q179",
+    "correction": "X6"
+   },
+   "beyond": true
+  },
+  {
+   "id": "m7.shape.q180",
+   "v": 2,
+   "skill": "m7.shape",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "What explains the RISING portion of the marginal cost curve?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Diminishing marginal returns, because some resources are fixed",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Specialization, which lets each worker do a narrower job",
+      "feedback": "Specialization explains the falling leg. It makes added workers more productive, which pushes marginal cost down, not up."
+     },
+     {
+      "id": "o3",
+      "text": "Demand falls as more is produced, so the price per unit drops",
+      "feedback": "Demand and price are nowhere in a cost curve. MC is built from the firm’s technology and its input prices only."
+     },
+     {
+      "id": "o4",
+      "text": "Fixed cost rises once the firm passes its planned capacity",
+      "feedback": "Fixed cost is fixed by definition within the short run, and fixed cost never enters MC. What binds is the fixed input, not a rising fixed bill."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The law of diminishing marginal returns: with at least one resource fixed, each added worker adds less output, so each added unit costs more.",
+    "steps": [
+     {
+      "t": "In the short run at least one input, usually the plant, cannot be increased."
+     },
+     {
+      "t": "Piling more of a variable input onto that fixed input eventually lowers each new worker’s added output. That is the law of diminishing marginal returns."
+     },
+     {
+      "t": "With the wage unchanged and marginal product falling, cost per extra unit rises. MC turns upward."
+     },
+     {
+      "t": "The barbershop shows it in the course’s own numbers: 20 haircuts per barber with two barbers, 16 per barber with five."
+     },
+     {
+      "t": "Source note: the Clifford video attributes the whole U-shape to diminishing returns. That is loose — it is the correct explanation for this leg, and it is the defensible answer if a test asks about the upward-sloping portion."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The plant is fixed in the short run. Ask what happens to each new worker’s contribution when they all share the same fixed plant.",
+     "reveals": "orient"
+    },
+    {
+     "t": "MC = wage ÷ marginal product, so MC rises exactly when marginal product falls.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options bring in demand or a rising fixed bill; neither belongs in a cost curve. Of the two mechanisms left, one is the cause of the other leg.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "correction",
+    "legacy": "Q180",
+    "correction": "X6"
+   },
+   "example": "clifford"
+  },
+  {
+   "id": "m7.shape.q181",
+   "v": 2,
+   "skill": "m7.shape",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The pull effect says that when MC is below ATC:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "It pulls ATC down, the way a below-average score lowers a mean",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "ATC is pulled up, since every extra unit adds to total cost",
+      "feedback": "Total cost does rise, but ATC is a per-unit figure. Adding a unit that costs less than the current average lowers the average even as the total climbs."
+     },
+     {
+      "id": "o3",
+      "text": "Nothing happens to ATC, since MC describes the last unit only",
+      "feedback": "That last unit is part of the average from the moment it is made. Every unit produced enters the ATC calculation."
+     },
+     {
+      "id": "o4",
+      "text": "MC turns vertical at the point where it finally meets ATC",
+      "feedback": "MC crosses ATC and keeps going, with a normal slope. It is ATC that is flat at the crossing point, because that is its minimum."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A marginal value below the average drags the average down, exactly like one low quiz score.",
+    "steps": [
+     {
+      "t": "ATC is the average cost of every unit made so far. MC is the cost of the newest one."
+     },
+     {
+      "t": "If the newest unit costs less than the running average, it drags the average down."
+     },
+     {
+      "t": "If it costs more, it pushes the average up. Same arithmetic as a grade average."
+     },
+     {
+      "t": "So while MC < ATC, ATC is falling; once MC > ATC, ATC is rising."
+     },
+     {
+      "t": "That switch is why MC crosses ATC exactly at ATC’s minimum — and the same argument applies to AVC."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "This is the arithmetic of any average, not something special about costs.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A new value below the current average pulls the average down; a new value above it pulls the average up.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Try it: your quizzes average 90 and you score 70 on the next one. Work out which way the average moves, then map the score onto MC and the average onto ATC.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q181"
+   }
+  },
+  {
+   "id": "m7.shape.q182",
+   "v": 2,
+   "skill": "m7.shape",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Because of the pull effect, the MC curve crosses ATC at:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "ATC’s maximum, the highest cost per unit the firm reaches",
+      "feedback": "ATC has no maximum in the relevant range; it is a U, so its turning point is a low point. Above the crossing, MC keeps pushing ATC upward."
+     },
+     {
+      "id": "o2",
+      "text": "The vertical axis, where output has not yet started",
+      "feedback": "Neither curve is defined at the axis. MC does not even exist until the first unit is made."
+     },
+     {
+      "id": "o3",
+      "text": "ATC’s minimum, where the pull switches from down to up",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Q = 0, before the first unit has been produced",
+      "feedback": "There is no marginal cost at Q = 0, since there is no previous unit to measure a change from."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "MC cuts ATC exactly at the bottom of the ATC curve.",
+    "steps": [
+     {
+      "t": "While MC < ATC the average is being dragged down, so ATC slopes downward."
+     },
+     {
+      "t": "Once MC > ATC the average is being pushed up, so ATC slopes upward."
+     },
+     {
+      "t": "The switch happens where MC = ATC, and a curve that stops falling and starts rising is at its minimum there."
+     },
+     {
+      "t": "The identical argument gives MC cutting AVC at AVC’s minimum, which happens at a smaller quantity."
+     },
+     {
+      "t": "Module 8 uses this: the minimum of ATC is the break-even price, and the minimum of AVC is the shutdown price."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The crossing point is wherever ATC stops falling and starts rising.",
+     "reveals": "orient"
+    },
+    {
+     "t": "MC below ATC drags ATC down; MC above ATC pushes it up.",
+     "reveals": "rule"
+    },
+    {
+     "t": "If ATC is falling on one side of the crossing and rising on the other, the crossing sits at a turning point. ATC is U-shaped, so decide which kind of turning point that is.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q182"
+   }
+  },
+  {
+   "id": "m7.shape.q183",
+   "v": 2,
+   "skill": "m7.shape",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "When drawing cost curves for a test, MC should intersect:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Only ATC, at its minimum, since AVC is not a U-shape",
+      "feedback": "AVC is U-shaped too, and MC cuts it at its own minimum — at a lower quantity than the ATC crossing."
+     },
+     {
+      "id": "o2",
+      "text": "Both ATC and AVC, each at its own minimum point",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Only AVC, at its minimum, since ATC contains fixed cost",
+      "feedback": "Fixed cost does not exempt ATC from the pull effect. MC drags ATC down then pushes it up, exactly as it does AVC."
+     },
+     {
+      "id": "o4",
+      "text": "Neither curve, since MC is drawn separately from the averages",
+      "feedback": "MC is drawn on the same axes as the averages, in dollars per unit, and it must pass through both minimums. A drawing that misses them loses marks."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "MC passes through the minimum of ATC and the minimum of AVC — both, each at its own low point.",
+    "steps": [
+     {
+      "t": "The pull effect applies to every average, so it applies to AVC as well as ATC."
+     },
+     {
+      "t": "MC therefore cuts AVC at AVC’s minimum and ATC at ATC’s minimum."
+     },
+     {
+      "t": "AVC’s minimum comes first, at a smaller quantity, because AFC is still falling and holding ATC down past that point."
+     },
+     {
+      "t": "AFC is not U-shaped and has no minimum, so MC never cuts it."
+     },
+     {
+      "t": "Draw it this way every time: two crossings, AVC first, ATC second, and label both."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The pull effect is an argument about averages in general, so ask how many average curves on this diagram are U-shaped.",
+     "reveals": "orient"
+    },
+    {
+     "t": "MC cuts any U-shaped average curve at that curve’s minimum.",
+     "reveals": "rule"
+    },
+    {
+     "t": "AFC never turns up, so it has no minimum and MC does not cut it. Count the remaining averages and that is your answer.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q183"
+   }
+  },
+  {
+   "id": "m7.box.q184",
+   "v": 2,
+   "skill": "m7.box",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In Clifford’s cost table, ATC at q = 5 is $14. Using the box method, total cost at that output is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$14",
+      "feedback": "That is the height of the box only, the cost of one unit. Total cost is the whole rectangle, height times width."
+     },
+     {
+      "id": "o2",
+      "text": "$19",
+      "feedback": "You added $14 and 5. The box method multiplies a per-unit height by a quantity; adding dollars to units gives nothing meaningful."
+     },
+     {
+      "id": "o3",
+      "text": "$56",
+      "feedback": "You multiplied by 4 instead of 5. The width of the box is the quantity the question names."
+     },
+     {
+      "id": "o4",
+      "text": "$70",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TC = ATC × Q = $14 × 5 = $70 for Clifford’s firm at q = 5.",
+    "steps": [
+     {
+      "t": "ATC = TC ÷ Q, so multiplying both sides by Q gives TC = ATC × Q."
+     },
+     {
+      "t": "On the graph that is a rectangle: height $14, width 5 units."
+     },
+     {
+      "t": "TC = $14 × 5 = $70."
+     },
+     {
+      "t": "Cross-check against Clifford’s table: TC at q = 5 is listed as $70."
+     },
+     {
+      "t": "This is Clifford’s firm with FC = $10. Do not carry $14 into the pizza shop or the barbershop; those are separate firms."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "ATC is a per-unit height on the graph. You want the area of the rectangle under it.",
+     "reveals": "orient"
+    },
+    {
+     "t": "TC = ATC × Q — height times width.",
+     "reveals": "rule"
+    },
+    {
+     "t": "TC = $14 × 5.",
+     "reveals": "setup"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q184"
+   },
+   "example": "clifford"
+  },
+  {
+   "id": "m7.box.q185",
+   "v": 2,
+   "skill": "m7.box",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In Clifford’s cost table, AVC at q = 5 is $12. Variable cost at that output is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$60",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "$12",
+      "feedback": "That is variable cost per unit, the height of the box. You still need to multiply by the five units."
+     },
+     {
+      "id": "o3",
+      "text": "$17",
+      "feedback": "You added $12 and 5. The box method multiplies a per-unit height by a quantity."
+     },
+     {
+      "id": "o4",
+      "text": "$48",
+      "feedback": "You multiplied by 4 instead of 5. The height is right; the width has to be the quantity in the question."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "VC = AVC × Q = $12 × 5 = $60.",
+    "steps": [
+     {
+      "t": "AVC = VC ÷ Q, so VC = AVC × Q."
+     },
+     {
+      "t": "VC = $12 × 5 = $60."
+     },
+     {
+      "t": "Clifford’s table lists VC = $60 at q = 5, so the box method reproduces the table exactly."
+     },
+     {
+      "t": "Three boxes, three heights, one width: ATC × Q gives TC, AVC × Q gives VC, AFC × Q gives FC."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Same box, different height: use the AVC curve instead of the ATC curve.",
+     "reveals": "orient"
+    },
+    {
+     "t": "VC = AVC × Q.",
+     "reveals": "rule"
+    },
+    {
+     "t": "VC = $12 × 5.",
+     "reveals": "setup"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q185"
+   },
+   "example": "clifford"
+  },
+  {
+   "id": "m7.box.q186",
+   "v": 2,
+   "skill": "m7.box",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "For Clifford’s firm at q = 5, total cost is $70 and variable cost is $60. Fixed cost is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$130",
+      "feedback": "You added the two figures. Variable cost is part of total cost, so combining them double-counts it; the operation you want is subtraction."
+     },
+     {
+      "id": "o2",
+      "text": "$70",
+      "feedback": "That is total cost, which already contains the variable cost. Take the variable part back out."
+     },
+     {
+      "id": "o3",
+      "text": "$10",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$60",
+      "feedback": "That is the variable cost you were given. The question asks for the other component of the $70."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "FC = TC − VC = $70 − $60 = $10, which is Clifford’s fixed cost at every output.",
+    "steps": [
+     {
+      "t": "TC = FC + VC, so FC = TC − VC."
+     },
+     {
+      "t": "FC = $70 − $60 = $10."
+     },
+     {
+      "t": "The other route: AFC = ATC − AVC = $14 − $12 = $2 per unit, and FC = $2 × 5 = $10. Both give the same number, which is the check."
+     },
+     {
+      "t": "Fixed cost is $10 at every row of this firm’s table — at q = 1 and at q = 6 alike. That is what fixed means."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Total cost has two parts and you have been handed one of them.",
+     "reveals": "orient"
+    },
+    {
+     "t": "TC = FC + VC, so FC = TC − VC.",
+     "reveals": "rule"
+    },
+    {
+     "t": "FC = $70 − $60.",
+     "reveals": "setup"
+    },
+    {
+     "t": "The box route gets there too: AFC = ATC − AVC = $14 − $12, and then multiply that per-unit gap by 5.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q186"
+   },
+   "example": "clifford"
+  },
+  {
+   "id": "m7.avg.q187",
+   "v": 2,
+   "skill": "m7.avg",
+   "unit": "costs",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "A reading states ATC is $8 per haircut at 80 haircuts, with variable cost of $400 and fixed cost of $160. Recompute it. The correct ATC is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$8",
+      "feedback": "That is the figure printed in the reading, and it is wrong at this output. It is the reading’s other, correct figure — ATC at 40 haircuts, where TC is $320."
+     },
+     {
+      "id": "o2",
+      "text": "$5",
+      "feedback": "That is AVC alone: $400 ÷ 80. Average total cost has to include the fixed cost as well."
+     },
+     {
+      "id": "o3",
+      "text": "$2",
+      "feedback": "That is AFC alone: $160 ÷ 80. It is one of the two pieces, not the total."
+     },
+     {
+      "id": "o4",
+      "text": "$7",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The reading’s own parameters give ATC = $7 at 80 haircuts; its printed $8 is an arithmetic error.",
+    "steps": [
+     {
+      "t": "Compute the pieces from the parameters given: AVC = $400 ÷ 80 = $5."
+     },
+     {
+      "t": "AFC = $160 ÷ 80 = $2."
+     },
+     {
+      "t": "ATC = AVC + AFC = $5 + $2 = $7. The direct route agrees: TC = $560, and $560 ÷ 80 = $7."
+     },
+     {
+      "t": "So the reading’s $8 at 80 haircuts is an error in the course material itself, not a rounding convention."
+     },
+     {
+      "t": "Its other figure is right: at 2 barbers, TC = $320 over 40 haircuts, so ATC = $8 there. The $8 was carried down a row it does not belong to."
+     },
+     {
+      "t": "When a source figure and its own parameters disagree, recompute and say so. That is what the source-corrections list exists for."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Do not take the printed figure on trust. You have the parameters, so recompute from them.",
+     "reveals": "orient"
+    },
+    {
+     "t": "ATC = TC ÷ Q, and equivalently ATC = AVC + AFC.",
+     "reveals": "rule"
+    },
+    {
+     "t": "ATC = ($400 + $160) ÷ 80, or work the pieces separately as $400 ÷ 80 and $160 ÷ 80.",
+     "reveals": "setup"
+    },
+    {
+     "t": "AVC = $400 ÷ 80 = $5 and AFC = $160 ÷ 80 = $2. Add the two per-unit pieces.",
+     "reveals": "arith"
+    }
+   ],
+   "provenance": {
+    "level": "correction",
+    "legacy": "Q187",
+    "correction": "X5"
+   },
+   "example": "barbershop"
+  },
+  {
+   "id": "m7.run.q316",
+   "v": 2,
+   "skill": "m7.run",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which input is typically fixed in the short run?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Labor hours, which a manager can change with next week’s roster",
+      "feedback": "Labor is the standard variable input. Hours can be added or cut almost immediately, which is why wages move with output."
+     },
+     {
+      "id": "o2",
+      "text": "Raw materials, ordered in whatever amount the week requires",
+      "feedback": "Materials scale directly with output — more pizzas, more cheese. That makes them variable."
+     },
+     {
+      "id": "o3",
+      "text": "Plant size and heavy equipment, which take months to change",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Electricity, which is metered and rises with hours of running",
+      "feedback": "A metered bill that rises with use is variable. The oven itself is fixed; the power it draws is not."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Plant and heavy equipment are the classic short-run fixed inputs: you can hire a worker tomorrow, not build a factory.",
+    "steps": [
+     {
+      "t": "Test each input against the horizon: can it be changed within the period in question?"
+     },
+     {
+      "t": "Labor, materials and power all adjust within days, so all three are variable."
+     },
+     {
+      "t": "Plant and heavy equipment take months or years to acquire, so within the short run they are fixed."
+     },
+     {
+      "t": "That fixed input is what generates fixed cost, and it is what makes diminishing returns bite as more workers pile onto it."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Ask which of these a manager could change by next Monday.",
+     "reveals": "orient"
+    },
+    {
+     "t": "An input is fixed in the short run if it cannot be varied within that horizon.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three of these are ordered, metered or scheduled week to week. One has to be built or leased well in advance.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q316"
+   }
+  },
+  {
+   "id": "m7.run.q317",
+   "v": 2,
+   "skill": "m7.run",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Two firms face the same calendar month. Can their short runs differ in length?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "No, the short run is the same fixed period for every firm",
+      "feedback": "There is no standard period. The short run ends when the last fixed input becomes variable, and that date is different for every firm."
+     },
+     {
+      "id": "o2",
+      "text": "Only if they are in different countries with different rules",
+      "feedback": "Nothing legal or geographic defines the short run. It is set by the technology of the firm and how quickly its inputs can be changed."
+     },
+     {
+      "id": "o3",
+      "text": "Yes, because the short run lasts as long as an input stays fixed",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Only in monopoly, where one firm controls the whole market",
+      "feedback": "Market structure has no bearing on it. The short run is a fact about the firm’s inputs, not about how much competition it faces."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Yes — the short run is defined by input flexibility, so its calendar length differs firm by firm.",
+    "steps": [
+     {
+      "t": "The short run is not a number of months. It is the stretch over which at least one input is stuck."
+     },
+     {
+      "t": "A consultant who rents a laptop can change every input in a week, so her short run is a week long."
+     },
+     {
+      "t": "A refinery that takes years to build is in its short run for years."
+     },
+     {
+      "t": "So two firms living through the same March can be in different runs, and the same firm has different short runs for different inputs."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Ask whether the definition of the short run mentions time at all.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The short run is the horizon over which at least one input cannot be varied.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Compare a food truck that leases its vehicle by the month with a refinery that took four years to build. Ask when each of them can change every input.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q317"
+   }
+  },
+  {
+   "id": "m7.run.q318",
+   "v": 2,
+   "skill": "m7.run",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "In the short run, fixed costs are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Avoidable by cutting output back until they disappear",
+      "feedback": "Cutting output changes variable cost only. Take output to zero and the fixed cost is still owed in full."
+     },
+     {
+      "id": "o2",
+      "text": "Zero, because nothing is committed until output begins",
+      "feedback": "At q = 0 total cost equals fixed cost, not zero. The lease was signed before the first unit was made."
+     },
+     {
+      "id": "o3",
+      "text": "Proportional to output, rising as more units get made",
+      "feedback": "That describes variable cost. Fixed cost is the same number at every output, which is exactly why AFC falls as Q grows."
+     },
+     {
+      "id": "o4",
+      "text": "Unavoidable — owed whether the firm produces or shuts down",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Fixed cost is owed at every output including zero, which is why it drops out of the shutdown decision.",
+    "steps": [
+     {
+      "t": "Set Q = 0: VC = 0, so TC = FC. The bill survives the shutdown."
+     },
+     {
+      "t": "That is what unavoidable means here — within the short run, the firm cannot escape it by producing less."
+     },
+     {
+      "t": "In the long run it can, by not renewing the lease or selling the equipment. That is the difference between the two horizons."
+     },
+     {
+      "t": "Because the same fixed cost is paid in both branches, it cannot affect the choice between operating and shutting down."
+     },
+     {
+      "t": "That is why Module 8 compares price with AVC, not with ATC, when deciding whether to keep the doors open."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Ask what the firm owes on a day when it produces nothing at all.",
+     "reveals": "orient"
+    },
+    {
+     "t": "In the short run the fixed input cannot be shed, so its cost is committed regardless of output.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Set Q = 0 in TC = FC + VC and read off what is left. Then check which option matches it.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q318"
+   }
+  },
+  {
+   "id": "m7.read.q328",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "On this practice diagram, at an output of 6, what is the firm’s total cost?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$12",
+      "feedback": "That is ATC, a per-unit height read off the curve. Total cost is the rectangle under it, not its height."
+     },
+     {
+      "id": "o2",
+      "text": "$54",
+      "feedback": "That is variable cost, AVC × 6 = $9 × 6. It leaves out the fixed cost."
+     },
+     {
+      "id": "o3",
+      "text": "$72",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "$96",
+      "feedback": "You used MC × Q = $16 × 6. MC is the cost of the sixth unit alone, not the average over all six."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TC = ATC × Q = $12 × 6 = $72 on this diagram.",
+    "steps": [
+     {
+      "t": "Go up from Q = 6 to the ATC curve and read the height: $12 per unit."
+     },
+     {
+      "t": "Multiply by the quantity: TC = $12 × 6 = $72. That is the area of the box."
+     },
+     {
+      "t": "Do not use the MC value at that quantity. MC is $16 here, the cost of the sixth unit alone."
+     },
+     {
+      "t": "These figures come from a constructed practice diagram, not from any of the course’s worked examples."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Everything on the vertical axis is dollars per unit. To reach a total, something has to be multiplied.",
+     "reveals": "orient"
+    },
+    {
+     "t": "TC = ATC × Q.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Read ATC at Q = 6 — it is $12 — then form TC = $12 × 6.",
+     "reveals": "setup"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q328"
+   },
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q329",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "On this practice diagram, at an output of 6, what is variable cost?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$9",
+      "feedback": "That is AVC, the per-unit height. Multiply it by the 6 units to get the total."
+     },
+     {
+      "id": "o2",
+      "text": "$54",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$72",
+      "feedback": "That is total cost, ATC × 6 = $12 × 6. It includes the fixed cost, which variable cost excludes."
+     },
+     {
+      "id": "o4",
+      "text": "$18",
+      "feedback": "That is fixed cost, the other component of the $72. You want the variable piece."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "VC = AVC × Q = $9 × 6 = $54.",
+    "steps": [
+     {
+      "t": "Read AVC at Q = 6: $9 per unit."
+     },
+     {
+      "t": "VC = $9 × 6 = $54."
+     },
+     {
+      "t": "Compare with TC = $12 × 6 = $72. The $18 difference is the fixed cost, and it is the same $18 at every output on this diagram."
+     },
+     {
+      "t": "Which curve you read decides which total you get. Height chooses the concept; the width is always Q."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Same box, different curve: use AVC rather than ATC.",
+     "reveals": "orient"
+    },
+    {
+     "t": "VC = AVC × Q.",
+     "reveals": "rule"
+    },
+    {
+     "t": "AVC at Q = 6 reads $9, so VC = $9 × 6.",
+     "reveals": "setup"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q329"
+   },
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q330",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "On this practice diagram, at an output of 6, what is this firm’s fixed cost?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$3",
+      "feedback": "That is AFC, the per-unit gap between ATC and AVC. Total fixed cost is that gap times the 6 units."
+     },
+     {
+      "id": "o2",
+      "text": "$18",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "$54",
+      "feedback": "That is variable cost, AVC × 6. Fixed cost is what is left of total cost after the variable part comes out."
+     },
+     {
+      "id": "o4",
+      "text": "$72",
+      "feedback": "That is total cost, which contains both components. Subtract the variable cost from it."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "AFC = $12 − $9 = $3, so FC = $3 × 6 = $18 — the same answer as TC − VC = $72 − $54.",
+    "steps": [
+     {
+      "t": "Read both averages at Q = 6: ATC = $12, AVC = $9."
+     },
+     {
+      "t": "Their gap is AFC = $12 − $9 = $3 per unit."
+     },
+     {
+      "t": "Scale it up: FC = AFC × Q = $3 × 6 = $18."
+     },
+     {
+      "t": "Check the other way: TC = $12 × 6 = $72 and VC = $9 × 6 = $54, so FC = $72 − $54 = $18."
+     },
+     {
+      "t": "Two independent routes agreeing is the sign you read the graph correctly. If they disagree, one of the two heights was misread."
+     },
+     {
+      "t": "Fixed cost stays $18 at every quantity on this diagram; it is AFC, the per-unit figure, that shrinks as Q rises."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "There is no fixed-cost curve on this graph. You have to get there from the curves that are drawn.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Two routes work: FC = AFC × Q with AFC = ATC − AVC, or FC = TC − VC.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Route 1: ($12 − $9) × 6. Route 2: ($12 × 6) − ($9 × 6).",
+     "reveals": "setup"
+    },
+    {
+     "t": "The per-unit gap is $3, and total cost is $72 against variable cost of $54. Either pair finishes in one step.",
+     "reveals": "arith"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q330"
+   },
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q331",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "On this practice diagram, at an output of 6, what is average fixed cost?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$9",
+      "feedback": "That is AVC, the height of the lower average curve. AFC is the distance between the two curves, not the height of one."
+     },
+     {
+      "id": "o2",
+      "text": "$12",
+      "feedback": "That is ATC, the height of the upper curve. AFC is only the part of it that AVC does not account for."
+     },
+     {
+      "id": "o3",
+      "text": "$18",
+      "feedback": "That is total fixed cost, $3 × 6. The question asks for the per-unit figure, so do not multiply."
+     },
+     {
+      "id": "o4",
+      "text": "$3",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "AFC is the vertical gap between ATC and AVC: $12 − $9 = $3 per unit at Q = 6.",
+    "steps": [
+     {
+      "t": "Read ATC = $12 and AVC = $9 at Q = 6."
+     },
+     {
+      "t": "AFC = ATC − AVC = $3 per unit."
+     },
+     {
+      "t": "Stay in per-unit terms. Multiplying by 6 would give total fixed cost, $18, which answers a different question."
+     },
+     {
+      "t": "Move right along the diagram and this gap narrows, because the same fixed cost is being spread over more units."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "AFC is not drawn as a labeled curve here. Find it as a distance between two curves that are drawn.",
+     "reveals": "orient"
+    },
+    {
+     "t": "ATC = AVC + AFC, so AFC = ATC − AVC.",
+     "reveals": "rule"
+    },
+    {
+     "t": "AFC = $12 − $9 at this quantity.",
+     "reveals": "setup"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q331"
+   },
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q332",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "On this diagram, the vertical gap between the ATC and AVC curves represents:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Average fixed cost, which shrinks as output rises",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Marginal cost, the cost of the next unit at that output",
+      "feedback": "MC is a separate curve on the same axes, and it crosses both averages. The distance between two average curves is another average."
+     },
+     {
+      "id": "o3",
+      "text": "Profit per unit, the gap between price and cost per unit",
+      "feedback": "Profit per unit is P − ATC. There is no price on this diagram, so nothing here can be a profit."
+     },
+     {
+      "id": "o4",
+      "text": "Total fixed cost, the entire fixed bill for the firm",
+      "feedback": "The vertical axis is dollars per unit, so a vertical distance is per unit. Multiply the gap by Q to get the total."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "ATC − AVC = AFC, so the gap is average fixed cost, and it narrows as output rises.",
+    "steps": [
+     {
+      "t": "The identity ATC = AVC + AFC rearranges to AFC = ATC − AVC."
+     },
+     {
+      "t": "On the diagram that difference is the vertical distance between the two curves at a given Q."
+     },
+     {
+      "t": "The axis is dollars per unit, so the gap is a per-unit amount; total fixed cost is the gap times Q."
+     },
+     {
+      "t": "The gap narrows to the right because AFC is falling toward zero, so the two curves converge without touching."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Read the vertical axis first. It tells you what kind of quantity any vertical distance can be.",
+     "reveals": "orient"
+    },
+    {
+     "t": "ATC = AVC + AFC, so ATC − AVC = AFC.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Check the behavior: the gap is wide at low output and narrow at high output. Match that against what each candidate would do.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q332"
+   },
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q333",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "On this diagram, at an output of 6, MC is $16 and ATC is $12. This tells you ATC is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Falling, because $16 is still a modest cost for one more unit",
+      "feedback": "The size of MC on its own says nothing. What matters is MC relative to the current average, and $16 is above the $12 average."
+     },
+     {
+      "id": "o2",
+      "text": "At its minimum, because MC has now crossed the ATC curve",
+      "feedback": "At the minimum MC would equal ATC. Here they differ by $4, so the crossing is behind you, at a smaller quantity."
+     },
+     {
+      "id": "o3",
+      "text": "Constant, because MC does not feed back into the average",
+      "feedback": "Every unit produced enters the average. A unit costing $16 added to a set averaging $12 has to move the average."
+     },
+     {
+      "id": "o4",
+      "text": "Rising, because the extra unit costs more than the current average",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "MC $16 is above ATC $12, so the sixth unit drags the average upward: ATC is rising at Q = 6.",
+    "steps": [
+     {
+      "t": "Compare MC with ATC at the same quantity: $16 against $12."
+     },
+     {
+      "t": "The newest unit costs more than the running average, so it pulls the average up."
+     },
+     {
+      "t": "ATC is therefore rising at Q = 6, and the diagram shows it sloping upward there."
+     },
+     {
+      "t": "ATC’s minimum is behind you, at the quantity where MC crossed ATC — to the left of 6 on this drawing."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Compare the two numbers rather than judging either one on its own.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The pull effect: MC above the average pushes the average up, MC below it drags the average down.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Here MC of $16 sits above ATC of $12. Apply the rule to that comparison and read the slope off it.",
+     "reveals": "setup"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q333"
+   },
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q334",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which curve on this graph falls continuously and approaches zero?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "MC, which keeps dropping as the firm gets more efficient",
+      "feedback": "MC falls only over low output, then rises once diminishing returns set in. It never approaches zero."
+     },
+     {
+      "id": "o2",
+      "text": "ATC, which is dragged down by the shrinking fixed share",
+      "feedback": "ATC does fall at first for exactly that reason, but rising AVC turns it back up. It also cannot go below AVC."
+     },
+     {
+      "id": "o3",
+      "text": "AVC, which falls as workers get better at the job",
+      "feedback": "AVC falls while specialization helps, then rises with diminishing returns. It is U-shaped, not asymptotic."
+     },
+     {
+      "id": "o4",
+      "text": "AFC, a fixed amount divided by ever larger quantities",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "AFC is a constant divided by a growing Q, so it declines toward zero without ever turning back up.",
+    "steps": [
+     {
+      "t": "AFC = FC ÷ Q, and FC does not change with output."
+     },
+     {
+      "t": "Raising Q raises the denominator only, so AFC falls at every step."
+     },
+     {
+      "t": "It gets closer and closer to zero without reaching it — an asymptote to the horizontal axis."
+     },
+     {
+      "t": "MC, AVC and ATC all turn back up once diminishing returns bite, so none of them behaves this way."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Three of the four curves eventually turn upward. You want the one that never does.",
+     "reveals": "orient"
+    },
+    {
+     "t": "AFC = FC ÷ Q with FC constant, so nothing in it can ever push it back up.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask what would have to happen for each curve to turn up. For three of them, diminishing returns does it. For one, the numerator would have to grow, and it cannot.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q334"
+   },
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m7.read.q335",
+   "v": 2,
+   "skill": "m7.read",
+   "unit": "costs",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which curve cuts both of the U-shaped average curves at their lowest points?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "ATC, which touches AVC at the bottom of the U",
+      "feedback": "ATC never touches AVC. They are separated by AFC at every output, and that gap only narrows."
+     },
+     {
+      "id": "o2",
+      "text": "MC, which crosses each average exactly where it bottoms out",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "AVC, which meets ATC at the lowest point of both",
+      "feedback": "The two averages never meet. AVC sits below ATC at every quantity, by exactly AFC."
+     },
+     {
+      "id": "o4",
+      "text": "AFC, which passes under both averages as it falls",
+      "feedback": "AFC does lie below them, but it never crosses them and it has no minimum of its own. It slides toward zero."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "MC cuts AVC and ATC at their minimums — the pull effect forces it.",
+    "steps": [
+     {
+      "t": "MC is the only marginal curve on the diagram; the other three are averages."
+     },
+     {
+      "t": "Below an average, MC drags it down; above it, MC pushes it up."
+     },
+     {
+      "t": "So the average is falling on one side of the crossing and rising on the other, which puts the crossing at the minimum."
+     },
+     {
+      "t": "This holds for AVC and ATC alike, and AVC’s minimum comes first, at a smaller quantity."
+     },
+     {
+      "t": "AFC has no minimum, so MC never crosses it that way."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "One of these four curves is not an average at all. Start there.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The pull effect: a marginal value below an average drags it down, above it pushes it up, so the marginal curve crosses at the turning point.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two averages cannot cross each other, because they differ by AFC at every quantity. That eliminates all the average-versus-average options.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q335"
+   },
+   "figure": {
+    "ref": "gcost",
+    "constructed": true
+   }
+  }
+ ]
+}

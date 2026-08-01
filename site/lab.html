@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Widget lab</title>
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="stylesheet" href="assets/css/plot.css">
+<style>
+  main { max-width: 860px; margin: 0 auto; padding: var(--sp-10) var(--gutter) var(--sp-20); }
+  .check { font-family: var(--font-mono); font-size: var(--fs-sm); margin: var(--sp-3) 0 var(--sp-10); }
+  .check b { color: var(--correct); }
+  .check i { color: var(--incorrect); font-style: normal; font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <h1 class="title">Widget lab</h1>
+  <p class="lede">A scratch page for checking diagrams in a real browser. Not part of the site.</p>
+
+  <h2>Surplus lab</h2>
+  <div id="surplus"></div>
+  <p class="check" id="c-surplus"></p>
+
+  <h2>Equilibrium sandbox</h2>
+  <div id="equilibrium"></div>
+  <p class="check" id="c-equilibrium"></p>
+
+  <h2>Elasticity explorer</h2>
+  <div id="elasticity"></div>
+  <p class="check" id="c-elasticity"></p>
+
+  <h2>Cost-curve builder</h2>
+  <div id="costs"></div>
+  <p class="check" id="c-costs"></p>
+
+  <h2>Shift vs. movement</h2>
+  <div id="shiftmove"></div>
+  <p class="check" id="c-shiftmove"></p>
+
+  <h2>Determinant sorter</h2>
+  <div id="sorter"></div>
+  <p class="check" id="c-sorter"></p>
+
+  <h2>Two-market tracer</h2>
+  <div id="twomarket"></div>
+  <p class="check" id="c-twomarket"></p>
+</main>
+
+<script type="module">
+  import { mountSurplusLab } from './js/widgets/surplus-lab.js';
+  import { mountEquilibriumSandbox } from './js/widgets/equilibrium-sandbox.js';
+  import { mountElasticityExplorer } from './js/widgets/elasticity-explorer.js';
+  import { mountCostCurves } from './js/widgets/cost-curves.js';
+  import { mountShiftMove } from './js/widgets/shift-move.js';
+  import { mountDetSorter } from './js/widgets/det-sorter.js';
+  import { mountTwoMarket } from './js/widgets/two-market.js';
+  import { HATS } from './js/plot/econ.js';
+
+  const near = (a, b, eps = 1) => Math.abs(a - b) < eps;
+  const report = (id, checks) => {
+    document.getElementById(id).innerHTML = checks
+      .map(([label, ok]) => (ok ? `<b>PASS</b> ${label}` : `<i>FAIL</i> ${label}`))
+      .join('<br>');
+    return checks.every(([, ok]) => ok);
+  };
+
+  /* Every assertion below is a figure the course itself states. If one fails, a widget is
+     telling the student something the screencasts do not. */
+
+  const surplus = mountSurplusLab(document.getElementById('surplus'));
+  const sChecks = [];
+  surplus.setMode('none');
+  let v = surplus.values();
+  sChecks.push(['equilibrium CS $16,000', near(v.cs, 16000)]);
+  sChecks.push(['equilibrium PS $16,000', near(v.ps, 16000)]);
+  surplus.setMode('ceiling');
+  surplus.setControl(6);
+  v = surplus.values();
+  sChecks.push(['$6 ceiling CS $20,000 — a trapezoid, not the $12,000 triangle', near(v.cs, 20000)]);
+  sChecks.push(['$6 ceiling PS $4,000', near(v.ps, 4000)]);
+  sChecks.push(['DWL $8,000', near(v.dwl, 8000)]);
+  surplus.setMode('none');
+  report('c-surplus', sChecks);
+
+  const eq = mountEquilibriumSandbox(document.getElementById('equilibrium'));
+  const eChecks = [];
+  eq.set(0, 0);
+  eChecks.push(['starts at $10 and 4,000', near(eq.values().pStar, 10, 0.01) && near(eq.values().qStar, 4000)]);
+  eq.set(1000, 0);
+  eChecks.push(['demand right alone raises both price and quantity',
+    eq.values().pStar > 10 && eq.values().qStar > 4000]);
+  eq.set(2000, 500);
+  const demandLed = eq.values();
+  eq.set(500, 2000);
+  const supplyLed = eq.values();
+  eChecks.push(['both right: quantity rises either way',
+    demandLed.qStar > 4000 && supplyLed.qStar > 4000]);
+  eChecks.push(['both right: price is genuinely ambiguous — it reverses when the larger shift changes',
+    demandLed.pStar > 10 && supplyLed.pStar < 10]);
+  eq.set(0, 0);
+  report('c-equilibrium', eChecks);
+
+  const el = mountElasticityExplorer(document.getElementById('elasticity'));
+  const lChecks = [];
+  el.setPrice(15);
+  lChecks.push(['elastic high up the curve', el.values().classification === 'elastic']);
+  el.setPrice(9);
+  lChecks.push(['unit elastic at $9, the midpoint', el.values().classification === 'unit elastic']);
+  lChecks.push(['total revenue peaks there at $40,500', near(el.values().tr, 40500)]);
+  el.setPrice(4);
+  lChecks.push(['inelastic low down the same line', el.values().classification === 'inelastic']);
+  el.setPrice(10);
+  lChecks.push(['|Ed| = 1.25 at the market price', near(Math.abs(el.values().ed), 1.25, 0.001)]);
+  el.setPrice(14);
+  report('c-elasticity', lChecks);
+
+  const costs = mountCostCurves(document.getElementById('costs'));
+  const cChecks = [];
+  const t = costs.values();
+  const at = (q) => t.find((r) => r.q === q);
+  cChecks.push(["Clifford's TC row: 10, 20, 27, 35, 50, 70, 120",
+    JSON.stringify(t.map((r) => r.tc)) === JSON.stringify([10, 20, 27, 35, 50, 70, 120])]);
+  cChecks.push(['no marginal cost at the first row', at(0).mc === null]);
+  cChecks.push(['MC at 2 is $7', at(2).mc === 7]);
+  cChecks.push(['ATC at 6 is $20', at(6).atc === 20]);
+  cChecks.push(['at q = 5: AVC $12, AFC $2, ATC $14',
+    at(5).avc === 12 && at(5).afc === 2 && at(5).atc === 14]);
+  cChecks.push(['AFC + AVC = ATC in every row',
+    t.filter((r) => r.q > 0).every((r) => Math.abs(r.afc + r.avc - r.atc) < 1e-9)]);
+  report('c-costs', cChecks);
+
+  const sm = mountShiftMove(document.getElementById('shiftmove'));
+  const mChecks = [];
+  sm.setPrice(13);
+  const atStart = sm.values();
+  sm.setPrice(8);
+  const afterPrice = sm.values();
+  mChecks.push(['own price alone never shifts the curve', !afterPrice.shifted]);
+  mChecks.push(['own price does change quantity demanded', afterPrice.q > atStart.q]);
+  mChecks.push(['and it is reported as a movement', afterPrice.kind === 'movement']);
+  document.querySelector('#w-shift-move .wg-det-btn').click();
+  const afterDet = sm.values();
+  mChecks.push(['a determinant does shift the curve', afterDet.shifted]);
+  mChecks.push(['and it is reported as a shift', afterDet.kind === 'shift']);
+  sm.setSide('supply');
+  mChecks.push(['the supply side offers six determinants, in her order',
+    document.querySelectorAll('#w-shift-move .wg-det-btn').length === 6]);
+  sm.setSide('demand');
+  report('c-shiftmove', mChecks);
+
+  const sorter = mountDetSorter(document.getElementById('sorter'));
+  const rChecks = [];
+  const dirId = (d) => (d > 0 ? 'right' : d < 0 ? 'left' : 'none');
+
+  const first = sorter.current();
+  sorter.answer(first.bin, dirId(first.dir));
+  rChecks.push(['a fully correct answer scores', sorter.state.score.right === 1]);
+
+  // Right determinant, wrong direction must be scored apart from plain wrong: a student who
+  // consistently lands here has a specific, fixable problem.
+  document.querySelector('#sorter .sorter-actions .btn').click();
+  const second = sorter.current();
+  const wrongWay = second.dir === 0 ? 'left' : dirId(-second.dir);
+  sorter.answer(second.bin, wrongWay);
+  rChecks.push(['right determinant with the wrong direction is scored separately',
+    sorter.state.score.binOnly === 1 && sorter.state.score.right === 1]);
+
+  // Every scenario must name a bin that actually exists on the relevant list, or the drill
+  // asks for an answer it will never accept.
+  const demandBins = [...document.querySelectorAll('#sorter .sorter-bins .sorter-bin')].map(n => n.textContent);
+  let allValid = true;
+  let seen = 0;
+  for (let i = 0; i < 40; i++) {
+    const s = sorter.current();
+    if (s.side === 'demand') { seen++; if (!demandBins.includes(s.bin)) allValid = false; }
+    const btn = document.querySelector('#sorter .sorter-actions .btn');
+    if (!btn) break;
+    if (btn.textContent === 'Check') sorter.answer(s.bin, dirId(s.dir));
+    document.querySelector('#sorter .sorter-actions .btn').click();
+  }
+  rChecks.push([`every demand scenario names a bin the widget offers (${seen} checked)`,
+    allValid && seen >= 10]);
+  report('c-sorter', rChecks);
+
+  const tm = mountTwoMarket(document.getElementById('twomarket'));
+  const wChecks = [];
+  tm.setScenario('cars');
+  tm.setPrice(14);
+  let tv = tm.values();
+  wChecks.push(['a substitute moves the demand curve', tv.curveThatShifts === 'demand']);
+  wChecks.push(['new cars dearer sends used-car demand right', tv.shiftsRight]);
+  tm.setScenario('cooling');
+  tm.setPrice(14);
+  tv = tm.values();
+  wChecks.push(['an input moves the supply curve', tv.curveThatShifts === 'supply']);
+  wChecks.push(['a dearer input sends supply left', !tv.shiftsRight]);
+  tm.setScenario('tuition');
+  tm.setPrice(14);
+  tv = tm.values();
+  wChecks.push(['a dearer complement sends demand left', !tv.shiftsRight]);
+
+  // The shifted curve must be renamed, not just redrawn — the instructor grades the name.
+  tm.setScenario('cars');
+  tm.setPrice(14);
+  const targetLabels = [...document.querySelectorAll('#w-two-target .cv-label')].map(n => n.textContent);
+  wChecks.push([`the shifted curve is renamed D₂ (${targetLabels.join(' ')})`,
+    targetLabels.includes('D₂') && targetLabels.includes('D₁')]);
+  wChecks.push(['the source panel never shifts, whatever the price',
+    [...document.querySelectorAll('#w-two-source .cv-label')].every(n => !n.textContent.includes('₂'))]);
+
+  tm.setPrice(10);
+  report('c-twomarket', wChecks);
+</script>
+</body>
+</html>

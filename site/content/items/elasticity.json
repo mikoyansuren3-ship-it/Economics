@@ -1,0 +1,2756 @@
+{
+ "v": 2,
+ "unit": "elasticity",
+ "items": [
+  {
+   "id": "m5.cls.q091",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "When economists say \"elasticity,\" the mental shorthand is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Flexibility — how easily a firm can change what it makes",
+      "feedback": "The rubber-band picture makes \"flexible\" feel right, but elasticity is a measured ratio of two percentage changes, not a producer's ability to adjust."
+     },
+     {
+      "id": "o2",
+      "text": "Responsiveness — how much quantity reacts to a price move",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Profitability — how much margin the seller keeps on each sale",
+      "feedback": "Elasticity says nothing about margin. A firm can face elastic demand and still be highly profitable; the two are separate questions."
+     },
+     {
+      "id": "o4",
+      "text": "Scarcity — how limited the good is relative to wants",
+      "feedback": "Scarcity is why economics exists at all. Elasticity is narrower: it measures the size of the quantity reaction to a price change."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Whenever you see elasticity, think responsiveness.",
+    "steps": [
+     {
+      "t": "Elasticity is a measurement, and what it measures is the size of a reaction."
+     },
+     {
+      "t": "Price elasticity of demand asks one thing: price moved by some percentage, so by what percentage did quantity demanded move?"
+     },
+     {
+      "t": "The number is large when buyers react hard and small when they barely react. That is the whole idea in one word."
+     },
+     {
+      "t": "Flexibility, profitability and scarcity are separate ideas. None of them is a ratio of two percentage changes."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The word is borrowed from physics, but the economic question behind it is always \"how much does the buyer react?\"",
+     "reveals": "orient"
+    },
+    {
+     "t": "Every elasticity in this module is a ratio: percentage change in a quantity divided by percentage change in whatever caused it.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Read the four words as answers to \"what does the number measure?\" Three describe a firm or a market condition; one describes buyer reaction.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q091"
+   }
+  },
+  {
+   "id": "m5.cls.q092",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Price elasticity of demand measures the responsiveness of quantity demanded to a change in:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Consumer income, which shifts the whole demand curve",
+      "feedback": "That is income elasticity. Price elasticity of demand holds income constant and moves only the good's own price."
+     },
+     {
+      "id": "o2",
+      "text": "The good's own price, with everything else held fixed",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A substitute's price, which is what cross elasticity tracks",
+      "feedback": "A rival good's price is measured by cross elasticity. Price elasticity of demand keeps other prices fixed."
+     },
+     {
+      "id": "o4",
+      "text": "Production cost, which sits on the supply side instead",
+      "feedback": "Cost moves the supply curve. Price elasticity of demand is about how buyers respond to the price they face."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Own price. Income and cross elasticity cover the other two demand-side variables; cost belongs to supply.",
+    "steps": [
+     {
+      "t": "Every elasticity is named after the variable in its denominator — the thing that changed."
+     },
+     {
+      "t": "Price elasticity of demand puts the good's own price there, so income, other goods' prices and costs are all held fixed."
+     },
+     {
+      "t": "In Module 2 terms, an own-price change is a movement along the demand curve. Income and a substitute's price shift the curve, and those get income and cross elasticity."
+     },
+     {
+      "t": "Production cost is a supply-side variable. It moves the supply curve; it is not a buyer's reaction."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Three of the four variables listed belong to a different elasticity or to the supply side. Find the one that moves you along a single demand curve.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Price elasticity of demand = %ΔQD ÷ %Δ in the price of that same good. Income and other goods' prices each get their own elasticity.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Sort the options with Module 2's split: which one causes a movement along the demand curve, which two cause shifts, and which one is not on the demand side at all.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q092"
+   }
+  },
+  {
+   "id": "m5.cls.q093",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Demand is elastic when:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Quantity demanded changes by a larger percentage than price",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "The percentage change in quantity is the smaller of the two",
+      "feedback": "That is the definition of inelastic. Elastic is the other way round: the quantity percentage outruns the price percentage."
+     },
+     {
+      "id": "o3",
+      "text": "Buyers do not change quantity at all when the price moves",
+      "feedback": "No reaction at all is perfectly inelastic, |Ed| = 0 — the far end of the scale from elastic."
+     },
+     {
+      "id": "o4",
+      "text": "The two percentage changes match exactly, so the ratio is 1",
+      "feedback": "Equal percentage changes make demand unit elastic. Elastic requires quantity to move proportionately more than price."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity is very responsive. Example: price up 10 percent, quantity down 20 percent.",
+    "steps": [
+     {
+      "t": "Write both changes as percentages so they can be compared: %ΔQD and %ΔP."
+     },
+     {
+      "t": "The three labels are decided by one comparison. Elastic: the quantity percentage is larger. Inelastic: it is smaller. Unit elastic: they are equal."
+     },
+     {
+      "t": "Numerically: price up 10%, quantity down 20% gives |Ed| = 20 ÷ 10 = 2, which is above 1."
+     },
+     {
+      "t": "So elastic is the case where quantity outruns price. Zero response and equal response are the two other cases on the same scale."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Two percentage changes are being compared. The label depends only on which of them is bigger.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Elastic, inelastic and unit elastic are the three cases of %ΔQD against %ΔP. Two are strict inequalities; one is an equality.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Test the options with numbers: price up 10%, quantity down 20%. That gives a ratio of 2, above the threshold of 1. Which of the four statements did those numbers satisfy?",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q093"
+   }
+  },
+  {
+   "id": "m5.cls.q094",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Demand is inelastic when:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Quantity moves proportionately more than price does",
+      "feedback": "That is elastic. Inelastic means the quantity reaction is the smaller of the two percentage changes."
+     },
+     {
+      "id": "o2",
+      "text": "Quantity moves proportionately less than price does",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The two percentage changes are equal in size",
+      "feedback": "Equal changes give unit elastic, |Ed| = 1 exactly. Inelastic is strictly below 1."
+     },
+     {
+      "id": "o4",
+      "text": "The demand curve is vertical, by definition",
+      "feedback": "A vertical curve is the extreme case, perfectly inelastic. Ordinary inelastic demand still slopes down — quantity just moves a little."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Example given: price up 10 percent, natural gas quantity down only 5 percent.",
+    "steps": [
+     {
+      "t": "Compare the two percentage changes, not the raw units or the dollar amounts."
+     },
+     {
+      "t": "Inelastic is the case where quantity's percentage move is the smaller one."
+     },
+     {
+      "t": "Natural gas for heating: price up 10%, quantity demanded down 5%. |Ed| = 5 ÷ 10 = 0.5."
+     },
+     {
+      "t": "0.5 is below 1, so demand is inelastic. Vertical demand is the extreme version of this, not the definition of it."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Same comparison as elastic demand, read the other way. Which percentage change is the small one?",
+     "reveals": "orient"
+    },
+    {
+     "t": "Inelastic means |Ed| < 1, which happens when the quantity percentage is smaller than the price percentage.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Use the module's natural gas figures: price up 10%, quantity down 5%. Divide, and see which of the four statements that case fits.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q094"
+   }
+  },
+  {
+   "id": "m5.cls.q095",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Unit elastic demand means:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Quantity does not respond to a price change at all",
+      "feedback": "Zero response is perfectly inelastic. Unit elastic demand does respond — by exactly the same percentage as the price."
+     },
+     {
+      "id": "o2",
+      "text": "The percentage changes in quantity and price are equal",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Elasticity is zero, at the bottom end of the scale",
+      "feedback": "|Ed| = 0 is the perfectly inelastic end. Unit elastic sits at |Ed| = 1, the line between elastic and inelastic."
+     },
+     {
+      "id": "o4",
+      "text": "Exactly one unit of the good gets sold at the going price",
+      "feedback": "\"Unit\" here refers to the value 1 of the elasticity ratio, not to one unit of the good."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Example: price up 20 percent, quantity down 20 percent. The changes exactly offset.",
+    "steps": [
+     {
+      "t": "Unit elastic is the boundary case, so it is defined by an equality rather than an inequality."
+     },
+     {
+      "t": "Set %ΔQD equal to %ΔP: price up 20%, quantity demanded down 20%."
+     },
+     {
+      "t": "The ratio is 20 ÷ 20 = 1, so |Ed| = 1."
+     },
+     {
+      "t": "At that point the price effect and the quantity effect on total revenue cancel exactly, which is why the case gets its own name."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Elastic and inelastic are the two inequalities. This is the case sitting between them.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The classification threshold is |Ed| = 1, and unit elastic is the case that lands exactly on it.",
+     "reveals": "rule"
+    },
+    {
+     "t": "For the ratio %ΔQD ÷ %ΔP to come out at 1, ask what has to be true of the two percentages you put in.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q095"
+   }
+  },
+  {
+   "id": "m5.cls.q096",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "An elastic demand curve is drawn:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Steep, so quantity barely moves when price changes",
+      "feedback": "Steep is the inelastic picture: a big price change buys only a small quantity change."
+     },
+     {
+      "id": "o2",
+      "text": "Relatively flat: a small price move swings quantity a lot",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Vertical, with quantity fixed at every possible price",
+      "feedback": "Vertical is perfectly inelastic, |Ed| = 0 — the opposite extreme from elastic."
+     },
+     {
+      "id": "o4",
+      "text": "Upward sloping, with quantity rising alongside price",
+      "feedback": "An upward-sloping curve would break the law of demand. Elasticity describes how steeply a demand curve falls, not whether it falls."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Flat means a small price change produces a large quantity response.",
+    "steps": [
+     {
+      "t": "Draw two demand curves through the same point and drop the price by the same amount on each."
+     },
+     {
+      "t": "The flatter curve reaches a much larger quantity; the steeper one barely moves."
+     },
+     {
+      "t": "A large quantity response to a small price move is the elastic case, so elastic demand is drawn relatively flat."
+     },
+     {
+      "t": "One caution: on a single straight-line demand curve elasticity changes from point to point. Flat-versus-steep is a comparison between two curves over the same price range, not a definition of elasticity."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Picture the price axis dropping by one dollar and ask how far right the curve carries you.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Elastic means a large quantity response to a small price change. Now ask which shape produces that on a graph.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two of the options are extreme or impossible shapes. Between the remaining two, the one where a one-dollar drop sweeps out a wide stretch of quantity is the answer.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q096"
+   }
+  },
+  {
+   "id": "m5.cls.q097",
+   "v": 2,
+   "skill": "m5.cls",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "The rubber band analogy is used to illustrate:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Quantity for an elastic good stretches far when price moves",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Demand curves are physically curved instead of running straight",
+      "feedback": "The analogy is about how far quantity moves, not about the shape of the line. Most demand curves in this course are drawn straight."
+     },
+     {
+      "id": "o3",
+      "text": "Prices snap back to their original level after a shock",
+      "feedback": "Nothing in elasticity says a price returns to where it began. The stretch being described is in quantity, not in price."
+     },
+     {
+      "id": "o4",
+      "text": "Supply can be stretched to meet whatever buyers want",
+      "feedback": "Supply has its own elasticity, but the rubber band here is illustrating how buyers respond to a price change."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Elastic goods stretch a lot in quantity; inelastic goods barely budge — and the analogy stops there.",
+    "steps": [
+     {
+      "t": "The analogy: an elastic band stretches a long way under a small pull, while a stiff one hardly gives."
+     },
+     {
+      "t": "Translated into economics, a small price change pulls a large quantity change out of an elastic good, and almost none out of an inelastic one."
+     },
+     {
+      "t": "That is all it carries. The notes are explicit that this is only an analogy — elasticity has nothing to do with literal stretchiness, and the video's own point was to warn against taking it further."
+     },
+     {
+      "t": "So the analogy says nothing about the shape of the curve, about prices bouncing back, or about supply."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Ask what part of the picture is doing the stretching — the price, the quantity, or the line itself.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The analogy is standing in for the definition: elastic demand means a big quantity reaction to a small price change.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options attach the stretching to the wrong thing (the shape of the curve, the price, the seller). One attaches it to what elasticity actually measures.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q097"
+   }
+  },
+  {
+   "id": "m5.calc.q098",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "The formula for price elasticity of demand is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Change in price in dollars over the change in quantity in units",
+      "feedback": "Two errors in one: the ratio is upside down, and elasticity uses percentages so that the answer does not depend on the units."
+     },
+     {
+      "id": "o2",
+      "text": "Percentage change in quantity demanded over percentage change in price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Total revenue over quantity, which gives the revenue earned on each unit",
+      "feedback": "That is average revenue, which equals price. It measures money per unit, not responsiveness."
+     },
+     {
+      "id": "o4",
+      "text": "Price multiplied by quantity, which is total revenue itself",
+      "feedback": "That is total revenue. Elasticity tells you which way total revenue moves when price changes; it is not the revenue."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Ed = %change in QD divided by %change in P.",
+    "steps": [
+     {
+      "t": "Elasticity is a ratio, and the effect goes on top: quantity demanded is what responds."
+     },
+     {
+      "t": "Ed = %ΔQD ÷ %ΔP."
+     },
+     {
+      "t": "Both entries are percentages, so the units cancel and the result is a plain number with no dollars or units attached."
+     },
+     {
+      "t": "Compare its absolute value with 1 to classify. P × Q and TR ÷ Q are revenue formulas and answer different questions."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "One variable responds and one variable causes the response. Decide which of them belongs on top of the fraction.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Elasticity has to come out unit-free, so the top and the bottom must be expressed the same relative way — each change measured against the value it started from.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two of the options are revenue formulas rather than ratios of changes at all. Of the two that remain, one measures the changes in dollars and units instead of relative terms.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q098"
+   }
+  },
+  {
+   "id": "m5.calc.q099",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Ed is technically negative. What do you do with the sign when classifying?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Read a negative Ed as inelastic and a positive Ed as elastic, sign first",
+      "feedback": "Every price elasticity of demand is negative, so the sign cannot separate the two cases. The size does that."
+     },
+     {
+      "id": "o2",
+      "text": "Take the absolute value; the negative just reflects the law of demand",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Add 1 to it, so that the threshold sits conveniently at zero",
+      "feedback": "Nothing in the formula shifts by 1. You compare the absolute value with 1 directly."
+     },
+     {
+      "id": "o4",
+      "text": "Multiply by the price to cancel the sign before comparing",
+      "feedback": "Multiplying by price destroys the ratio and re-attaches units. Price never re-enters after the percentage changes are computed."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The negative sign just reflects the inverse relationship; classify on the absolute value.",
+    "steps": [
+     {
+      "t": "The law of demand makes price and quantity move in opposite directions, so one of the two percentage changes is always negative."
+     },
+     {
+      "t": "That guarantees Ed is negative for every ordinary good, which means the sign carries no information about the classification."
+     },
+     {
+      "t": "So classify on |Ed|: below 1 is inelastic, above 1 is elastic, exactly 1 is unit elastic."
+     },
+     {
+      "t": "Do not carry the habit into the other elasticities. For cross and income elasticity the sign is the whole answer — positive cross elasticity means substitutes, negative means complements."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Ask first why the sign is there at all. If it comes out negative every single time, how much can it be telling you?",
+     "reveals": "orient"
+    },
+    {
+     "t": "Classification compares the size of the elasticity with the threshold of 1. Once the sign is known to be the same every time, size is the only thing left to read.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three of the options change the number itself. The right move leaves the magnitude alone and only discards information you already knew was coming.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q099"
+   }
+  },
+  {
+   "id": "m5.calc.q100",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Why does elasticity use percentage changes rather than dollar changes?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Percentages are quicker to work out than dollar differences",
+      "feedback": "Percentages are extra arithmetic, not less. The payoff is that the answer no longer depends on the starting price or on the units."
+     },
+     {
+      "id": "o2",
+      "text": "The same $1 move is huge off a $1 price and trivial off $100",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Dollar amounts differ across countries and cannot be compared",
+      "feedback": "Currency is not the problem. Even within one currency, $1 off a $1 price and $1 off a $100 price are not the same shock."
+     },
+     {
+      "id": "o4",
+      "text": "It is an accounting convention carried over from bookkeeping",
+      "feedback": "It is not a convention. Dollar-based ratios would make gum and textbooks incomparable and would change if you quoted prices in cents."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Gum from $1 to $2 is a 100 percent jump; a textbook from $100 to $101 is a 1 percent jump.",
+    "steps": [
+     {
+      "t": "Take a $1 price increase and ask what it means in two different markets."
+     },
+     {
+      "t": "Gum from $1 to $2 is a 100% increase. A textbook from $100 to $101 is a 1% increase."
+     },
+     {
+      "t": "The same dollar change is a completely different shock to the buyer, so a dollars-based ratio could not be compared across goods."
+     },
+     {
+      "t": "Percentages also make the number unit-free: it does not matter whether quantity is counted in packs or in cases, or price in dollars or in cents."
+     },
+     {
+      "t": "That is why elasticity comes out as a plain number that can be compared with 1 and with other goods."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The question is about comparability. Ask whether a $1 change means the same thing to a buyer of gum and to a buyer of a textbook.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A percentage change divides by the starting value, which strips out both the scale of the price and the units it is quoted in.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Work the two cases: $1 → $2 and $100 → $101. Both are a one-dollar rise. Compute each as a percentage and compare the two figures.",
+     "reveals": "setup"
+    },
+    {
+     "t": "One comes out at 100% and the other at 1%. Now ask which of the four options that gap supports.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q100"
+   }
+  },
+  {
+   "id": "m5.calc.q101",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "The critical threshold for classifying elasticity is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A value of 0, where quantity stops responding to price",
+      "feedback": "Zero is the perfectly inelastic extreme, not the dividing line. Classification turns on a different number."
+     },
+     {
+      "id": "o2",
+      "text": "An absolute value of 1 separates elastic from inelastic",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A value of 100, because elasticity is read as a percent",
+      "feedback": "Elasticity is a ratio of two percentages, so the percent signs cancel. The result is a plain number."
+     },
+     {
+      "id": "o4",
+      "text": "Whatever the current price is, since the scale moves",
+      "feedback": "Elasticity is unit-free by construction. It gets compared with the same threshold whatever the good costs."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Below 1 is inelastic, above 1 is elastic, exactly 1 is unit elastic.",
+    "steps": [
+     {
+      "t": "Elasticity comes out as a plain number, and classification needs one cut point on the number line."
+     },
+     {
+      "t": "The cut sits where the quantity percentage exactly matches the price percentage — the unit elastic case."
+     },
+     {
+      "t": "Below that point quantity moves proportionately less (inelastic); above it quantity moves proportionately more (elastic)."
+     },
+     {
+      "t": "Zero and infinity are the endpoints of the same scale, not the dividing line between the two labels."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The threshold has to be the value where elastic turns into inelastic. So ask what is happening at the exact changeover.",
+     "reveals": "orient"
+    },
+    {
+     "t": "At the changeover the two percentage changes are equal, so their ratio takes one particular value.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Compute the ratio for a case where price rises 20% and quantity falls 20%. Whatever that comes out to is the threshold.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q101"
+   }
+  },
+  {
+   "id": "m5.calc.q102",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A 10 percent price rise causes a 7 percent fall in smoking. Ed is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "-1.43, elastic, from dividing the 10% price move by the 7%",
+      "feedback": "The ratio is flipped. Quantity goes on top: −7% ÷ +10%, not 10 ÷ 7."
+     },
+     {
+      "id": "o2",
+      "text": "-0.7, inelastic, since 0.7 is below the threshold of 1",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "-7, elastic, from using the raw 7 rather than a ratio",
+      "feedback": "That is the quantity change on its own. Elasticity divides it by the 10% price change."
+     },
+     {
+      "id": "o4",
+      "text": "-0.07, inelastic, from dividing 0.07 by 10 instead",
+      "feedback": "The 7% was converted to a decimal but the 10% was left as 10. Use both in the same form: −7 ÷ 10."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Minus 7 divided by plus 10 gives -0.7, and 0.7 is less than 1, so inelastic.",
+    "steps": [
+     {
+      "t": "Identify the two percentage changes: quantity demanded −7%, price +10%."
+     },
+     {
+      "t": "Ed = %ΔQD ÷ %ΔP = −7 ÷ 10."
+     },
+     {
+      "t": "That gives −0.7. The minus sign is just the law of demand showing up."
+     },
+     {
+      "t": "Take the absolute value: 0.7 is less than 1, so cigarette demand over this range is inelastic."
+     },
+     {
+      "t": "That is why a cigarette tax collects so well: a 10% price rise sheds only 7% of the volume."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Both figures are already percentages, so no conversion is needed. The only decisions are which one goes on top and what to do with the sign.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Ed = %ΔQD ÷ %ΔP, then classify on |Ed| against 1.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Substitute: the numerator is −7 and the denominator is +10.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Carry out that division, then compare the size of the result with 1 to pick the label.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q102"
+   }
+  },
+  {
+   "id": "m5.calc.q103",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "If the absolute value of Ed is 2.5, demand is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Inelastic, because 2.5 is a small number in absolute terms",
+      "feedback": "Size alone does not decide it; the comparison with 1 does. 2.5 sits above 1, so quantity outruns price."
+     },
+     {
+      "id": "o2",
+      "text": "Elastic, because 2.5 is greater than the threshold of 1",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Unit elastic, because the two changes must be equal here",
+      "feedback": "Unit elastic is |Ed| = 1 exactly. At 2.5 quantity moves 2.5% for every 1% price move."
+     },
+     {
+      "id": "o4",
+      "text": "Perfectly inelastic, because quantity is fixed at 2.5 units",
+      "feedback": "That case is |Ed| = 0, and 2.5 is not a quantity — it is the ratio of two percentage changes."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Greater than 1 means quantity reacts more than price.",
+    "steps": [
+     {
+      "t": "The absolute value is handed to you, so there is nothing to compute — only a comparison to make."
+     },
+     {
+      "t": "The threshold is 1."
+     },
+     {
+      "t": "2.5 is above 1, which means quantity demanded moves 2.5% for every 1% the price moves."
+     },
+     {
+      "t": "A quantity reaction proportionately larger than the price change is the elastic case."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "No formula is needed here. The elasticity has already been computed and the sign already removed.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Classification is one comparison: |Ed| against 1.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Put 2.5 next to 1 and decide which side it falls on, then read off the matching label.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q103"
+   }
+  },
+  {
+   "id": "m5.calc.q104",
+   "v": 2,
+   "skill": "m5.calc",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Adult smokers versus youth smokers: whose demand is more inelastic?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Youth, because their smaller budgets make them react less to a price rise",
+      "feedback": "A tight budget works the other way. The same price rise takes a bigger share of a young smoker's money, so their quantity falls more — the more elastic response."
+     },
+     {
+      "id": "o2",
+      "text": "Adults, with more disposable income and a longer, stronger habit",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Neither, because both groups respond identically to a tax",
+      "feedback": "The two groups differ in income and in how entrenched the addiction is, and both of those move elasticity."
+     },
+     {
+      "id": "o4",
+      "text": "Both are elastic, because cigarettes are a discretionary good",
+      "feedback": "Addiction makes cigarette demand inelastic overall — the worked case gives |Ed| = 0.7. The question is which group sits further toward that end."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Adult demand responds even less to a price change than youth demand.",
+    "steps": [
+     {
+      "t": "Ask which group has more room to absorb a price rise without changing behaviour."
+     },
+     {
+      "t": "Adults have more disposable income, so the same price rise takes a smaller share of what they can spend."
+     },
+     {
+      "t": "Adults have also been smoking longer, so the addiction is more entrenched and the habit is harder to drop."
+     },
+     {
+      "t": "Both forces push the same way: adult quantity moves less for a given price change, so adult demand is the more inelastic of the two."
+     },
+     {
+      "t": "Youth demand is still inelastic in absolute terms — just less so, which is why price-based policy bites hardest on young smokers."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "More inelastic means the group whose smoking barely changes when the price goes up. Two things about a buyer make that true.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Two determinants apply: the share of income the purchase takes, and how few acceptable substitutes the buyer has — which addiction reduces to almost none.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Apply both determinants to each group and find the group that comes out less responsive on both counts at once.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q104"
+   }
+  },
+  {
+   "id": "m5.det.q105",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which is one of the four determinants of elasticity?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Government regulation of how the market is allowed to operate",
+      "feedback": "Regulation can change price or supply, but it is not on the list of four: necessity versus luxury, share of income, substitutes, and time."
+     },
+     {
+      "id": "o2",
+      "text": "Availability of close substitutes buyers can switch to",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The number of producers competing in the market",
+      "feedback": "Counting sellers is a market-structure question from later modules. Elasticity is about the alternatives the buyer sees."
+     },
+     {
+      "id": "o4",
+      "text": "The level of the good's own price at the moment",
+      "feedback": "Price is the variable being changed, not a determinant of how strongly buyers react to that change."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The four are necessity vs. luxury, share of income, availability of substitutes, and time.",
+    "steps": [
+     {
+      "t": "The list has exactly four entries: necessity versus luxury, share of income, availability of close substitutes, and time."
+     },
+     {
+      "t": "Substitutes is the one that appears here: the more places a buyer can go instead, the harder they react to a price rise."
+     },
+     {
+      "t": "Regulation, the number of producers and the current price level all matter to markets, but none of them is on the list."
+     },
+     {
+      "t": "Knowing what is off the list matters as much as knowing what is on it — the off-list items are the standard quiz distractors."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Recite the list of four before looking at the options. Three of these will not be on it.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The list covers whether the buyer can do without the good, how big a bite it takes out of income, what else they could buy instead, and how long they have to adjust.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Match each option against those four ideas. Three of them describe the seller's side of the market or the price itself; one describes the buyer's alternatives.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q105"
+   }
+  },
+  {
+   "id": "m5.det.q106",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Which is NOT one of the four determinants?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Whether the good is a necessity or a luxury",
+      "feedback": "That one is on the list: necessities are inelastic, luxuries elastic. The odd one out involves complements."
+     },
+     {
+      "id": "o2",
+      "text": "The time buyers have to adjust their habits",
+      "feedback": "Time is on the list — more time to adjust means more elastic. Look for the option that swaps a real determinant for its opposite."
+     },
+     {
+      "id": "o3",
+      "text": "Availability of close complements to the good",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "The share of income the good takes up",
+      "feedback": "Budget share is on the list: the bigger the share, the more elastic. The trap answer changes one word of another real determinant."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Complements are the trap. The real factor is substitutes.",
+    "steps": [
+     {
+      "t": "Recite the four: necessity versus luxury, share of income, availability of close substitutes, and time."
+     },
+     {
+      "t": "Three of the options are on that list, essentially word for word."
+     },
+     {
+      "t": "The fourth swaps substitutes for complements. Substitutes count; complements do not."
+     },
+     {
+      "t": "Complements are not irrelevant to economics — they are how cross elasticity classifies goods — but they are not a determinant of price elasticity."
+     },
+     {
+      "t": "This exact swap is a live quiz distractor. The notes record that it was caught mid-quiz once already."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Three options will match the list exactly and one will be a near-miss. Look for the word that has been switched.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The four are: necessity versus luxury, share of income spent, availability of close substitutes, and time to adjust.",
+     "reveals": "rule"
+    },
+    {
+     "t": "One option names a related-goods idea that belongs to cross elasticity rather than to the determinants list, and it is the opposite of the related-goods idea that is on the list.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q106"
+   }
+  },
+  {
+   "id": "m5.det.q107",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Government regulation belongs where in the elasticity framework?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "On the list of four, alongside time and budget share",
+      "feedback": "The four are necessity versus luxury, share of income, substitutes, and time. Regulation is not one of them."
+     },
+     {
+      "id": "o2",
+      "text": "Outside the four determinants, though it can move price or supply",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "First on the list, as the strongest single determinant",
+      "feedback": "It is not on the list at all, let alone first. Regulation acts on price and supply, not on how sharply buyers react."
+     },
+     {
+      "id": "o4",
+      "text": "Relevant only under monopoly, where a single seller sets the price",
+      "feedback": "Regulation shows up in every market structure, and in none of them does it become a determinant of elasticity."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Regulation is a common quiz distractor: it moves prices and supply without changing how responsive buyers are.",
+    "steps": [
+     {
+      "t": "Check the item against the list of four: necessity versus luxury, share of income, close substitutes, time."
+     },
+     {
+      "t": "Regulation is not there, and the notes name it explicitly as something that is not on the list."
+     },
+     {
+      "t": "Regulation can still change a market. A price cap changes the price; a licensing rule changes supply."
+     },
+     {
+      "t": "Neither of those is the same thing as changing how sharply buyers respond to a price change, which is what a determinant of elasticity has to do."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Two different questions are in play: what moves a market, and what makes buyers more or less responsive. Regulation clearly does one of them.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A determinant of elasticity has to change the size of the buyer's quantity reaction. The four that do are necessity versus luxury, budget share, substitutes, and time.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Decide whether regulation is on that list, then pick the option that also gets right what regulation does do.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q107"
+   }
+  },
+  {
+   "id": "m5.det.q108",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Necessities tend to have demand that is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Elastic, because buyers cut back sharply on the price rise",
+      "feedback": "That is the luxury case. A necessity like heating gas gets bought anyway: the module's figures are price up 10%, quantity down 5%."
+     },
+     {
+      "id": "o2",
+      "text": "Inelastic, because buyers keep buying nearly as much",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Unit elastic, because the two changes offset exactly",
+      "feedback": "Unit elastic would need the quantity drop to match the price rise percentage for percentage. Necessities fall well short of that."
+     },
+     {
+      "id": "o4",
+      "text": "Perfectly elastic, because any price rise ends all sales",
+      "feedback": "Perfectly elastic means buyers walk away entirely at the smallest increase — the opposite of how people treat a necessity."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Natural gas for heating: price rises, quantity demanded drops only a little.",
+    "steps": [
+     {
+      "t": "A necessity is something a buyer keeps consuming because there is no comfortable way to do without it."
+     },
+     {
+      "t": "So when the price rises, quantity demanded falls only a little."
+     },
+     {
+      "t": "Natural gas for heating: price up 10%, quantity demanded down about 5%, giving |Ed| = 0.5."
+     },
+     {
+      "t": "Anything below 1 is inelastic. Prescription medication, electricity and basic food items sit in the same category."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Picture your own reaction to a heating bill going up in January. How much less heat do you buy?",
+     "reveals": "orient"
+    },
+    {
+     "t": "Necessity versus luxury is one of the four determinants: necessities are inelastic, luxuries elastic.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Use the module's natural gas numbers — price up 10%, quantity down 5% — and see which label that ratio earns.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q108"
+   }
+  },
+  {
+   "id": "m5.det.q109",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "In this module's examples, cowboy boots stand for:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "An inelastic necessity, bought whatever the price does",
+      "feedback": "Nobody has to own cowboy boots. Discretionary purchases get postponed when the price rises, which is the elastic case."
+     },
+     {
+      "id": "o2",
+      "text": "An elastic luxury, bought only when the price feels right",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "One half of a complement pair, used with another good",
+      "feedback": "Complements are pairs like hot dogs and ketchup, and they belong to cross elasticity. This example is about necessity versus luxury."
+     },
+     {
+      "id": "o4",
+      "text": "Inferior-good territory: bought less as income rises",
+      "feedback": "Inferior goods are defined by the income response, not the price response. Boots appear here as a luxury."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Price up, quantity demanded drops a lot, because the purchase is discretionary.",
+    "steps": [
+     {
+      "t": "Sort the good first: is it something a buyer must have, or something they choose to have?"
+     },
+     {
+      "t": "Cowboy boots are discretionary. A buyer can keep wearing the shoes they already own."
+     },
+     {
+      "t": "So a price rise sends a large fraction of buyers away, and quantity demanded drops sharply — the elastic case."
+     },
+     {
+      "t": "It is the deliberate mirror of natural gas, which is the module's necessity example on the inelastic side."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The example is paired against natural gas. Ask what makes boots the opposite kind of purchase.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Necessity versus luxury is the determinant in play, and the two sides of that pair carry opposite elasticity labels.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Decide which side of that pair boots fall on, then attach the label that side carries. Two of the options describe income or related-goods ideas instead of this determinant.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q109"
+   }
+  },
+  {
+   "id": "m5.det.q110",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Goods that take a larger share of your budget tend to be:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "More inelastic, because you need the good regardless",
+      "feedback": "This is the most common reversal in the module. A 10% rise on rent costs real money, so buyers shop around; a 10% rise on toothpicks is invisible."
+     },
+     {
+      "id": "o2",
+      "text": "More elastic, because the price rise costs real money",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Unit elastic, because spending stays exactly constant",
+      "feedback": "Nothing forces spending to stay constant. Budget share pushes elasticity up; it does not pin it at 1."
+     },
+     {
+      "id": "o4",
+      "text": "Unaffected, because budget share is not a determinant",
+      "feedback": "Share of income is one of the four determinants, and it points toward more elastic."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Steak and rent are elastic; after-dinner mints and toothpicks are inelastic.",
+    "steps": [
+     {
+      "t": "Ask how much money is actually at stake when the price of the good rises 10%."
+     },
+     {
+      "t": "Rent or steak: 10% is a large sum, so buyers shop around, trade down, or buy less."
+     },
+     {
+      "t": "After-dinner mints or toothpicks: 10% is pennies, so nobody changes their behaviour."
+     },
+     {
+      "t": "A bigger share of income means a bigger reaction, which means more elastic."
+     },
+     {
+      "t": "Students reverse this one more than any other determinant, because \"big purchase\" sounds like \"important\" and importance sounds inelastic."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Convert the percentage into dollars before deciding. A 10% rise on a $1,500 rent is not the same event as a 10% rise on a $2 box of toothpicks.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Share of income is one of the four determinants, and it has a direction: bigger share means more responsive buyers.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask which of those two price rises would actually make you change your behaviour, then match that reaction to a label.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q110"
+   }
+  },
+  {
+   "id": "m5.det.q111",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Steak versus after-dinner mints illustrates which determinant?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Time horizon, since diners adjust habits slowly",
+      "feedback": "Nothing in the comparison changes the time horizon. Both items are bought at the same meal on the same evening."
+     },
+     {
+      "id": "o2",
+      "text": "Share of income, since one of them dominates the bill",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Necessity versus luxury, since both feel essential",
+      "feedback": "That is the point the example defuses: both can feel essential to the meal, and it still does not separate them. The size of the line on the bill does."
+     },
+     {
+      "id": "o4",
+      "text": "Availability of substitutes, since both have close ones",
+      "feedback": "Substitutes exist for both. The contrast being drawn is between a large charge and a rounding error."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Both may feel essential to the meal, but only one is a big share of the budget.",
+    "steps": [
+     {
+      "t": "Both items are food at the same meal, so necessity versus luxury does not cleanly separate them — a diner can call either one essential to the experience."
+     },
+     {
+      "t": "Both have substitutes, and neither involves any change in the time available to adjust."
+     },
+     {
+      "t": "What does differ is size: the steak is most of the bill, the mints are a rounding error."
+     },
+     {
+      "t": "That is the share-of-income determinant, and it makes the steak the more elastic of the two."
+     },
+     {
+      "t": "A 10% rise on a $40 steak is $4 and gets noticed. A 10% rise on a 50-cent mint is a nickel and does not."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Four determinants are on offer. Ask which one actually differs between these two items — three of them do not.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The list covers whether the buyer can do without the good, how big a bite it takes out of a budget, what else they could buy instead, and how long they have to adjust.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Price the two items out: a steak is tens of dollars, a mint is cents. Then find the determinant that gap belongs to.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q111"
+   }
+  },
+  {
+   "id": "m5.det.q112",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "\"Shoes\" as a broad category versus \"black high-top basketball shoes\" illustrates that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A category is elastic; a specific product inside it is inelastic",
+      "feedback": "Reversed. There is no substitute for shoes in general, so the category is inelastic; there are dozens of substitutes for one style, so the specific product is elastic."
+     },
+     {
+      "id": "o2",
+      "text": "A category is inelastic; a specific product inside it is elastic",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Both are perfectly elastic, since footwear has many sellers",
+      "feedback": "Perfectly elastic means buyers abandon the good entirely at any price rise. Nobody stops wearing shoes when shoe prices go up."
+     },
+     {
+      "id": "o4",
+      "text": "Elasticity does not depend on how the good is defined",
+      "feedback": "It depends heavily. Widening or narrowing the definition changes how many substitutes the buyer has, and substitutes are one of the four determinants."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "There is no substitute for shoes in general, but plenty of substitutes for one specific style.",
+    "steps": [
+     {
+      "t": "Elasticity depends on the substitutes the buyer can see, so it depends on where you draw the boundary around the good."
+     },
+     {
+      "t": "Shoes as a category: nothing substitutes for wearing shoes, so a general rise in shoe prices barely changes total shoe purchases — inelastic."
+     },
+     {
+      "t": "Black high-top basketball shoes: a shelf full of near-identical alternatives, so a price rise on that one style sends buyers to the next box — elastic."
+     },
+     {
+      "t": "Same footwear, opposite classifications, purely because of how the good was defined."
+     },
+     {
+      "t": "Always check the boundary the question drew before classifying anything."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Ask the substitution question twice: once for shoes in general, once for one specific style.",
+     "reveals": "orient"
+    },
+    {
+     "t": "More close substitutes means more elastic. That is the determinant doing all the work here.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Count alternatives on each side: how many alternatives to wearing shoes at all, versus how many alternatives to one particular basketball shoe. Then attach a label to each.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q112"
+   }
+  },
+  {
+   "id": "m5.det.q113",
+   "v": 2,
+   "skill": "m5.det",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "All goods are more elastic in the long run because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Prices tend to drift upward over long stretches of calendar time",
+      "feedback": "Inflation is a different story. Elasticity rises with time because buyers can rearrange their lives, not because prices trend."
+     },
+     {
+      "id": "o2",
+      "text": "Time lets buyers find substitutes and change their habits",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Incomes grow, so buyers can afford more of everything",
+      "feedback": "How purchases respond to income is income elasticity. The long-run point here is about having time to substitute."
+     },
+     {
+      "id": "o4",
+      "text": "Supply turns vertical once the capital stock is fixed",
+      "feedback": "This is a statement about demand. Supply also gets more elastic with time, and it does not turn vertical."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Gasoline: stuck with your commute in the short run, carpooling or a fuel-efficient car in the long run.",
+    "steps": [
+     {
+      "t": "Short run and long run differ in one thing: how much of your life you have had a chance to rearrange."
+     },
+     {
+      "t": "Gasoline in the short run: same job, same commute, same car. The price rises and you buy nearly the same amount."
+     },
+     {
+      "t": "Gasoline in the long run: carpool, move closer, or buy a fuel-efficient car. Each of those is a substitution the short run did not allow."
+     },
+     {
+      "t": "More substitution possibilities means a bigger quantity response, so every good is more elastic in the long run."
+     },
+     {
+      "t": "Time is on the list of four determinants precisely because it feeds the substitutes determinant."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Ask what a buyer can do after a year that they could not do the week the price changed.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Time is one of the four determinants, and it works through another one of them rather than on its own.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Take gasoline: list what is fixed in the short run (job, commute, car) and what becomes changeable later. Then name the determinant that unlocks.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q113"
+   }
+  },
+  {
+   "id": "m5.rev.q115",
+   "v": 2,
+   "skill": "m5.rev",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "If demand is inelastic, a firm wanting to raise total revenue should:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Lower price, since the extra volume more than pays for it",
+      "feedback": "That is the elastic prescription. With inelastic demand the extra units are too few to make up for the lower price charged on every unit."
+     },
+     {
+      "id": "o2",
+      "text": "Raise price, since quantity falls by proportionately less",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Hold price, since revenue cannot be changed either way",
+      "feedback": "TR = P × Q, and a price change moves both factors. With inelastic demand the price effect wins, so revenue does change."
+     },
+     {
+      "id": "o4",
+      "text": "Leave the market, since inelastic demand is unprofitable",
+      "feedback": "Inelastic demand is the comfortable case for a seller — the electric company's position. It says nothing about costs or profitability."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity barely falls, so the price gain wins. This is the electric company.",
+    "steps": [
+     {
+      "t": "Total revenue is P × Q, so a price rise pulls the two factors in opposite directions."
+     },
+     {
+      "t": "Inelastic means the quantity loss is proportionately smaller than the price gain."
+     },
+     {
+      "t": "Say price rises 10% and quantity falls 5%: revenue ends up roughly 5% higher."
+     },
+     {
+      "t": "So raising price raises revenue whenever |Ed| < 1."
+     },
+     {
+      "t": "This is the electric company's situation: a necessity, few substitutes, and a modest share of most budgets."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Revenue has two moving parts. A price change helps one of them and hurts the other, so the question is which effect is bigger.",
+     "reveals": "orient"
+    },
+    {
+     "t": "TR = P × Q. Inelastic means %ΔQ is smaller than %ΔP, so the price effect dominates.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Try it: price +10%, quantity −5%. Work out which direction revenue moves, then say what the firm should do to get it.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q115"
+   }
+  },
+  {
+   "id": "m5.rev.q116",
+   "v": 2,
+   "skill": "m5.rev",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "If demand is elastic, a firm wanting to raise total revenue should:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Raise price, since every unit sold then brings in more money",
+      "feedback": "Each unit brings more, but you sell proportionately far fewer of them. With elastic demand the volume loss outweighs the price gain."
+     },
+     {
+      "id": "o2",
+      "text": "Lower price, since quantity rises by proportionately more",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Hold price, since the two effects always cancel out",
+      "feedback": "They cancel only at unit elastic, |Ed| = 1. Above 1 the quantity effect dominates."
+     },
+     {
+      "id": "o4",
+      "text": "Cut output, since fewer units keep the price high",
+      "feedback": "Restricting output is the same as moving up the demand curve to a higher price, and with elastic demand that shrinks revenue."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity rises more than proportionally, so volume wins. This is the airlines.",
+    "steps": [
+     {
+      "t": "Total revenue is P × Q, and elasticity decides which factor wins when price moves."
+     },
+     {
+      "t": "Elastic means the quantity response is proportionately larger than the price change."
+     },
+     {
+      "t": "Cut price 10% and quantity rises, say, 20%: revenue ends up roughly 10% higher."
+     },
+     {
+      "t": "So cutting price raises revenue whenever |Ed| > 1. That is the airline seat-sale logic."
+     },
+     {
+      "t": "Run the rule backwards too, because that is how it gets tested: a firm raised its price and revenue fell, so the demand it faced must have been elastic."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Same two moving parts as the inelastic case, with the winner swapped. Decide which effect is larger before choosing a direction.",
+     "reveals": "orient"
+    },
+    {
+     "t": "TR = P × Q. Elastic means %ΔQ exceeds %ΔP, so the quantity effect dominates.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Try it: price −10%, quantity +20%. Work out which way revenue moves, then say which price move a firm should make.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q116"
+   }
+  },
+  {
+   "id": "m5.rev.q117",
+   "v": 2,
+   "skill": "m5.rev",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Electric companies raise prices and airlines cut them. Both can be correct because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "One is regulated and the other competes freely",
+      "feedback": "Regulation is not what drives the recommendation. Even unregulated, a seller facing inelastic demand raises revenue by raising price."
+     },
+     {
+      "id": "o2",
+      "text": "Each faces a different elasticity, so each rule differs",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Airlines carry higher costs and must chase volume",
+      "feedback": "Costs decide whether the revenue is worth having. Which direction to move price for more revenue depends only on elasticity."
+     },
+     {
+      "id": "o4",
+      "text": "Electricity is a public good, so pricing rules differ",
+      "feedback": "Electricity is excludable and rival, so it is not a public good. It is a necessity with few substitutes, which is why its demand is inelastic."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "The answer to \"raise or lower price\" is genuinely it depends — on the elasticity each firm faces.",
+    "steps": [
+     {
+      "t": "Both firms are chasing the same goal, more total revenue, and both are acting correctly."
+     },
+     {
+      "t": "The electric company faces inelastic demand: a necessity, few substitutes, a modest share of most budgets. Raising price loses very little volume."
+     },
+     {
+      "t": "Airlines face elastic demand: leisure travel is discretionary, competitors are one click away, and a fare is a large line in a household budget. Cutting fares fills the plane."
+     },
+     {
+      "t": "Apply the revenue rule to each and you get opposite recommendations from the same rule."
+     },
+     {
+      "t": "So there is no universal answer to \"should we raise the price?\" — it depends on the elasticity the firm faces."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Two firms behaving in opposite ways can both be right if the thing that decides the right move differs between them. Find that thing.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The revenue rule: inelastic demand means raise price, elastic demand means cut price. It is one rule with two outputs.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Classify each firm's buyers. Ask whether people drop electricity when the rate rises, and whether people book more flights when fares fall.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q117"
+   }
+  },
+  {
+   "id": "m5.rev.q118",
+   "v": 2,
+   "skill": "m5.rev",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A tax on a good with inelastic demand will:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Cut quantity sharply and collect very little revenue",
+      "feedback": "That is what a tax on an elastic good does. With inelastic demand the buyers stay, which is exactly why the tax collects."
+     },
+     {
+      "id": "o2",
+      "text": "Cut quantity only slightly and collect a lot of revenue",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Leave both quantity and revenue exactly where they were",
+      "feedback": "Quantity does fall — inelastic is not zero response. The point is that the fall is small relative to the price rise."
+     },
+     {
+      "id": "o4",
+      "text": "Wipe out the market, since buyers refuse the new price",
+      "feedback": "Buyers of an inelastic good have few alternatives, so most of them keep buying at the higher price."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Which is the classic reason governments tax goods like cigarettes for revenue.",
+    "steps": [
+     {
+      "t": "A tax raises the price buyers face, so the question is how many of them walk away."
+     },
+     {
+      "t": "Inelastic demand means the quantity fall is proportionately smaller than the price rise."
+     },
+     {
+      "t": "Tax revenue is the tax per unit multiplied by the units still sold, and with inelastic demand most units are still sold."
+     },
+     {
+      "t": "Cigarettes are the standard case: |Ed| = 0.7, so a 10% price rise costs only 7% of the volume."
+     },
+     {
+      "t": "That is why revenue-hungry governments tax cigarettes, fuel and alcohol rather than restaurant meals or plane tickets."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "A tax only collects from transactions that still happen. So start by asking how many buyers leave.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Inelastic demand means quantity moves proportionately less than price, so most of the market survives a price increase.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Revenue collected = tax per unit × units still sold. Decide what inelastic demand does to that second factor, and read off the pair of consequences.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q118"
+   }
+  },
+  {
+   "id": "m5.rev.q119",
+   "v": 2,
+   "skill": "m5.rev",
+   "unit": "elasticity",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Cigarette taxes aim at both revenue and discouraging smoking. The tension is that:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Elastic response buys health but little money; inelastic the reverse",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Both goals arrive together, since a tax always does both well",
+      "feedback": "They pull against each other. Revenue needs people to keep buying; the health goal needs them to stop."
+     },
+     {
+      "id": "o3",
+      "text": "Neither goal is reachable, since a tax does not change behaviour at all",
+      "feedback": "Taxes do change behaviour, which is the health case. The problem is that the more behaviour changes, the less the tax collects."
+     },
+     {
+      "id": "o4",
+      "text": "The tax raises money only if smokers quit in large numbers",
+      "feedback": "Backwards. Revenue comes from the smokers who keep buying at the higher price; every quitter removes a taxpayer."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "You cannot fully get both, because the two goals pull in opposite directions on elasticity.",
+    "steps": [
+     {
+      "t": "Write the two goals separately. Health: fewer cigarettes smoked. Revenue: more tax dollars collected."
+     },
+     {
+      "t": "Both depend on the same quantity response, and they read it in opposite directions."
+     },
+     {
+      "t": "If demand turned out elastic, the tax would drive a large drop in smoking — a health win — but the tax base would shrink, so revenue would be weak."
+     },
+     {
+      "t": "If demand is inelastic, as the |Ed| = 0.7 figure suggests, almost everyone keeps smoking. Revenue is strong and the health effect is modest."
+     },
+     {
+      "t": "So the two goals trade off along the elasticity scale and no single tax rate maximises both."
+     },
+     {
+      "t": "The same tension shows up whenever a firm runs a sale: the discount that moves the most units is not the discount that brings in the most money."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Two goals, one number. Work out what each goal needs the quantity response to look like before comparing them.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Tax revenue = tax per unit × units still sold, so revenue needs buyers to stay. The health goal needs buyers to leave.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Take the elastic case first: a big price rise, a big quantity drop. Say what that does to smoking, then what it does to the number of taxed packs.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Now run the inelastic case the same way, using the 10% price rise and 7% quantity fall from the worked example.",
+     "reveals": "arith"
+    },
+    {
+     "t": "Put the two cases side by side. Each one delivers on one goal and disappoints on the other — now state that pattern in one sentence.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q119"
+   }
+  },
+  {
+   "id": "m5.other.q120",
+   "v": 2,
+   "skill": "m5.other",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Income elasticity measures the responsiveness of purchases to a change in:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "The good's own price, moving along its demand curve",
+      "feedback": "That is price elasticity of demand. Income elasticity holds prices fixed and moves the buyer's income."
+     },
+     {
+      "id": "o2",
+      "text": "Income, which sorts goods into normal and inferior",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "A substitute's price, which is cross elasticity's job",
+      "feedback": "Another good's price is cross elasticity. Income elasticity changes only what the buyer earns."
+     },
+     {
+      "id": "o4",
+      "text": "Production cost, which shifts the supply curve",
+      "feedback": "Cost is a supply-side variable. Every elasticity in this module describes buyers."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It classifies goods as superior, normal or inferior.",
+    "steps": [
+     {
+      "t": "The name of an elasticity tells you what changed. Here it is the buyer's income."
+     },
+     {
+      "t": "Income elasticity = %Δ quantity bought ÷ %Δ income, with prices held fixed."
+     },
+     {
+      "t": "The sign classifies the good: buying more as income rises makes it normal, buying less makes it inferior."
+     },
+     {
+      "t": "The module names three classes — superior, normal, inferior — without stating the cut. Standard usage puts the superior (luxury) case above 1 and ordinary normal goods between 0 and 1."
+     },
+     {
+      "t": "In Module 2 terms this is a shift of the demand curve, not a movement along it."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Three elasticities are on the table and each one changes a different variable. Match the name to the variable.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Every elasticity is %Δ quantity ÷ %Δ (the thing named in the title).",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options name prices and one names cost. Ask which single variable is left, and check that it is the one the title refers to.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q120"
+   }
+  },
+  {
+   "id": "m5.other.q121",
+   "v": 2,
+   "skill": "m5.other",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Cross elasticity measures how purchases of one good respond to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Its own price, moving buyers along one curve",
+      "feedback": "That is price elasticity of demand. \"Cross\" means you cross over to a second good's price."
+     },
+     {
+      "id": "o2",
+      "text": "The price of a different good, such as a substitute",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Buyer income, which sorts normal from inferior goods",
+      "feedback": "That is income elasticity. Cross elasticity holds income fixed and moves a second good's price."
+     },
+     {
+      "id": "o4",
+      "text": "Supply conditions, such as a change in input costs",
+      "feedback": "Elasticities on the demand side describe buyers. Supply conditions can move a price, but they are not what cross elasticity measures."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "It distinguishes substitutes, like pizza and spaghetti, from complements, like hot dogs and ketchup.",
+    "steps": [
+     {
+      "t": "\"Cross\" means you cross over to a second good: its price changes, and you watch purchases of the first good."
+     },
+     {
+      "t": "Cross elasticity = %Δ quantity of good A ÷ %Δ price of good B."
+     },
+     {
+      "t": "Here the sign is the answer, unlike price elasticity. Positive means substitutes: spaghetti's price rises and pizza sales rise."
+     },
+     {
+      "t": "Negative means complements: hot dogs cost more, so ketchup sales fall."
+     },
+     {
+      "t": "In Module 2 terms this is a shift of the demand curve, driven by a related good's price."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The word \"cross\" is doing the work. Ask what it is crossing from and to.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Every elasticity is %Δ quantity ÷ %Δ cause. The three in this module differ only in what sits in the denominator.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Rule out own price (that is price elasticity) and income (that is income elasticity). Then check whether the remaining option is on the demand side at all.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q121"
+   }
+  },
+  {
+   "id": "m5.other.q122",
+   "v": 2,
+   "skill": "m5.other",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Hot dogs and ketchup, in the cross elasticity discussion, are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Substitutes, since either can satisfy the same want",
+      "feedback": "Nobody eats ketchup instead of a hot dog. Substitutes are the pizza-and-spaghetti pair, where either meal will do."
+     },
+     {
+      "id": "o2",
+      "text": "Complements, since one is consumed with the other",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Inferior goods, since buying falls as income rises",
+      "feedback": "That is an income classification. Cross elasticity is about a second good's price, not about income."
+     },
+     {
+      "id": "o4",
+      "text": "Unrelated, since their prices never move together",
+      "feedback": "Unrelated goods have a cross elasticity near zero. Here a rise in hot dog prices drags ketchup demand down with it."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "They are used together, so a price change in one moves demand for the other in the opposite direction.",
+    "steps": [
+     {
+      "t": "Ask whether the two goods are used together or used instead of each other."
+     },
+     {
+      "t": "Ketchup goes on the hot dog. Nobody eats one in place of the other."
+     },
+     {
+      "t": "So a rise in the price of hot dogs cuts hot dog sales and drags ketchup demand down with it."
+     },
+     {
+      "t": "Quantity of one falls when the price of the other rises, which makes the cross elasticity negative — the signature of complements."
+     },
+     {
+      "t": "The substitutes example in the same discussion is pizza and spaghetti, where the sign flips positive."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "One question decides it: are these two things bought together, or bought instead of each other?",
+     "reveals": "orient"
+    },
+    {
+     "t": "Cross elasticity has exactly two related-goods labels: goods bought together, and goods bought instead of each other. They carry opposite signs.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Imagine hot dog prices doubling. Work out what happens to ketchup sales, then match that direction to one of the two related-goods labels.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q122"
+   }
+  },
+  {
+   "id": "m5.other.q123",
+   "v": 2,
+   "skill": "m5.other",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Economists use elasticities to describe consumer behavior. Businesses use them to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Set the tax rates that governments apply to the good",
+      "feedback": "Governments consult elasticity when setting taxes, but firms do not set tax rates, and this is the business use being asked about."
+     },
+     {
+      "id": "o2",
+      "text": "Predict how buyers will react to price and income moves",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Measure the profit left after costs are subtracted",
+      "feedback": "Profit is TR − TC, a Module 8 calculation. Elasticity feeds the TR side by predicting the quantity response."
+     },
+     {
+      "id": "o4",
+      "text": "Calculate what producing one more unit will cost",
+      "feedback": "Marginal cost comes from the production side. Elasticity is about how buyers behave."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Economists describe; businesses predict. That is the closing point of the elasticity material.",
+    "steps": [
+     {
+      "t": "Economists and firms look at the same number for different reasons."
+     },
+     {
+      "t": "The economist uses an elasticity to describe what buyers did: cigarette demand came out at 0.7, so it is inelastic."
+     },
+     {
+      "t": "The firm uses the same number to predict what buyers will do next, before committing to a price change or a sale."
+     },
+     {
+      "t": "That is the closing point of the module: describe versus predict."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The stem gives you the economist's verb. The answer is the firm's verb, and the two are deliberately contrasted.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Elasticity is a measured quantity response, so it can be turned forward into an expectation about a price change that has not happened yet.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options are cost or profit calculations and one belongs to government. The remaining one is about buyers, in the future tense.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q123"
+   }
+  },
+  {
+   "id": "m5.rev.q327",
+   "v": 2,
+   "skill": "m5.rev",
+   "unit": "elasticity",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Total revenue equals:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Quantity divided by price, giving units per dollar",
+      "feedback": "That ratio has no meaning here. Revenue is measured in dollars, and dollars come from price multiplied by units sold."
+     },
+     {
+      "id": "o2",
+      "text": "Price times quantity, the money coming in the door",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Price divided by quantity, giving dollars per unit",
+      "feedback": "Price is already revenue per unit. Dividing again gives nothing; multiply by units to get the total."
+     },
+     {
+      "id": "o4",
+      "text": "The gap between price and quantity, subtracted directly",
+      "feedback": "You cannot subtract units from dollars. The two are combined by multiplication."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "TR = P x Q, which is why the elasticity of demand determines whether a price change raises or lowers it.",
+    "steps": [
+     {
+      "t": "Revenue is what comes in the door: the price of each unit multiplied by the number of units sold."
+     },
+     {
+      "t": "TR = P × Q."
+     },
+     {
+      "t": "In the Module 6 hats market, P* = $10 and Q* = 4,000 hats, so TR = $40,000."
+     },
+     {
+      "t": "Because both factors sit in the same product, a price change moves them in opposite directions."
+     },
+     {
+      "t": "That is exactly why elasticity decides whether a price change raises or lowers total revenue."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Ask what units the answer has to come out in. Revenue is a dollar amount.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Price is dollars per unit and quantity is units, so one operation between them produces dollars.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Check each option's units: dollars per unit, units per dollar, dollars minus units, or dollars. Only one survives.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "source",
+    "legacy": "Q327"
+   }
+  },
+  {
+   "id": "m5.read.q384",
+   "v": 2,
+   "skill": "m5.read",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the practice figure, two markets both see price fall from $10 to $8. Which one has the more elastic demand?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Market A, where quantity jumps from 100 to 180",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Market B, where quantity edges from 100 to 115",
+      "feedback": "B is the smaller reaction: 15% against A's 80%, for the same 20% price cut. The bigger quantity response is the more elastic one."
+     },
+     {
+      "id": "o3",
+      "text": "They match, since the price fall is the same in both",
+      "feedback": "The shared price change is what makes the comparison clean. The quantity reactions differ, so the elasticities differ."
+     },
+     {
+      "id": "o4",
+      "text": "Neither, since both curves still slope downward",
+      "feedback": "Both slope down, as demand must. Elastic and inelastic describe how far quantity moves, not which direction it moves."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "Quantity rises from 100 to 180 in A but only to 115 in B. The bigger quantity response is the more elastic one.",
+    "steps": [
+     {
+      "t": "Both markets get the same price cut, $10 to $8, which is a 20% fall. The shared denominator turns the comparison into a straight look at quantity."
+     },
+     {
+      "t": "Market A: quantity goes from 100 to 180, an 80% rise."
+     },
+     {
+      "t": "Market B: quantity goes from 100 to 115, a 15% rise."
+     },
+     {
+      "t": "The larger quantity response to the same price change is the more elastic demand: |Ed| of 4 in A against 0.75 in B."
+     },
+     {
+      "t": "The figure is a constructed practice diagram, so treat these numbers as this problem's own rather than as figures from the module."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The price change is identical in both markets, so nothing about price separates them. Only the quantity reaction can.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Ed = %ΔQD ÷ %ΔP. With the denominator shared, the market with the larger numerator has the larger elasticity.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Read each curve at $10 and at $8 and write down the two quantity pairs before comparing anything.",
+     "reveals": "setup"
+    },
+    {
+     "t": "One market moves 80 units off a base of 100; the other moves 15 off the same base. Convert both to percentages and compare.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q384"
+   },
+   "figure": {
+    "ref": "gelastic",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m5.read.q385",
+   "v": 2,
+   "skill": "m5.read",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In Market A, quantity rises from 100 to 180 while price falls 20%. Demand there is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Inelastic, since quantity moved by fewer than 100 units",
+      "feedback": "Count in percentages, not units. 80 extra units on a base of 100 is an 80% rise against a 20% price cut."
+     },
+     {
+      "id": "o2",
+      "text": "Elastic, since 80% against 20% gives an absolute value of 4",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Unit elastic, since both figures are multiples of 20",
+      "feedback": "Unit elastic needs the two percentage changes to be equal. Here they are 80% and 20%, a ratio of 4."
+     },
+     {
+      "id": "o4",
+      "text": "Perfectly inelastic, since the price move drove everything here",
+      "feedback": "Perfectly inelastic means quantity does not move at all. Quantity moved by 80 units here."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "An 80% quantity change against a 20% price change gives an absolute elasticity of 4, well above 1.",
+    "steps": [
+     {
+      "t": "Compute the quantity change as a percentage of where it started: (180 − 100) ÷ 100 = 80%."
+     },
+     {
+      "t": "The price change is given: a 20% fall."
+     },
+     {
+      "t": "Ed = +80% ÷ −20% = −4, so |Ed| = 4."
+     },
+     {
+      "t": "4 is well above the threshold of 1, so demand in Market A is elastic over this range."
+     },
+     {
+      "t": "Revenue check: $10 × 100 = $1,000 before, $8 × 180 = $1,440 after. Revenue rose when price fell, which only happens with elastic demand."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "The price change is already a percentage; the quantity change is not. Fix that before dividing anything.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Ed = %ΔQD ÷ %ΔP, and a percentage change is the change divided by the starting value.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Substitute: %ΔQD = (180 − 100) ÷ 100, and %ΔP = −20%.",
+     "reveals": "setup"
+    },
+    {
+     "t": "The numerator works out to 80%. Divide by the 20% price change and compare the size of the result with 1.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q385"
+   },
+   "figure": {
+    "ref": "gelastic",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m5.read.q386",
+   "v": 2,
+   "skill": "m5.read",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In Market B, quantity rises from 100 to 115 while price falls 20%. Demand there is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Elastic, since quantity rose when the price was cut",
+      "feedback": "Quantity always rises when price falls; that is the law of demand, not elasticity. The size of the reaction is what classifies it."
+     },
+     {
+      "id": "o2",
+      "text": "Inelastic, since 15% against 20% gives 0.75, below 1",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Unit elastic, since 15 and 20 are close together",
+      "feedback": "Close is not equal. 15 ÷ 20 = 0.75, and only exactly 1 counts as unit elastic."
+     },
+     {
+      "id": "o4",
+      "text": "Perfectly elastic, since buyers responded at all",
+      "feedback": "Perfectly elastic is a horizontal line where buyers take unlimited quantity at one price. A 15% rise is a mild reaction."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "15% divided by 20% gives 0.75, which is less than 1.",
+    "steps": [
+     {
+      "t": "Percentage change in quantity: (115 − 100) ÷ 100 = 15%."
+     },
+     {
+      "t": "Percentage change in price: a 20% fall."
+     },
+     {
+      "t": "Ed = +15% ÷ −20% = −0.75, so |Ed| = 0.75."
+     },
+     {
+      "t": "0.75 is below 1, so Market B's demand is inelastic over this range."
+     },
+     {
+      "t": "Revenue check: $10 × 100 = $1,000 falls to $8 × 115 = $920. Revenue fell when price fell, the signature of inelastic demand."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "That quantity rose is not the question — it always does when price falls. The question is by how much, relative to the price move.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Ed = %ΔQD ÷ %ΔP, and the classification compares |Ed| with 1.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Substitute: %ΔQD = (115 − 100) ÷ 100, and %ΔP = −20%.",
+     "reveals": "setup"
+    },
+    {
+     "t": "The numerator is 15%. Divide it by the 20% price change and see which side of 1 the result lands on.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q386"
+   },
+   "figure": {
+    "ref": "gelastic",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m5.read.q387",
+   "v": 2,
+   "skill": "m5.read",
+   "unit": "elasticity",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "A firm in Market B wants to raise total revenue. It should:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Lower price again, because volume grew last time",
+      "feedback": "Volume grew 15% while price fell 20%, so revenue actually fell. Repeating the cut repeats the loss."
+     },
+     {
+      "id": "o2",
+      "text": "Raise price, because B's demand is inelastic at 0.75",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Hold price, because revenue is already at its peak",
+      "feedback": "Revenue peaks where |Ed| = 1. At 0.75 the firm is on the inelastic side, so there is still revenue to gain by raising price."
+     },
+     {
+      "id": "o4",
+      "text": "Exit the market, because demand there looks too weak to bother",
+      "feedback": "Inelastic demand is the good case for a seller: buyers stay when the price goes up. Whether to exit is a cost question, not an elasticity one."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "With inelastic demand quantity barely reacts, so the price gain outweighs the volume loss.",
+    "steps": [
+     {
+      "t": "This is a two-step question. Classify first, then apply the revenue rule — neither step answers it alone."
+     },
+     {
+      "t": "Step one: over this range Market B's |Ed| is 15% ÷ 20% = 0.75, below 1, so demand is inelastic."
+     },
+     {
+      "t": "Step two: the revenue rule for inelastic demand says raise price, because quantity falls proportionately less than price rises."
+     },
+     {
+      "t": "The figure shows the opposite move already tried: revenue went from $10 × 100 = $1,000 down to $8 × 115 = $920. The price cut destroyed $80 of revenue."
+     },
+     {
+      "t": "Reversing that cut recovers the $80, and there is more to gain until |Ed| climbs to 1."
+     },
+     {
+      "t": "These are constructed practice numbers, so the arithmetic belongs to this figure and not to any worked example in the module."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "You cannot apply the revenue rule until you know which case you are in. Classify Market B first.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Two rules are needed: Ed = %ΔQD ÷ %ΔP for the classification, and TR = P × Q for the recommendation.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Substitute B's numbers: %ΔQD = (115 − 100) ÷ 100 and %ΔP = −20%. Then compute TR at each of the two prices.",
+     "reveals": "setup"
+    },
+    {
+     "t": "The elasticity comes out at 0.75 in absolute value, and revenue moved from $1,000 at $10 to $920 at $8.",
+     "reveals": "arith"
+    },
+    {
+     "t": "Revenue fell when the firm cut price. Say what that implies about which direction it should move price now.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q387"
+   },
+   "figure": {
+    "ref": "gelastic",
+    "constructed": true
+   }
+  },
+  {
+   "id": "m5.read.q388",
+   "v": 2,
+   "skill": "m5.read",
+   "unit": "elasticity",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Comparing the two curves, the more elastic demand curve is drawn:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Steeper, since a big price move is needed to shift buyers",
+      "feedback": "Steeper is the inelastic curve — Market B here. The flatter curve is the one where quantity swings a long way."
+     },
+     {
+      "id": "o2",
+      "text": "Flatter, since a small price move sweeps a lot of quantity",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Vertical, since quantity is pinned at one level",
+      "feedback": "Vertical is perfectly inelastic, the far extreme. Neither curve in the figure is vertical."
+     },
+     {
+      "id": "o4",
+      "text": "Upward sloping, since price and quantity rise together",
+      "feedback": "Demand curves slope down. Comparing elasticity means comparing how steeply they do it, not whether they do."
+     }
+    ],
+    "shuffle": true
+   },
+   "solution": {
+    "summary": "A flat curve means a small price move produces a large quantity move.",
+    "steps": [
+     {
+      "t": "Both curves are drawn over the same $10 to $8 price range and start from the same quantity of 100."
+     },
+     {
+      "t": "The curve that reaches 180 has to travel much further to the right, so it is drawn flatter."
+     },
+     {
+      "t": "The curve that reaches only 115 stays much closer to vertical by comparison, so it is drawn steeper."
+     },
+     {
+      "t": "Flatter means a large quantity swing for a small price move, which is the elastic case."
+     },
+     {
+      "t": "The comparison is only legitimate because the two curves share axes, scales and a starting point. Elasticity is not the same thing as slope, and along a single straight-line demand curve it changes from point to point."
+     }
+    ]
+   },
+   "hints": [
+    {
+     "t": "Translate the elasticity comparison into a picture: for the same drop down the price axis, which curve carries you further right?",
+     "reveals": "orient"
+    },
+    {
+     "t": "Elastic means a large quantity response to a small price change, so the elastic curve covers more horizontal distance over the same vertical drop.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Take the same $2 price drop on both curves: one reaches 180 and the other only 115. Sketch which of those lines lies closer to horizontal.",
+     "reveals": "method"
+    }
+   ],
+   "provenance": {
+    "level": "construction",
+    "legacy": "Q388"
+   },
+   "figure": {
+    "ref": "gelastic",
+    "constructed": true
+   }
+  }
+ ]
+}

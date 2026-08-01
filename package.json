@@ -1,0 +1,17 @@
+{
+  "name": "econ-course",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An interactive Principles of Microeconomics course site",
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "build:offline": "node tools/build-offline.mjs",
+    "lint:emk": "node tools/lint-emk.mjs",
+    "test": "node --test \"tools/tests/*.test.mjs\"",
+    "deploy": "vercel deploy --prod"
+  },
+  "devDependencies": {
+    "vercel": "^58.0.0"
+  }
+}

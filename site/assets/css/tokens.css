@@ -1,0 +1,373 @@
+/* ============================================================================
+   Design tokens
+   ----------------------------------------------------------------------------
+   Two colour families are kept strictly apart, and this is the most important
+   rule in the stylesheet:
+
+     CURVE semantics  — crimson/teal — may only appear INSIDE an <svg>.
+     VERDICT semantics — red/green   — may only appear OUTSIDE an <svg>.
+
+   The legacy site painted a wrong answer in the same crimson as the demand
+   curve sitting directly above it, which on the graph questions read as "this
+   is about demand" rather than "this is wrong". Keeping the families disjoint
+   is what stops that.
+
+   Contrast: every text pair below is >= 4.5:1 against both --paper and
+   --surface in both themes. --ink-ghost is the sole exception and is
+   non-text only (rings, disabled glyphs, dividers).
+   ========================================================================= */
+
+:root {
+  color-scheme: light;
+
+  /* ---- surfaces: the paper stack ---- */
+  --paper:        #f1f4f6;
+  --paper-grid:   #d3dde5;
+  --surface:      #ffffff;
+  --surface-sunk: #e7edf1;
+  --surface-alt:  #f8fafb;
+  --scrim:        rgba(14, 22, 30, .46);
+
+  /* ---- rail (inverted region) ---- */
+  --rail-bg:      #16232f;
+  --rail-fg:      #c9d6de;
+  --rail-fg-mute: #7f95a3;
+  --rail-hover:   rgba(255, 255, 255, .055);
+  --rail-active:  rgba(255, 255, 255, .10);
+  --rail-rule:    rgba(255, 255, 255, .10);
+
+  /* ---- ink ---- */
+  --ink:        #16232f;
+  --ink-soft:   #516272;
+  --ink-faint:  #5f7280;
+  --ink-ghost:  #788a97;   /* NON-TEXT ONLY */
+  --ink-invert: #ffffff;
+
+  /* ---- rules & tracks ---- */
+  --rule:        #d5dee5;
+  --rule-soft:   #e4ebf0;
+  --rule-strong: #b6c4ce;
+  --track:       #dbe3e9;
+
+  /* ---- curve semantics (inside <svg> only) ---- */
+  --demand:      #b02b60;
+  --demand-wash: #b02b6014;
+  --demand-tint: #f7e9ef;
+  --supply:      #0d6a5d;
+  --supply-wash: #0d6a5d14;
+  --supply-tint: #e4f0ee;
+  --curve-ink:   #33475a;
+  --curve-dash:  #7a8d9b;
+
+  /* ---- provenance / editorial (corrections only) ---- */
+  --flag:        #8f5409;
+  --flag-wash:   #8f540914;
+  --flag-tint:   #fbf1e0;
+  --flag-border: #e0c391;
+
+  /* ---- verdict semantics (outside <svg> only) ---- */
+  --correct:          #12703f;
+  --correct-tint:     #e7f4ec;
+  --correct-border:   #8dc9a7;
+  --correct-solid-fg: #ffffff;
+
+  --incorrect:          #b02b17;
+  --incorrect-tint:     #fbebe8;
+  --incorrect-border:   #e0a698;
+  --incorrect-solid-fg: #ffffff;
+
+  /* ---- hint (tinted ink, deliberately not a new hue) ---- */
+  --hint:        #3d5f7a;
+  --hint-tint:   #eaf1f6;
+  --hint-border: #a9c2d4;
+
+  /* ---- mastery ramp (the only place violet appears) ----
+     Adjacent tiers are NOT distinguishable by colour alone (CR ~1.4 between
+     neighbours). Tier is encoded primarily as ring geometry and always
+     carries a text label; colour is the third channel. */
+  --m-empty:      #788a97;
+  --m-attempted:  #7266ae;
+  --m-familiar:   #5a49b0;
+  --m-proficient: #43349b;
+  --m-mastered:   #2e2378;
+  --m-empty-fill:      transparent;
+  --m-attempted-fill:  #ded9f2;
+  --m-familiar-fill:   #c6bfeb;
+  --m-proficient-fill: #a599de;
+  --m-mastered-fill:   #2e2378;
+
+  /* ---- streak ---- */
+  --streak-pip-empty: #dbe3e9;
+  --streak-pip-full:  #12703f;
+  --streak-goal:      #2e2378;
+
+  /* ---- focus ---- */
+  --focus-ring: #b02b60;
+  --focus-halo: rgba(176, 43, 96, .22);
+
+  /* ---- elevation ---- */
+  --shadow-1: 0 1px 2px rgba(22, 35, 47, .055), 0 1px 1px rgba(22, 35, 47, .035);
+  --shadow-2: 0 2px 4px rgba(22, 35, 47, .05), 0 6px 16px rgba(22, 35, 47, .07);
+  --shadow-3: 0 10px 34px rgba(22, 35, 47, .14), 0 2px 6px rgba(22, 35, 47, .06);
+  --shadow-inset-top: inset 0 1px 0 rgba(255, 255, 255, .7);
+
+  /* ---- type ---- */
+  --font-display: "Bricolage Grotesque", "Bricolage Fallback", "Helvetica Neue", Arial, sans-serif;
+  --font-body:    "Source Serif 4", "Source Serif Fallback", Georgia, "Times New Roman", serif;
+  --font-mono:    "IBM Plex Mono", "Plex Fallback", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --fs-3xs: 10px;
+  --fs-2xs: 11px;
+  --fs-xs:  12.5px;
+  --fs-sm:  14px;
+  --fs-base: 16.5px;
+  --fs-md:  18.5px;
+  --fs-lg:  21px;
+  --fs-xl:  25px;
+  --fs-2xl: 31px;
+  --fs-3xl: 40px;
+  --fs-4xl: clamp(34px, 5.2vw, 54px);
+
+  /* ---- spacing (4px base; only these values exist) ---- */
+  --sp-0: 0;    --sp-1: 4px;  --sp-2: 8px;   --sp-3: 12px; --sp-4: 16px;
+  --sp-5: 20px; --sp-6: 24px; --sp-8: 32px;  --sp-10: 40px; --sp-12: 48px;
+  --sp-16: 64px; --sp-20: 80px; --sp-24: 96px;
+
+  /* ---- layout ---- */
+  --rail-w: 264px;
+  --rail-w-collapsed: 64px;
+  --content-max: 820px;
+  --content-max-wide: 1120px;
+  --player-max: 720px;
+  --gutter: 20px;
+  --gutter-lg: 34px;
+  --topbar-h: 60px;
+  --tabbar-h: 58px;
+  --actionbar-h: 72px;
+
+  /* ---- radii: the register signal ----
+     Course content reproduced from the syllabus keeps the papery 3-5px.
+     The learning app talking to you uses 8-12px. */
+  --r-xs: 3px;
+  --r-sm: 5px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  /* ---- motion ---- */
+  --dur-instant: 90ms;
+  --dur-fast:    140ms;
+  --dur-base:    200ms;
+  --dur-slow:    320ms;
+  --dur-xslow:   520ms;
+  --dur-draw:    900ms;
+
+  --ease-out:      cubic-bezier(.2, .8, .28, 1);
+  --ease-in:       cubic-bezier(.5, 0, .9, .4);
+  --ease-standard: cubic-bezier(.4, 0, .2, 1);
+  --ease-spring:   cubic-bezier(.22, 1.18, .36, 1);
+  --ease-draw:     cubic-bezier(.5, 0, .2, 1);
+
+  /* ---- z-index ---- */
+  --z-grid: 0;      --z-content: 1;   --z-sticky-graph: 20; --z-topbar: 30;
+  --z-rail: 40;     --z-tabbar: 45;   --z-actionbar: 46;    --z-scrim: 60;
+  --z-sheet: 61;    --z-toast: 70;    --z-focus-trap: 80;
+}
+
+@media (min-width: 768px) {
+  :root { --fs-base: 17px; }
+}
+
+/* ============================================================================
+   Dark theme
+   The 26px ruled grid survives, but as a 1.3:1 whisper. The white radial bloom
+   is replaced rather than dropped — without it the paper metaphor dies and the
+   page reads as a flat void.
+   ========================================================================= */
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { color-scheme: dark; }
+}
+
+/* Both selectors carry the same payload so the in-app toggle can win in either
+   direction against the OS preference. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:        #0e161e;
+    --paper-grid:   #1b2732;
+    --surface:      #17222d;
+    --surface-sunk: #101a23;
+    --surface-alt:  #1c2833;
+    --scrim:        rgba(0, 0, 0, .62);
+
+    --rail-bg:      #0a1119;
+    --rail-fg:      #c3d2dc;
+    --rail-fg-mute: #78909f;
+    --rail-hover:   rgba(255, 255, 255, .05);
+    --rail-active:  rgba(255, 255, 255, .09);
+    --rail-rule:    rgba(255, 255, 255, .09);
+
+    --ink:        #e8eff4;
+    --ink-soft:   #a8bac7;
+    --ink-faint:  #8296a5;
+    --ink-ghost:  #6b8194;
+    --ink-invert: #0e161e;
+
+    --rule:        #2c3b49;
+    --rule-soft:   #232f3b;
+    --rule-strong: #3d5061;
+    --track:       #26323f;
+
+    --demand:      #f2789f;
+    --demand-wash: #f2789f1f;
+    --demand-tint: #35181f;
+    --supply:      #3ec6ae;
+    --supply-wash: #3ec6ae1f;
+    --supply-tint: #10312c;
+    --curve-ink:   #9fb6c6;
+    --curve-dash:  #6d8496;
+
+    --flag:        #e2a34e;
+    --flag-wash:   #e2a34e1f;
+    --flag-tint:   #33270f;
+    --flag-border: #6b5427;
+
+    --correct:          #4bcc86;
+    --correct-tint:     #143326;
+    --correct-border:   #2c6b49;
+    --correct-solid-fg: #0e161e;
+
+    --incorrect:          #ff8874;
+    --incorrect-tint:     #3a1d18;
+    --incorrect-border:   #7d3f33;
+    --incorrect-solid-fg: #0e161e;
+
+    --hint:        #8fb6d4;
+    --hint-tint:   #1b2a36;
+    --hint-border: #3c576d;
+
+    --m-empty:      #5d7386;
+    --m-attempted:  #958bd3;
+    --m-familiar:   #ab9ff2;
+    --m-proficient: #c4baff;
+    --m-mastered:   #e0daff;
+    --m-empty-fill:      transparent;
+    --m-attempted-fill:  #2c2748;
+    --m-familiar-fill:   #3a3363;
+    --m-proficient-fill: #4b4185;
+    --m-mastered-fill:   #e0daff;
+
+    --streak-pip-empty: #26323f;
+    --streak-pip-full:  #4bcc86;
+    --streak-goal:      #c4baff;
+
+    --focus-ring: #f2789f;
+    --focus-halo: rgba(242, 120, 159, .26);
+
+    --shadow-1: 0 1px 2px rgba(0, 0, 0, .45);
+    --shadow-2: 0 2px 6px rgba(0, 0, 0, .5), 0 8px 22px rgba(0, 0, 0, .42);
+    --shadow-3: 0 12px 40px rgba(0, 0, 0, .62);
+    --shadow-inset-top: inset 0 1px 0 rgba(255, 255, 255, .05);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --paper:        #0e161e;
+  --paper-grid:   #1b2732;
+  --surface:      #17222d;
+  --surface-sunk: #101a23;
+  --surface-alt:  #1c2833;
+  --scrim:        rgba(0, 0, 0, .62);
+
+  --rail-bg:      #0a1119;
+  --rail-fg:      #c3d2dc;
+  --rail-fg-mute: #78909f;
+  --rail-hover:   rgba(255, 255, 255, .05);
+  --rail-active:  rgba(255, 255, 255, .09);
+  --rail-rule:    rgba(255, 255, 255, .09);
+
+  --ink:        #e8eff4;
+  --ink-soft:   #a8bac7;
+  --ink-faint:  #8296a5;
+  --ink-ghost:  #6b8194;
+  --ink-invert: #0e161e;
+
+  --rule:        #2c3b49;
+  --rule-soft:   #232f3b;
+  --rule-strong: #3d5061;
+  --track:       #26323f;
+
+  --demand:      #f2789f;
+  --demand-wash: #f2789f1f;
+  --demand-tint: #35181f;
+  --supply:      #3ec6ae;
+  --supply-wash: #3ec6ae1f;
+  --supply-tint: #10312c;
+  --curve-ink:   #9fb6c6;
+  --curve-dash:  #6d8496;
+
+  --flag:        #e2a34e;
+  --flag-wash:   #e2a34e1f;
+  --flag-tint:   #33270f;
+  --flag-border: #6b5427;
+
+  --correct:          #4bcc86;
+  --correct-tint:     #143326;
+  --correct-border:   #2c6b49;
+  --correct-solid-fg: #0e161e;
+
+  --incorrect:          #ff8874;
+  --incorrect-tint:     #3a1d18;
+  --incorrect-border:   #7d3f33;
+  --incorrect-solid-fg: #0e161e;
+
+  --hint:        #8fb6d4;
+  --hint-tint:   #1b2a36;
+  --hint-border: #3c576d;
+
+  --m-empty:      #5d7386;
+  --m-attempted:  #958bd3;
+  --m-familiar:   #ab9ff2;
+  --m-proficient: #c4baff;
+  --m-mastered:   #e0daff;
+  --m-empty-fill:      transparent;
+  --m-attempted-fill:  #2c2748;
+  --m-familiar-fill:   #3a3363;
+  --m-proficient-fill: #4b4185;
+  --m-mastered-fill:   #e0daff;
+
+  --streak-pip-empty: #26323f;
+  --streak-pip-full:  #4bcc86;
+  --streak-goal:      #c4baff;
+
+  --focus-ring: #f2789f;
+  --focus-halo: rgba(242, 120, 159, .26);
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, .45);
+  --shadow-2: 0 2px 6px rgba(0, 0, 0, .5), 0 8px 22px rgba(0, 0, 0, .42);
+  --shadow-3: 0 12px 40px rgba(0, 0, 0, .62);
+  --shadow-inset-top: inset 0 1px 0 rgba(255, 255, 255, .05);
+}
+
+/* ============================================================================
+   Metric-adjusted fallbacks. The webfont link is loaded non-blocking, so these
+   carry first paint and must not shift layout when the real faces arrive.
+   ========================================================================= */
+
+@font-face {
+  font-family: "Bricolage Fallback";
+  src: local("Helvetica Neue"), local("Arial");
+  size-adjust: 97%; ascent-override: 96%; descent-override: 24%;
+}
+@font-face {
+  font-family: "Source Serif Fallback";
+  src: local("Georgia"), local("Times New Roman");
+  size-adjust: 102%; ascent-override: 92%; descent-override: 26%;
+}
+@font-face {
+  font-family: "Plex Fallback";
+  src: local("Menlo"), local("Consolas");
+  size-adjust: 94%;
+}
