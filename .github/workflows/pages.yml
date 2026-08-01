@@ -7,18 +7,24 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  # The four checks below are what stop a regression reaching a student, and running them
+  # only after a merge means a pull request shows nothing about whether it broke anything.
+  # They need no secrets and no dependencies, so they run on every pull request too; the
+  # deploy job below is gated so that only main publishes.
+  pull_request:
   workflow_dispatch:
 
-# Let the deployment use the Pages environment, and nothing more.
+# Read-only by default. The Pages write scopes are granted to the deploy job alone, so a
+# pull-request run — including one from a fork — cannot reach the live site.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
-# One deploy at a time. In-progress runs are allowed to finish rather than being cancelled,
-# so a half-uploaded artifact never becomes the live site.
+# One deploy at a time, per ref. In-progress runs are allowed to finish rather than being
+# cancelled, so a half-uploaded artifact never becomes the live site. Keying the group on the
+# ref keeps that guarantee for main — every push there shares one group — while stopping a
+# pull request's checks from queueing behind an unrelated deploy.
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -44,7 +50,13 @@ jobs:
 
   deploy:
     needs: verify
+    # Publishing is for main only. On a pull request the workflow stops after verify.
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
