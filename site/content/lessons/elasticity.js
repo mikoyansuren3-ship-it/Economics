@@ -1,5 +1,5 @@
 /**
- * Unit 2 — Elasticity (Module 5).
+ * Unit 3 — Elasticity (Module 5).
  *
  * The notes for this module are unusually thin (68 lines, no formula at all), so the legacy
  * prose carries most of the load here: the Ed formula, the cigarettes worked example, the

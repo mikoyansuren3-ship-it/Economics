@@ -242,16 +242,20 @@ function mathNodes(src) {
       flush();
       let j = i + token.length;
 
-      // Subscript: D_1, S_2, P_1
+      // Subscript (D_1, S_2) and star (P*, Q*), in either order. The course writes the
+      // starting equilibrium both ways — "P star one" and "P1 star" — so `P*_1` and `P_1*`
+      // have to mean the same symbol. Accepting only one order left the other rendering a
+      // literal underscore, which is the silent kind of wrong: the page still draws.
       let sub = null;
-      if (src[j] === '_') {
-        const digits = /^[0-9]+/.exec(src.slice(j + 1));
-        if (digits) { sub = digits[0]; j += 1 + digits[0].length; }
-      }
-
-      // Star: P*, Q*, q*
       let star = false;
-      if (src[j] === '*') { star = true; j += 1; }
+      for (let moved = true; moved;) {
+        moved = false;
+        if (!star && src[j] === '*') { star = true; j += 1; moved = true; }
+        if (sub === null && src[j] === '_') {
+          const digits = /^[0-9]+/.exec(src.slice(j + 1));
+          if (digits) { sub = digits[0]; j += 1 + digits[0].length; moved = true; }
+        }
+      }
 
       const upright = UPRIGHT.has(token) || token.length > 1;
       const node = h(upright ? 'span.emk-abbr' : 'span.emk-var', {}, token);

@@ -1,5 +1,5 @@
 /**
- * Unit 4 — Inside the firm: short-run costs (Module 7).
+ * Unit 5 — Inside the firm: short-run costs (Module 7).
  *
  * Four mutually incompatible worked examples run through this module: Clifford (FC = $10),
  * the screencast pizza shop (FC = $20), the barbershop (FC = $160/day) and Pizza Shack
@@ -101,7 +101,7 @@ export const LESSONS = {
     },
     {
       t: 'p',
-      x: 'The payoff arrives in Unit 5. A **natural monopoly** exists when market demand crosses $LRATC$ while $LRATC$ is **still falling** — minimum efficient scale is large relative to the whole market, so one firm at full scale beats two firms each at half scale. That gives you a test instead of a vague feeling about pipes.',
+      x: 'The payoff arrives in Unit 6. A **natural monopoly** exists when market demand crosses $LRATC$ while $LRATC$ is **still falling** — minimum efficient scale is large relative to the whole market, so one firm at full scale beats two firms each at half scale. That gives you a test instead of a vague feeling about pipes.',
     },
     {
       t: 'exam',

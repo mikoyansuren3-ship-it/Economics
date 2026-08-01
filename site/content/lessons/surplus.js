@@ -1,5 +1,5 @@
 /**
- * Unit 3 — Surplus, efficiency, and intervention (Module 6).
+ * Unit 4 — Surplus, efficiency, and intervention (Module 6).
  *
  * Every figure on these pages comes off one market: the hats market McGlasson uses for the
  * whole module. Demand P-intercept $18, supply P-intercept $2, P* = $10, Q* = 4,000.

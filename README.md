@@ -1,11 +1,11 @@
 # Principles of Microeconomics
 
 An interactive course rebuilt from a semester of notes — lesson articles, manipulable
-diagrams, and 424 exercises with hint ladders and worked solutions.
+diagrams, and 468 exercises with hint ladders and worked solutions.
 
 ```bash
 npm run dev            # serve at http://localhost:4173
-npm test               # 80 tests, no dependencies
+npm test               # 82 tests, no dependencies
 npm run build:offline  # one self-contained HTML file in dist/
 ```
 
@@ -83,8 +83,10 @@ The rebuild makes the bad state unrepresentable rather than asking authors to be
 Content fixes applied during migration, all traceable to `docs/recon-bank-audit.md`: two items
 dropped (one asserted a fabricated "fifth determinant of elasticity" and keyed the false claim
 that a sole supplier faces inelastic demand), one re-keyed (shortage adjustment is
-buyer-initiated per the notes), four quarantined as beyond-the-course, ten de-attributed where
-a claim about a named source could not be verified.
+buyer-initiated per the notes — since confirmed against the Module 4 equilibrium screencast,
+which has buyers competing for the one available unit by offering more money), four
+quarantined as beyond-the-course, ten de-attributed where a claim about a named source could
+not be verified.
 
 Defects are matched on prompt **text**, not index, and the build fails if a rule stops matching
 exactly one item — a silently un-applied fix would restore a wrong answer key.

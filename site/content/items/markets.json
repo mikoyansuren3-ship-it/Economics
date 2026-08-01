@@ -3017,7 +3017,7 @@
    "unit": "markets",
    "difficulty": 2,
    "type": "choice",
-   "prompt": "Taxing oil producers is a standard textbook example of a leftward supply shift. If producers received a per-unit subsidy instead, supply would:",
+   "prompt": "Her oil example taxes producers heavily and shifts supply left. If producers received a per-unit subsidy instead, supply would:",
    "payload": {
     "options": [
      {
@@ -3077,7 +3077,7 @@
    "provenance": {
     "level": "source",
     "legacy": "Q045",
-    "unverifiedAttribution": true
+    "reattributed": "The Module 3 supply screencast works the oil tax as her own example, and adds the aside that it is hypothetical because oil is subsidised in reality rather than taxed. The claim about the source is verified; the de-attribution goes."
    }
   },
   {
@@ -5033,7 +5033,7 @@
    "provenance": {
     "level": "source",
     "legacy": "Q073",
-    "rekeyed": "The notes state the mechanism explicitly — \"Buyers compete for scarce units, bid the price up\" — and the Phoenix 2005 case is bidding wars. Another item in the same bank already explains it that way. The legacy key said the supply side."
+    "rekeyed": "The notes state the mechanism explicitly — \"Buyers compete for scarce units, bid the price up\" — and the Phoenix 2005 case is bidding wars. Another item in the same bank already explains it that way. The legacy key said the supply side. CONFIRMED against the Module 4 equilibrium screencast, which states the mechanism directly: with only one unit available the buyers compete for it by offering more money, and the price rises."
    }
   },
   {
@@ -6969,6 +6969,3148 @@
    "figure": {
     "ref": "gmove",
     "constructed": true
+   }
+  },
+  {
+   "id": "m3.sq.n01",
+   "skill": "m3.sq",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "The reading defines demand as what a consumer is willing and able to buy at each price. Its definition of supply drops which of those two words?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Ability, so supply is willingness alone",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Willingness, which only buyers are said to have",
+      "correct": false,
+      "feedback": "Willingness is the word supply keeps. It is the other half of the demand definition that has no counterpart on the supply side."
+     },
+     {
+      "id": "o3",
+      "text": "Neither: the two definitions are symmetric",
+      "correct": false,
+      "feedback": "They are not. Read them side by side and one clause appears on only one side of the market."
+     },
+     {
+      "id": "o4",
+      "text": "Price, which the supply definition never names",
+      "correct": false,
+      "feedback": "Supply is defined at each price, exactly as demand is. Price is in both definitions."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Put the two definitions side by side and count the words that do work.",
+     "reveals": "orient"
+    },
+    {
+     "t": "One of them has two conditions on the buyer; the other has one condition on the seller.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The extra condition on the demand side is the one that makes demand effective.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Demand is willing AND able to purchase; supply is only willing to supply. There is no ability clause on the supply side.",
+    "steps": [
+     {
+      "t": "The reading defines demand as what consumers are willing and able to purchase at each price."
+     },
+     {
+      "t": "Ability to pay is what makes demand effective demand — someone who cannot pay has no effective demand."
+     },
+     {
+      "t": "Its supply definition is what a producer is willing to supply at each price, and stops there."
+     },
+     {
+      "t": "So the two definitions are deliberately not parallel, and the missing word is on the supply side."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 course reading"
+   }
+  },
+  {
+   "id": "m3.sq.n02",
+   "skill": "m3.sq",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The law of supply says a higher price leads to a higher quantity supplied. What has to hold for that statement to be true?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Buyers have rising incomes over the same period",
+      "correct": false,
+      "feedback": "That is a demand determinant, and letting it move is exactly what the law forbids while you use it."
+     },
+     {
+      "id": "o2",
+      "text": "Every other supply determinant is held constant",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Producers face no costs of production at all",
+      "correct": false,
+      "feedback": "Costs exist and matter. They are simply being held still while the price moves, which is a different claim."
+     },
+     {
+      "id": "o4",
+      "text": "The market already sits at its equilibrium price",
+      "correct": false,
+      "feedback": "The law describes the whole curve, at every price, including the prices where the market does not clear."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The law is a statement about two variables. Ask what happens to all the others.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The reading gives the assumption a Latin name and applies it to both laws.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Three options describe something changing. The assumption is that nothing else does.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "The law holds ceteris paribus: every other variable that affects supply is pinned while price moves.",
+    "steps": [
+     {
+      "t": "A curve relates two variables and only two: price and quantity supplied."
+     },
+     {
+      "t": "Everything else that could affect supply is assumed constant — the reading calls this ceteris paribus."
+     },
+     {
+      "t": "Without that assumption a price rise could coincide with a cost rise, and quantity supplied could fall."
+     },
+     {
+      "t": "So the law is a statement about price alone, holding the determinants still."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 course reading and supply screencasts"
+   }
+  },
+  {
+   "id": "m3.sq.n03",
+   "skill": "m3.sq",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "When the gasoline price rises, the reading says firms keep existing stations open longer hours and also build new refineries. Both of those are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "One movement and one shift, respectively",
+      "correct": false,
+      "feedback": "Tempting, because one response is bigger than the other. Size is not what separates a movement from a shift; the cause is."
+     },
+     {
+      "id": "o2",
+      "text": "Technology improving the production process",
+      "correct": false,
+      "feedback": "No new method of production appears here. Firms are doing more of what they already know how to do."
+     },
+     {
+      "id": "o3",
+      "text": "Quantity supplied rising, along one curve",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Supply shifting right, since capacity grew",
+      "correct": false,
+      "feedback": "A shift needs a determinant to change. The only thing that changed here is the price on the vertical axis."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Start with the usual question: which price moved?",
+     "reveals": "orient"
+    },
+    {
+     "t": "An own-price change produces a movement; a determinant change produces a shift.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Do not let the scale of the second response tempt you into calling it something else.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Both responses were caused by the good's own price, so both are quantity supplied rising on a single supply curve.",
+    "steps": [
+     {
+      "t": "Ask the diagnostic question first: whose price changed? Gasoline's own."
+     },
+     {
+      "t": "An own-price change is always a movement along the curve, never a shift of it."
+     },
+     {
+      "t": "That holds however large the response is — longer hours or a whole new refinery."
+     },
+     {
+      "t": "Both are read as a higher quantity supplied at the higher price, on one curve."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 course reading"
+   }
+  },
+  {
+   "id": "m3.sq.n04",
+   "skill": "m3.sq",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Pick a quantity on a supply curve and read straight up to the curve. The price you land on is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Most a buyer would pay for that quantity",
+      "correct": false,
+      "feedback": "That is the vertical read of the demand curve. This one is about the seller's side."
+     },
+     {
+      "id": "o2",
+      "text": "Equilibrium price of the market as a whole",
+      "correct": false,
+      "feedback": "Equilibrium needs both curves. A single point on supply says nothing about where they cross."
+     },
+     {
+      "id": "o3",
+      "text": "Profit the firm makes on that last unit",
+      "correct": false,
+      "feedback": "The price covers the cost of the unit as well as any margin, so it is bigger than the profit on it."
+     },
+     {
+      "id": "o4",
+      "text": "Least the firm will accept for that quantity",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "You are reading the curve in the unusual direction. Ask what the answer is a price for.",
+     "reveals": "orient"
+    },
+    {
+     "t": "One curve gives a maximum willing price, the other a minimum acceptable one.",
+     "reveals": "rule"
+    },
+    {
+     "t": "This is the supply curve, so the answer belongs to the seller.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Read vertically and a supply curve gives the minimum price a firm will accept to produce that quantity.",
+    "steps": [
+     {
+      "t": "A curve can be read across, at a fixed price, or up, at a fixed quantity."
+     },
+     {
+      "t": "The reading states the vertical version explicitly: supply shows the minimum price a firm will accept for a given output."
+     },
+     {
+      "t": "Anything less than that price and the quantity is not worth producing."
+     },
+     {
+      "t": "This is where producer surplus comes from later in the course."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 course reading"
+   }
+  },
+  {
+   "id": "m3.chain.n05",
+   "skill": "m3.chain",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The reading splits the price a firm sets for a unit into two parts. They are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Cost at the margin, plus the margin wanted",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Fixed cost, plus the variable cost of the unit",
+      "correct": false,
+      "feedback": "That decomposition adds up to cost. The price the firm sets has to cover cost and leave something over."
+     },
+     {
+      "id": "o3",
+      "text": "Total revenue, minus the total cost of output",
+      "correct": false,
+      "feedback": "Revenue minus cost is profit, which is one of the two parts rather than the price itself."
+     },
+     {
+      "id": "o4",
+      "text": "Market price, plus any per-unit tax charged",
+      "correct": false,
+      "feedback": "A tax changes the cost side. The question is what the price is built out of before any tax appears."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The question is what the price is made of, not what it earns.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A firm will not sell below cost, and will not sell at cost either.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two parts: one belongs to the accountant, one to the owner.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Price = the cost of producing the unit at the margin + the profit margin the firm wants.",
+    "steps": [
+     {
+      "t": "The reading asks why a firm picks the price it picks for a given quantity."
+     },
+     {
+      "t": "The first part is the cost of that unit: ingredients, equipment, rent, wages."
+     },
+     {
+      "t": "The second part is the profit margin, set by what is normal in that line of business."
+     },
+     {
+      "t": "Add them and you have the price — which is why a cost increase moves the curve by the size of the increase."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 course reading"
+   }
+  },
+  {
+   "id": "m3.chain.n06",
+   "skill": "m3.chain",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In her expectations flowchart every term carries the word \"expected\". Expected profit is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Whatever profit the market will end up allowing",
+      "correct": false,
+      "feedback": "The determinant is about what the firm expects now, which is what it acts on now."
+     },
+     {
+      "id": "o2",
+      "text": "Expected total revenue minus expected total cost",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Expected price times the quantity sold today",
+      "correct": false,
+      "feedback": "That is a revenue calculation, and it mixes a future price with a present quantity."
+     },
+     {
+      "id": "o4",
+      "text": "Today's profit, discounted to next year's value",
+      "correct": false,
+      "feedback": "No discounting appears in this course. The expected figures are simply what the firm thinks will happen."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The formula does not change. Only the status of the numbers in it does.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Profit is revenue less cost, in this module and every later one.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Put the word \"expected\" in front of each term in that formula and read the result.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Profit = TR - TC, with \"expected\" in front of every term, because none of those numbers exists yet.",
+    "steps": [
+     {
+      "t": "The chain is the usual one, run on figures that have not happened."
+     },
+     {
+      "t": "Expected total revenue is expected price times expected quantity."
+     },
+     {
+      "t": "Expected profit is that expected revenue less expected total cost."
+     },
+     {
+      "t": "Keeping the word in front of each term stops you treating next year's price as the price on the axis."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 supply screencasts"
+   }
+  },
+  {
+   "id": "m3.chain.n07",
+   "skill": "m3.chain",
+   "unit": "markets",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Four of her six supply determinants act on supply by way of cost. Which two do not?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Taxes, and the subsidies that mirror them",
+      "correct": false,
+      "feedback": "A tax adds to cost per unit and a subsidy subtracts from it. Both run through the cost box."
+     },
+     {
+      "id": "o2",
+      "text": "Expectations, and improved technology",
+      "correct": false,
+      "feedback": "Half right. Expectations do not run through cost, but technology is the clearest cost story of the six."
+     },
+     {
+      "id": "o3",
+      "text": "Number of producers, and expectations",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Technology, and the price of resources",
+      "correct": false,
+      "feedback": "Both are cost stories. Technology lowers cost per unit; resource prices are the cost of the inputs themselves."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The chain has a cost box and a revenue box. Check which box each determinant enters.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Profit is revenue minus cost, so a determinant can act through either side.",
+     "reveals": "rule"
+    },
+    {
+     "t": "One of the two answers has no second box at all — its flowchart is only two steps long.",
+     "reveals": "setup"
+    },
+    {
+     "t": "The other acts on what the firm thinks it will earn, not on what it pays.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Number of producers has no cost step at all, and expectations runs through expected revenue rather than cost.",
+    "steps": [
+     {
+      "t": "Write out the flowchart for each determinant and look at the second box."
+     },
+     {
+      "t": "Resource prices, technology, taxes and subsidies all change cost per unit, then profit."
+     },
+     {
+      "t": "Number of producers changes nothing about cost: there are simply more firms offering output at every price."
+     },
+     {
+      "t": "Expectations changes expected revenue, which changes expected profit — revenue side, not cost side."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 supply screencasts"
+   }
+  },
+  {
+   "id": "m3.det.n08",
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "She separates invention from innovation. An innovation is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Any invention, once the research is finished",
+      "correct": false,
+      "feedback": "Plenty of finished inventions are never adopted. Reaching the market is the step that matters here."
+     },
+     {
+      "id": "o2",
+      "text": "An invention that has been patented and filed",
+      "correct": false,
+      "feedback": "A patent protects an invention; it does not put it into production."
+     },
+     {
+      "id": "o3",
+      "text": "Design work done before a product is built",
+      "correct": false,
+      "feedback": "That is closer to invention. The distinction turns on whether firms actually use the thing."
+     },
+     {
+      "id": "o4",
+      "text": "Technology that actually reached the market",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Two words, two stages. One of them involves customers.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Firms adopt a technology when they expect it to pay, not when it is clever.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask which stage the supply curve can possibly respond to.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "An invention becomes an innovation when it is introduced into the marketplace — and it gets introduced because it promises to cut cost per unit.",
+    "steps": [
+     {
+      "t": "Not all invention becomes innovation: the two words name different stages."
+     },
+     {
+      "t": "An innovation is a technology that has actually been introduced into the marketplace."
+     },
+     {
+      "t": "What decides which inventions cross that line is the promise of profit."
+     },
+     {
+      "t": "That promise is a promise about per-unit cost, which is why the technology determinant is a cost determinant."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 supply screencasts"
+   }
+  },
+  {
+   "id": "m3.det.n09",
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A unit costs a firm $1.00 to make. Under a five-cent per-unit subsidy, the cost the firm bears is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$0.95, since the state pays part of the bill",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "$1.05, the same as a five-cent per-unit tax",
+      "correct": false,
+      "feedback": "That is the tax case. A subsidy is its mirror image, so it moves the figure the other way."
+     },
+     {
+      "id": "o3",
+      "text": "$1.00, because subsidies arrive after production",
+      "correct": false,
+      "feedback": "The payment attaches to each unit produced, so it changes what producing a unit costs the firm."
+     },
+     {
+      "id": "o4",
+      "text": "$0.05, which is all the firm now has to pay",
+      "correct": false,
+      "feedback": "The subsidy covers five cents of the dollar, not ninety-five of them."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Work on one single unit and one nickel.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A tax adds to per-unit cost; a subsidy is its mirror image.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Take five cents off a dollar rather than adding it on.",
+     "reveals": "arith"
+    }
+   ],
+   "solution": {
+    "summary": "A per-unit subsidy subtracts from cost per unit: $1.00 becomes $0.95, exactly as a five-cent tax would make it $1.05.",
+    "steps": [
+     {
+      "t": "Both a tax and a subsidy attach to each unit produced."
+     },
+     {
+      "t": "A tax is added to the cost of the unit: $1.00 plus five cents."
+     },
+     {
+      "t": "A subsidy is a payment towards the unit, so it comes off the cost the firm bears."
+     },
+     {
+      "t": "Lower cost per unit, higher profit per unit, supply shifts right."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 supply screencasts"
+   }
+  },
+  {
+   "id": "m3.det.n10",
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Why does she say a subsidy is granted, in theory?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Consumers cannot afford the product yet",
+      "correct": false,
+      "feedback": "Subsidies here work on the producer's cost of production, not on the buyer's budget."
+     },
+     {
+      "id": "o2",
+      "text": "Production is not profitable without it",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The government wants a share of the revenue",
+      "correct": false,
+      "feedback": "That describes a tax, which takes money out of the firm rather than putting it in."
+     },
+     {
+      "id": "o4",
+      "text": "Producers have asked for it most loudly",
+      "correct": false,
+      "feedback": "That is closer to her account of subsidies in practice, not to the theory of why they exist."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask what the payment is supposed to fix.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A subsidy lowers the cost per unit the firm bears.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Think about a product that is just short of being worth making.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "In theory a subsidy exists because the product is not worth producing at its unsubsidised cost — the payment is what brings it into existence.",
+    "steps": [
+     {
+      "t": "Her arithmetic: a unit costs $1.00 to make, and is only worth making at $0.95."
+     },
+     {
+      "t": "A five-cent subsidy closes that gap, so the product gets produced."
+     },
+     {
+      "t": "In practice, she notes, the largest subsidies go to oil and to large agricultural producers."
+     },
+     {
+      "t": "Some agricultural subsidies even pay firms for not producing, which is not the theory at all."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 supply screencasts"
+   }
+  },
+  {
+   "id": "m3.det.n11",
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The reading's summary figure of supply shifters has four items, and two of her six are missing from it. Which two?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Taxes, and the subsidies that mirror them",
+      "correct": false,
+      "feedback": "The figure has product taxes, grouped together with regulations. Nothing there is missing."
+     },
+     {
+      "id": "o2",
+      "text": "Expectations, and improved technology",
+      "correct": false,
+      "feedback": "Half right. Expectations really is absent, but technology is one of the figure's four."
+     },
+     {
+      "id": "o3",
+      "text": "Number of producers, and expectations",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Technology, and the price of inputs",
+      "correct": false,
+      "feedback": "Both are on the reading's figure by name — improved technology, and a fall in input prices."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Write both lists out and cross off the matches.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The reading groups taxes and regulations together, and adds weather.",
+     "reveals": "rule"
+    },
+    {
+     "t": "What is left over on her side is the answer.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "The reading's four are natural conditions, input prices, technology, and product taxes or regulations. Number of producers and expectations appear nowhere on it.",
+    "steps": [
+     {
+      "t": "Her six: resource prices, number of producers, technology, taxes, subsidies, expectations."
+     },
+     {
+      "t": "The reading's four: natural conditions, input prices, technology, product taxes and regulations."
+     },
+     {
+      "t": "Line them up and the reading adds natural conditions and folds regulation in with taxes."
+     },
+     {
+      "t": "Two of hers have no counterpart at all, so revise the union of the two lists rather than either one."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 course reading and supply screencasts"
+   }
+  },
+  {
+   "id": "m3.det.n12",
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "A drought hits the region that grows most of China's wheat. On her list of six, this determinant is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Technology, since the yield per acre falls",
+      "correct": false,
+      "feedback": "No production method changed. The weather did, which is a different item — and it is only on the reading's list."
+     },
+     {
+      "id": "o2",
+      "text": "Number of producers, as some farms fail",
+      "correct": false,
+      "feedback": "Farms failing would be a separate later event. The drought cuts what existing farms can supply."
+     },
+     {
+      "id": "o3",
+      "text": "Expectations, since the harvest looks worse",
+      "correct": false,
+      "feedback": "The harvest is not an expectation here; the drought has already happened."
+     },
+     {
+      "id": "o4",
+      "text": "Absent — the reading has it, she does not",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Run through her six and try to file the drought under one of them.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Her six: resource prices, number of producers, technology, taxes, subsidies, expectations.",
+     "reveals": "rule"
+    },
+    {
+     "t": "If nothing fits, ask whether the other source has an item she lacks.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Natural conditions is on the reading's list of four and on neither of her lists. Either way the supply of wheat shifts left.",
+    "steps": [
+     {
+      "t": "A drought raises the cost of producing a bushel and cuts what can be grown at all."
+     },
+     {
+      "t": "The reading names natural conditions as a shifter and uses this drought as its example."
+     },
+     {
+      "t": "Her canonical six has no weather item, so the scenario has no home on her list."
+     },
+     {
+      "t": "The direction is not in doubt: supply shifts left, whichever list you file it under."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 course reading and supply screencasts"
+   }
+  },
+  {
+   "id": "m3.det.n13",
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Which of these does the reading count as a subsidy?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Cutting a firm's taxes for doing something specific",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Paying a firm per unit, and nothing besides that",
+      "correct": false,
+      "feedback": "A per-unit payment is a subsidy, but the reading's definition is wider than that one form."
+     },
+     {
+      "id": "o3",
+      "text": "Any government spending inside the industry",
+      "correct": false,
+      "feedback": "Spending on its own is not a subsidy. The firm has to be doing something in return."
+     },
+     {
+      "id": "o4",
+      "text": "Setting a floor underneath the firm's revenue",
+      "correct": false,
+      "feedback": "A price floor works on price rather than on the cost of production, and comes later in the course."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask what the firm ends up with, not what the mechanism is called.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A subsidy is anything that lowers the firm's cost of production in return for an action.",
+     "reveals": "rule"
+    },
+    {
+     "t": "One option is a form of subsidy she does not mention but the reading does.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "The reading counts a direct payment or a reduction in the firm's taxes as a subsidy, provided the firm does something specified in return.",
+    "steps": [
+     {
+      "t": "She teaches the subsidy as a payment per unit produced."
+     },
+     {
+      "t": "The reading is broader: the government may pay the firm directly, or reduce its taxes."
+     },
+     {
+      "t": "Either way the condition is that the firm carries out some specified action."
+     },
+     {
+      "t": "Both forms reduce the cost of production, so both shift supply right."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 course reading"
+   }
+  },
+  {
+   "id": "m3.det.n14",
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "At $20,000 a car the original curve gives 18 million cars. Steel gets dearer and the figure at that same $20,000 becomes 16.5 million. This is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Rotation of supply about its intercept",
+      "correct": false,
+      "feedback": "The curve moves across rather than pivoting. Its slope is unchanged in the reading's example."
+     },
+     {
+      "id": "o2",
+      "text": "Decrease in supply, read at one price",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Movement along supply, price unchanged",
+      "correct": false,
+      "feedback": "A movement needs the car price to change, and it has deliberately been held at $20,000."
+     },
+     {
+      "id": "o4",
+      "text": "Increase in supply, since costs moved",
+      "correct": false,
+      "feedback": "Costs moved the right way for a shift and the wrong way for an increase. Dearer steel is a cost rise."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Two quantities are quoted at the same price. That is the whole question.",
+     "reveals": "orient"
+    },
+    {
+     "t": "An own-price change is a movement; anything else is a shift.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Compare the quantities on the horizontal axis rather than the heights on the vertical.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Same price, smaller quantity supplied, so the whole curve has moved left. That is a decrease in supply.",
+    "steps": [
+     {
+      "t": "Hold the price still at $20,000 and compare the two quantities: 18 million, then 16.5 million."
+     },
+     {
+      "t": "Less supplied at an unchanged price means the curve itself has moved."
+     },
+     {
+      "t": "Judge the direction on the quantity axis: a smaller quantity at the same price is a leftward shift."
+     },
+     {
+      "t": "Cheaper steel does the opposite in the same example, taking the figure to 19.8 million."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 course reading"
+   }
+  },
+  {
+   "id": "m3.det.n15",
+   "skill": "m3.det",
+   "unit": "markets",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "GM and Ford enter the EV market, so supply increases. A student adds that all the extra output will push EV prices down, so supply shifts right again. That addition is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Right, but only over the long run rather than now",
+      "correct": false,
+      "feedback": "The problem is not the timescale. A price change is a movement along the curve at any horizon."
+     },
+     {
+      "id": "o2",
+      "text": "Wrong: prices would rise rather than fall on entry",
+      "correct": false,
+      "feedback": "Entry does push price down. The error is what the student does with that price change, not the direction of it."
+     },
+     {
+      "id": "o3",
+      "text": "Wrong: a price change moves you along a curve",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Right: a lower price does bring out more supply",
+      "correct": false,
+      "feedback": "Wrong twice. A lower price brings out less, and a price change never shifts the curve in the first place."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Separate what the event did from what the student did with the result.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Determinants shift curves. Prices move you along them.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Check the direction of the student's second claim as well as its type.",
+     "reveals": "setup"
+    },
+    {
+     "t": "Ask what question was actually asked, and where the answer to it ends.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "A shift in one curve never shifts a curve — it produces a movement along one. The price consequence is the next event, not part of this answer.",
+    "steps": [
+     {
+      "t": "Entry is determinant 2, so supply shifts right. That part is correct."
+     },
+     {
+      "t": "The new equilibrium price is then lower, read off the demand curve."
+     },
+     {
+      "t": "But a price change is a movement along a curve, never a shift of one."
+     },
+     {
+      "t": "She stops her own answer here on purpose: the question asked what happens to supply."
+     },
+     {
+      "t": "The reading states the rule generally, and names this as a common mistake in using the model."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 course reading and supply screencasts"
+   }
+  },
+  {
+   "id": "m3.dir.n16",
+   "skill": "m3.dir",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The reading says a rise in production cost causes an \"upward\" shift of supply. In the course's vocabulary that shift is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Increase in supply, drawn as a shift right",
+      "correct": false,
+      "feedback": "The word \"upward\" invites exactly this answer, which is why the course bans it. Costs rose, so less is supplied."
+     },
+     {
+      "id": "o2",
+      "text": "Movement up along the unchanged curve",
+      "correct": false,
+      "feedback": "The reading is drawing a second curve. A movement needs the good's own price to change."
+     },
+     {
+      "id": "o3",
+      "text": "Rotation to a steeper slope, same intercept",
+      "correct": false,
+      "feedback": "The shift in the reading's own figure is parallel. Nothing about the slope changes."
+     },
+     {
+      "id": "o4",
+      "text": "Decrease in supply, drawn as a shift left",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The reading and the course are describing the same picture in different words.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Direction is judged on the quantity axis, never on the price axis.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Fix a price, and ask whether the new curve offers more or less at it.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "The reading's \"upward\" and the course's \"left\" describe the same shift. Use left, because upward means an increase on the demand curve and a decrease on this one.",
+    "steps": [
+     {
+      "t": "A cost increase lowers profit at every price, so less is supplied at every price."
+     },
+     {
+      "t": "Less at every price puts the new curve to the left of the old one."
+     },
+     {
+      "t": "It also puts it higher up the page, which is what the reading is describing."
+     },
+     {
+      "t": "The reading uses \"upward\" for a demand increase too, so the word cannot be graded. Right and left can."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 course reading and supply screencasts"
+   }
+  },
+  {
+   "id": "m3.dir.n17",
+   "skill": "m3.dir",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "For an upward or downward sloping curve, the only two shift words the course allows are:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Right and left, judged on quantity",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Up and down, judged on price",
+      "correct": false,
+      "feedback": "These are the words that fail: up is an increase for demand and a decrease for supply."
+     },
+     {
+      "id": "o3",
+      "text": "In and out, judged from the origin",
+      "correct": false,
+      "feedback": "Reserved for curves where in and out are unambiguous. A sloped curve is not one of them."
+     },
+     {
+      "id": "o4",
+      "text": "Steep and flat, judged by slope",
+      "correct": false,
+      "feedback": "Slope words describe a different change altogether, and a shift leaves the slope alone."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "One pair of words works for both curves. The others work for one and fail on the other.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Judge a shift by the quantity it offers at an unchanged price.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Test each pair against an increase in supply, which sits down and to the right.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Right and left, decided on the quantity axis. Up, down, in and out are all barred for a sloped curve.",
+    "steps": [
+     {
+      "t": "A shift has to be named in a way that cannot be misread."
+     },
+     {
+      "t": "On the price axis, a supply decrease looks higher and a demand increase looks higher too."
+     },
+     {
+      "t": "On the quantity axis the two cases separate cleanly: more is right, less is left."
+     },
+     {
+      "t": "So the vocabulary is fixed as right and left, and it is graded."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 supply screencasts"
+   }
+  },
+  {
+   "id": "m3.dir.n18",
+   "skill": "m3.dir",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A per-unit tax or subsidy shifts supply parallel to itself. \"Parallel\" tells you that the shift changed:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Neither, since a shift only moves the curve",
+      "correct": false,
+      "feedback": "Moving a curve is precisely a change of intercept. Something has to differ or there is no second curve."
+     },
+     {
+      "id": "o2",
+      "text": "The intercept, and left the slope alone",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The slope, and left the intercept alone",
+      "correct": false,
+      "feedback": "A slope change would fan the curve out or in. Parallel means the two curves stay the same distance apart."
+     },
+     {
+      "id": "o4",
+      "text": "Both slope and intercept, by equal steps",
+      "correct": false,
+      "feedback": "If the slope had changed the curves would not be parallel, which is the one word the question gives you."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The word parallel is a statement about slopes.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A per-unit amount is the same on every unit, so it displaces the whole curve equally.",
+     "reveals": "rule"
+    },
+    {
+     "t": "If the slope is fixed and the curve has moved, what is left to change?",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "A parallel shift means identical slopes and a new intercept — the whole curve moved without changing shape.",
+    "steps": [
+     {
+      "t": "Parallel lines have the same slope by definition."
+     },
+     {
+      "t": "So whatever changed, it was not the slope."
+     },
+     {
+      "t": "What differs between two parallel curves is where each one sits — the intercept."
+     },
+     {
+      "t": "That is what a per-unit tax or subsidy does: the same amount on every unit, so the same displacement everywhere."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 supply screencasts"
+   }
+  },
+  {
+   "id": "m3.dir.n19",
+   "skill": "m3.dir",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Her own argument for why a leftward shift has to be the decrease:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Leftward curves are always the steeper ones",
+      "correct": false,
+      "feedback": "A shift does not change the slope. Both curves in her diagrams have the same slope."
+     },
+     {
+      "id": "o2",
+      "text": "Sellers charge less once the curve moves left",
+      "correct": false,
+      "feedback": "Price is not what settles the direction. The quantity axis is."
+     },
+     {
+      "id": "o3",
+      "text": "Keep going left and quantity heads below zero",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "The curve sits higher up on the price axis",
+      "correct": false,
+      "feedback": "That is the appearance the rule exists to overrule, and it points the wrong way for supply."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Her argument is about the quantity axis, not the price axis.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Ask what a curve would be describing if you pushed it far enough in that direction.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Only one quadrant of the plane is ever used in these diagrams.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Left is the direction of less: keep sliding a curve left and the quantities it describes fall toward zero and past it, into a range these diagrams never draw.",
+    "steps": [
+     {
+      "t": "These graphs only ever use the north-east quadrant, where price and quantity are both positive."
+     },
+     {
+      "t": "Slide a curve leftward and the quantities it offers get smaller."
+     },
+     {
+      "t": "Keep going and they reach zero, then a negative range that is never drawn."
+     },
+     {
+      "t": "So left means less, however high the curve happens to look on the page."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 supply screencasts"
+   }
+  },
+  {
+   "id": "m3.conv.n20",
+   "skill": "m3.conv",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Her stated procedure when a shift question arrives is to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Read the whole question twice, then draw",
+      "correct": false,
+      "feedback": "She does it the other way round, so that labelling is never the thing that gets rushed at the end."
+     },
+     {
+      "id": "o2",
+      "text": "Sketch the shift first, and label afterwards",
+      "correct": false,
+      "feedback": "Labelling last is how it gets left off. Her order puts the labels down before the question is even read."
+     },
+     {
+      "id": "o3",
+      "text": "Write out the flowchart before any drawing",
+      "correct": false,
+      "feedback": "The flowchart is required, but it comes after the diagram is set up, not before."
+     },
+     {
+      "id": "o4",
+      "text": "Draw and label the axes and curve, then read it",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The order of operations is the point of the question.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The parts of the diagram that get marks are the same whatever the question turns out to be.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Which step can be done before you know what is being asked?",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Set the graph up first — both axes labelled, the curve named — and only then read what is being asked.",
+    "steps": [
+     {
+      "t": "She narrates the same sequence every time: graph first, question second."
+     },
+     {
+      "t": "The set-up takes a couple of seconds: label both axes, draw and name one curve."
+     },
+     {
+      "t": "Doing it before reading the question means the labels cannot be the casualty of time pressure."
+     },
+     {
+      "t": "Her test is blunt: an unlabelled diagram is not a graph, and she will not read it."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 supply screencasts"
+   }
+  },
+  {
+   "id": "m3.conv.n21",
+   "skill": "m3.conv",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "On a graph you hand in, the subscript in $P_1$ tells the reader:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Where you started, whatever its height",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "That this price is the lower of the two",
+      "correct": false,
+      "feedback": "The subscript carries no size information. A starting price can be the higher one on the axis."
+     },
+     {
+      "id": "o3",
+      "text": "That this price is the higher of the two",
+      "correct": false,
+      "feedback": "Also not what it means. Direction comes from the labels plus the curves, not from the numbering."
+     },
+     {
+      "id": "o4",
+      "text": "Which price the market will settle at",
+      "correct": false,
+      "feedback": "That is what the star in $P*$ is for. The digits mark the sequence of your own analysis."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask what a reader can reconstruct from the labels alone.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Curve and price labels exist so the direction of change is unambiguous without arrows.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Distinguish sequence from size. Only one of them is in the notation.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Subscripts mark the order of events — where you started and where you ended up — not which value is larger.",
+    "steps": [
+     {
+      "t": "A reader of your graph needs to know which curve and price came first."
+     },
+     {
+      "t": "That is the whole job of the digits: $P_1$ then $P_2$, $S_1$ then $S_2$."
+     },
+     {
+      "t": "Your starting price can sit anywhere on the axis, high or low or near the origin."
+     },
+     {
+      "t": "Because the labels carry the sequence, the diagram survives even if you forget the arrow."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 supply screencasts"
+   }
+  },
+  {
+   "id": "m3.conv.n22",
+   "skill": "m3.conv",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Price sits on the vertical axis, which the reading points out is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A rule that applies to demand curves alone",
+      "correct": false,
+      "feedback": "Both curves use the same two axes, which is exactly what lets them share one diagram."
+     },
+     {
+      "id": "o2",
+      "text": "Backwards from the mathematical convention",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "The convention in mathematics for a cause",
+      "correct": false,
+      "feedback": "Mathematics puts the independent variable on the horizontal axis, so this is the reverse of it."
+     },
+     {
+      "id": "o4",
+      "text": "Required, since price cannot be a number line",
+      "correct": false,
+      "feedback": "Price is an ordinary number line. Nothing about it forces the choice of axis."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask which variable is doing the causing here.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Recall where the independent variable goes on a graph in a mathematics class.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Compare that with where price actually sits on every diagram in this course.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Price causes the change in quantity, and mathematics would put the causing variable on the horizontal axis. Economics does the opposite.",
+    "steps": [
+     {
+      "t": "Price is the variable doing the causing; quantity responds to it."
+     },
+     {
+      "t": "In mathematics the causing — independent — variable goes on the horizontal axis."
+     },
+     {
+      "t": "Economics puts price on the vertical instead, and the reading flags the reversal rather than defending it."
+     },
+     {
+      "t": "Both curves follow the same convention, which is what lets demand and supply share a diagram."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 course reading"
+   }
+  },
+  {
+   "id": "m3.conv.n23",
+   "skill": "m3.conv",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "An answer that lists every true fact about a change, in no particular order:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Earns marks only if the graph is also correct",
+      "correct": false,
+      "feedback": "A correct graph does not rescue an unordered explanation, any more than the reverse."
+     },
+     {
+      "id": "o2",
+      "text": "Is preferred, since ordering is a matter of style",
+      "correct": false,
+      "feedback": "Order is the argument. Cause and effect run in one direction and the answer has to follow it."
+     },
+     {
+      "id": "o3",
+      "text": "Misses marks, since cause and effect is ordered",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Earns full marks, since the content is all there",
+      "correct": false,
+      "feedback": "The content is necessary and not sufficient. The sequence is part of what is being assessed."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask what the flowchart is supposed to demonstrate, beyond knowing the facts.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Cause and effect has a direction, so the chain has an order.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Check whether a reader could rebuild the reasoning from an unordered list.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "The flowchart is a sequence: determinant, then cost or revenue, then profit, then the incentive, then supply. A pile of true statements is not that.",
+    "steps": [
+     {
+      "t": "She asks for a cause-and-effect chain, not a set of observations."
+     },
+     {
+      "t": "Technology affects cost per unit; cost affects profit; profit is the incentive; the incentive moves supply."
+     },
+     {
+      "t": "Written in that order it is an argument, which is what she says the economics is."
+     },
+     {
+      "t": "Written in any order it is a list, and an unexplained answer is what she calls a gray area."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 3 supply screencasts"
+   }
+  },
+  {
+   "id": "m4.both.n24",
+   "skill": "m4.both",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Postal workers' pay rises while customers move to email, so both curves shift left. The reading concludes:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Price definitely rises, quantity is unclear",
+      "correct": false,
+      "feedback": "That is the pattern for shifts in opposite directions. These two both went left."
+     },
+     {
+      "id": "o2",
+      "text": "Both fall, since the curves moved together",
+      "correct": false,
+      "feedback": "Quantity does fall. Price is pushed up by the supply shift and down by the demand shift."
+     },
+     {
+      "id": "o3",
+      "text": "Neither can be read without the magnitudes",
+      "correct": false,
+      "feedback": "One of the two can. Both shifts push quantity the same way, so that result is settled."
+     },
+     {
+      "id": "o4",
+      "text": "Quantity definitely falls, price is unclear",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Take one shift at a time and write down what each does to price and to quantity.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The variable both shifts push the same way is determined; the other is ambiguous.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Both of these shifts are to the left. Check which variable that agrees on.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Both shifts push quantity down, so quantity definitely falls. They push price in opposite directions, so the price effect is ambiguous.",
+    "steps": [
+     {
+      "t": "Higher labour compensation is a production cost, so supply shifts left: quantity down, price up."
+     },
+     {
+      "t": "A change of tastes away from mail shifts demand left: quantity down, price down."
+     },
+     {
+      "t": "Both shifts push quantity down, so the quantity result is definite."
+     },
+     {
+      "t": "They push price in opposite directions, so the price result depends on which shift is larger."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 course reading"
+   }
+  },
+  {
+   "id": "m4.both.n25",
+   "skill": "m4.both",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "When both curves shift, the reading's general rule is that you can usually determine:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "One of price and quantity, but not both",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Both, provided the shifts are drawn to scale",
+      "correct": false,
+      "feedback": "Drawing one case to scale shows one possibility. It does not settle what the directions alone imply."
+     },
+     {
+      "id": "o3",
+      "text": "Neither, because the two shifts cancel out",
+      "correct": false,
+      "feedback": "They only cancel on one of the two variables, and even then only if the shifts are equal."
+     },
+     {
+      "id": "o4",
+      "text": "Price always, and quantity only sometimes",
+      "correct": false,
+      "feedback": "It depends on whether the shifts agree in direction, not on which variable it is."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask how much information two directions can possibly carry.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Each variable gets one push from each shift, and the pushes may agree or not.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Work an example of each kind and count how many results come out definite.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Typically one of the two is determined by the directions and the other is not. Which one depends on whether the shifts agree.",
+    "steps": [
+     {
+      "t": "Each shift pushes price one way and quantity one way."
+     },
+     {
+      "t": "Where the two shifts agree, that variable is determined."
+     },
+     {
+      "t": "Where they disagree, the outcome depends on the relative sizes, which the directions do not tell you."
+     },
+     {
+      "t": "Same-direction shifts pin down quantity; opposite-direction shifts pin down price."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 course reading"
+   }
+  },
+  {
+   "id": "m2.dq.n26",
+   "skill": "m2.dq",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Someone wants a good and has no way of paying for it. In the reading's terms they have:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Latent supply, which the market has not met yet",
+      "correct": false,
+      "feedback": "Supply is what producers offer. Nothing about this person is on the supply side of the market."
+     },
+     {
+      "id": "o2",
+      "text": "No effective demand, for want of ability to pay",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Demand, because wanting the good is what counts",
+      "correct": false,
+      "feedback": "Wanting is half the definition. The reading requires willing and able, which is what makes demand effective."
+     },
+     {
+      "id": "o4",
+      "text": "Inelastic demand, since no price would change it",
+      "correct": false,
+      "feedback": "Elasticity describes how a quantity responds to price. There is no quantity here to respond."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Recall both halves of the definition of demand.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Demand is willingness AND ability to pay, at each price.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Ask which half is missing, and what the reading calls demand that has both.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Demand requires willingness and ability to pay. Without the ability there is no effective demand.",
+    "steps": [
+     {
+      "t": "The reading defines demand as what consumers are willing and able to purchase at each price."
+     },
+     {
+      "t": "Wanting the good satisfies the first condition only."
+     },
+     {
+      "t": "Ability to pay is the second, and it is what the word effective points at."
+     },
+     {
+      "t": "The reading's own example is that a homeless person probably has no effective demand for shelter."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 2 course reading"
+   }
+  },
+  {
+   "id": "m4.def.n27",
+   "skill": "m4.def",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "What makes the equilibrium price the equilibrium?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Nothing pushes it either way once reached",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Sellers will accept no lower price than that",
+      "correct": false,
+      "feedback": "Sellers would accept less; below equilibrium the problem is that not enough of them will produce, not that they refuse the price."
+     },
+     {
+      "id": "o3",
+      "text": "Buyers and sellers have agreed to post it",
+      "correct": false,
+      "feedback": "Nobody negotiates it. It is the price the two sides' separate plans happen to agree at."
+     },
+     {
+      "id": "o4",
+      "text": "Averaging the prices on offer produces it",
+      "correct": false,
+      "feedback": "It is not an average of anything. It is the single price where the two quantities are equal."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask what is different about this price compared with every other one.",
+     "reveals": "orient"
+    },
+    {
+     "t": "At equilibrium, quantity demanded equals quantity supplied.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Think about what a gap between the two quantities does to price, and what no gap does.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Equilibrium is the stable price: the one with no tendency to change, because quantity demanded equals quantity supplied there.",
+    "steps": [
+     {
+      "t": "At any other price the two quantities differ, and that gap is a pressure on price."
+     },
+     {
+      "t": "At the equilibrium price the two quantities are equal, so there is no gap and no pressure."
+     },
+     {
+      "t": "The screencast defines it that way — the price that is stable, that will not tend to change."
+     },
+     {
+      "t": "It is where willingness to buy coincides with willingness to sell."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 equilibrium screencast"
+   }
+  },
+  {
+   "id": "m4.def.n28",
+   "skill": "m4.def",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "You are inventing your own demand and supply schedule to practise on. The numbers have to obey:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "A constant gap between QD and QS throughout",
+      "correct": false,
+      "feedback": "A constant gap would mean the two never meet, so the schedule would have no equilibrium in it."
+     },
+     {
+      "id": "o2",
+      "text": "Falling QD as price rises, rising QS as it rises",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Rising QD and rising QS as the price rises",
+      "correct": false,
+      "feedback": "That would break the law of demand. Buyers take less as price rises, not more."
+     },
+     {
+      "id": "o4",
+      "text": "Equal QD and QS at every price in the table",
+      "correct": false,
+      "feedback": "Then every price would be an equilibrium and the table could not show a shortage or a surplus."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Two rules constrain the table, one per side of the market.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The two laws are about direction, not about size.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Check each option against both laws before choosing.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Any numbers work as long as they obey the two laws: quantity demanded falls as price rises, quantity supplied rises with it.",
+    "steps": [
+     {
+      "t": "The screencast makes up its numbers on the spot and says what constrains them."
+     },
+     {
+      "t": "The law of demand fixes one direction: price up, quantity demanded down."
+     },
+     {
+      "t": "The law of supply fixes the other: price up, quantity supplied up."
+     },
+     {
+      "t": "Everything else — the units, the scale, where they cross — is free."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 equilibrium screencast"
+   }
+  },
+  {
+   "id": "m4.def.n29",
+   "skill": "m4.def",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "The screencast calls $P_1$ and $Q_1$ the equilibrium \"for this particular set of market conditions\". The qualifier is there because:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Markets reach equilibrium only in the long run",
+      "correct": false,
+      "feedback": "The screencast has the market stabilising at $P_1$ without waiting for any long run."
+     },
+     {
+      "id": "o2",
+      "text": "The equilibrium is set by whichever side has power",
+      "correct": false,
+      "feedback": "Neither side sets it. It is where the two sets of plans agree."
+     },
+     {
+      "id": "o3",
+      "text": "A determinant change gives the market a new equilibrium",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Equilibrium is only ever an approximate figure",
+      "correct": false,
+      "feedback": "It is exact for the conditions it belongs to. What changes is the conditions, not the precision."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask what would have to change for the answer to change.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Each curve is drawn with the determinants held constant.",
+     "reveals": "rule"
+    },
+    {
+     "t": "The qualifier is pointing forward to the rest of the module.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "One equilibrium belongs to one set of conditions. Move a determinant and the curve moves, so there is a new equilibrium.",
+    "steps": [
+     {
+      "t": "The curves are drawn holding every determinant constant."
+     },
+     {
+      "t": "A determinant change shifts a curve, which moves the crossing point."
+     },
+     {
+      "t": "So $P_1$ and $Q_1$ are attached to the conditions that produced those curves."
+     },
+     {
+      "t": "That is how sustained price changes happen: not by the market failing to settle, but by settling somewhere new."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 equilibrium screencast"
+   }
+  },
+  {
+   "id": "m4.dis.n30",
+   "skill": "m4.dis",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In the screencast's schedule, a price of $1 brings out 1 unit while buyers want 5. The shortage is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "$4, the gap between this price and equilibrium",
+      "correct": false,
+      "feedback": "A shortage is counted in units, never in dollars. The gap you want is horizontal, not vertical."
+     },
+     {
+      "id": "o2",
+      "text": "5 units, which is the amount buyers wanted",
+      "correct": false,
+      "feedback": "That is quantity demanded on its own. A shortage is what is missing, not what is wanted."
+     },
+     {
+      "id": "o3",
+      "text": "1 unit, which is all that was available",
+      "correct": false,
+      "feedback": "That is quantity supplied on its own. Subtract it from quantity demanded to size the gap."
+     },
+     {
+      "id": "o4",
+      "text": "4 units, the gap between the two quantities",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Two quantities are given at the same price. The answer is built from both.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A shortage is quantity demanded minus quantity supplied.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Subtract, and then check what unit the answer is in.",
+     "reveals": "arith"
+    }
+   ],
+   "solution": {
+    "summary": "Shortage = QD - QS = 5 - 1 = 4 units. It is a quantity, not a dollar amount.",
+    "steps": [
+     {
+      "t": "A shortage is the horizontal distance between the two curves at that price."
+     },
+     {
+      "t": "Quantity demanded is 5 units; quantity supplied is 1 unit."
+     },
+     {
+      "t": "The gap is 5 minus 1."
+     },
+     {
+      "t": "The unit of the answer is units of the good, because both numbers being subtracted are quantities."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 equilibrium screencast"
+   }
+  },
+  {
+   "id": "m4.dis.n31",
+   "skill": "m4.dis",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "In 2005, Phoenix developers ran lotteries to decide which buyers would be allowed to purchase. That is a symptom of:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Shortage: the price sat below equilibrium",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Surplus: the price sat above equilibrium",
+      "correct": false,
+      "feedback": "A surplus leaves sellers chasing buyers. Here the buyers were being rationed, which is the opposite problem."
+     },
+     {
+      "id": "o3",
+      "text": "Equilibrium, since homes cleared quickly",
+      "correct": false,
+      "feedback": "Clearing quickly is not the same as clearing. At equilibrium everyone willing to pay the price gets a home."
+     },
+     {
+      "id": "o4",
+      "text": "Rising supply, since builders built more",
+      "correct": false,
+      "feedback": "Builders responding is a later step. The lottery is evidence about the current price."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask which side of the market was being turned away.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A shortage is quantity demanded above quantity supplied, at a price below equilibrium.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Work out what a lottery is being used instead of.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "A lottery is rationing: more buyers want homes at that price than there are homes, which is a shortage and means the price is below equilibrium.",
+    "steps": [
+     {
+      "t": "At the going price, quantity demanded exceeded quantity supplied."
+     },
+     {
+      "t": "When the price is not doing the rationing, something else has to — a queue, a lottery, luck."
+     },
+     {
+      "t": "Homes selling within hours and sight unseen are the same signal."
+     },
+     {
+      "t": "That is excess demand, which puts upward pressure on price."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 equilibrium screencast"
+   }
+  },
+  {
+   "id": "m4.dis.n32",
+   "skill": "m4.dis",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "In 2008, Phoenix homes sat unsold for a year, remodelled and in pristine condition, and some were abandoned. The price was:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Irrelevant, since condition is what sells a home",
+      "correct": false,
+      "feedback": "The example exists to rule that out: upgraded homes still sat, which points at the price."
+     },
+     {
+      "id": "o2",
+      "text": "Above equilibrium, so a surplus had built up",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Below equilibrium, so a shortage had built up",
+      "correct": false,
+      "feedback": "A shortage empties the market fast. These homes could not find buyers at all."
+     },
+     {
+      "id": "o4",
+      "text": "At equilibrium, with buyers simply being fussy",
+      "correct": false,
+      "feedback": "Condition was not the obstacle — the screencast makes a point of the homes being pristine."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask which side of the market was stuck.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A surplus is quantity supplied above quantity demanded, at a price above equilibrium.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Note why the example specifies the homes were in good condition.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Unsold stock accumulating is excess supply. Quantity supplied exceeds quantity demanded, so the price is above equilibrium and under downward pressure.",
+    "steps": [
+     {
+      "t": "Sellers wanted to sell more at that price than buyers wanted to buy."
+     },
+     {
+      "t": "That is a surplus, and it means the price sits above equilibrium."
+     },
+     {
+      "t": "The screencast rules out quality as the cause by specifying remodelled, pristine homes."
+     },
+     {
+      "t": "The signal is that prices need to fall, which raises quantity demanded and cuts quantity supplied."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 equilibrium screencast"
+   }
+  },
+  {
+   "id": "m4.adj.n33",
+   "skill": "m4.adj",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Price is rising out of a shortage. What stops it rising?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Buyers refuse to pay more than a set amount",
+      "correct": false,
+      "feedback": "Buyers drop out gradually as price rises — that is the demand curve — rather than at one agreed limit."
+     },
+     {
+      "id": "o2",
+      "text": "Government steps in and caps the price there",
+      "correct": false,
+      "feedback": "No intervention is needed. The mechanism ends itself, which is the point of the example."
+     },
+     {
+      "id": "o3",
+      "text": "The shortage is gone, so the pressure is too",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Sellers decide they have raised it enough",
+      "correct": false,
+      "feedback": "Sellers would keep going while buyers are still competing. What stops them is running out of unmet demand."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask what was pushing the price up in the first place.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The pressure on price is the gap between quantity demanded and quantity supplied.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Follow the gap as the price rises and say when it runs out.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "The price rises until quantity supplied equals quantity demanded. With no gap left there is nothing pushing price, so it stops at equilibrium.",
+    "steps": [
+     {
+      "t": "A rising price raises quantity supplied and lowers quantity demanded."
+     },
+     {
+      "t": "Both movements shrink the gap between the two."
+     },
+     {
+      "t": "When the gap reaches zero the shortage is gone."
+     },
+     {
+      "t": "With no shortage there is no upward pressure, so the price stabilises at $P_1$."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 equilibrium screencast"
+   }
+  },
+  {
+   "id": "m4.adj.n34",
+   "skill": "m4.adj",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A surplus clears as the price falls. On the way down:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "QD falls and QS rises, widening the gap",
+      "correct": false,
+      "feedback": "That is what a price rise would do. Check the direction of each response against the falling price."
+     },
+     {
+      "id": "o2",
+      "text": "Both fall, since the market is shrinking",
+      "correct": false,
+      "feedback": "Buyers do not buy less when things get cheaper. One of the two rises."
+     },
+     {
+      "id": "o3",
+      "text": "Both rise, since a low price attracts all",
+      "correct": false,
+      "feedback": "Sellers do not offer more at a lower price. One of the two falls."
+     },
+     {
+      "id": "o4",
+      "text": "QD rises and QS falls, closing the gap",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Apply the two laws separately to a falling price.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Price and quantity demanded move in opposite directions; price and quantity supplied move together.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Then ask what those two movements do to the gap between them.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "A falling price moves both sides toward each other: quantity demanded rises along the demand curve, quantity supplied falls along the supply curve.",
+    "steps": [
+     {
+      "t": "The price is falling, and nothing has shifted — both changes are movements along fixed curves."
+     },
+     {
+      "t": "Law of demand: a lower price means a higher quantity demanded."
+     },
+     {
+      "t": "Law of supply: a lower price means a lower quantity supplied."
+     },
+     {
+      "t": "The surplus is quantity supplied minus quantity demanded, so both movements shrink it."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 equilibrium screencast"
+   }
+  },
+  {
+   "id": "m4.four.n35",
+   "skill": "m4.four",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Your written chain ends in \"so supply decreases\", but the curve on your sketch has moved right. She would tell you to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Follow the explanation: the chain sets the shift",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Follow the sketch: the diagram is the real answer",
+      "correct": false,
+      "feedback": "The diagram is the output of the reasoning, not the source of it. A picture cannot correct a chain."
+     },
+     {
+      "id": "o3",
+      "text": "Leave both, as long as the conclusion agrees",
+      "correct": false,
+      "feedback": "A conclusion that agrees with the wrong half is worse, not better. The two have to say the same thing."
+     },
+     {
+      "id": "o4",
+      "text": "Redraw both, since one of them must be a slip",
+      "correct": false,
+      "feedback": "Only one of them is authoritative, so there is no need to re-derive the chain from scratch."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "One of the two is the source of truth. Ask which one carries the reasoning.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The four steps put the determinant and the direction before the drawing.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Decide which artefact you would change to make the two agree.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Follow your explanation. The flowchart decides which way the curve goes, and the graph records that decision.",
+    "steps": [
+     {
+      "t": "Step 2 names the determinant and step 3 gets the direction from the written chain."
+     },
+     {
+      "t": "The chain here ends in a decrease, so the curve moves left."
+     },
+     {
+      "t": "A sketch that disagrees is the thing to fix."
+     },
+     {
+      "t": "She repeats the instruction as \"follow your explanation\" — draw what you argued."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 changes-in-supply screencast"
+   }
+  },
+  {
+   "id": "m4.four.n36",
+   "skill": "m4.four",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Do you have to memorise that a rightward shift of supply lowers price and raises quantity?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Yes: it is the one thing worth memorising here",
+      "correct": false,
+      "feedback": "She says the opposite — the determinant lists are the part that has to be memorised."
+     },
+     {
+      "id": "o2",
+      "text": "No: graph it, and the diagram gives the result",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "No: those four outcomes are never examinable",
+      "correct": false,
+      "feedback": "They are examined constantly. The point is that you can derive them rather than recall them."
+     },
+     {
+      "id": "o4",
+      "text": "Yes: a diagram cannot show which way price went",
+      "correct": false,
+      "feedback": "It shows exactly that, if the axes and both equilibria are labelled."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask which steps a diagram can do for you and which it cannot.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Steps 3 and 4 are geometry; step 2 is recall.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Trace the intersection along the fixed curve and see whether the answer appears.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "No. If you can graph it, the graph hands you the outcome. What does have to be memorised is the determinant lists.",
+    "steps": [
+     {
+      "t": "Shift the supply curve right against an unchanged demand curve."
+     },
+     {
+      "t": "The crossing point slides down along the demand curve."
+     },
+     {
+      "t": "Down along demand means a lower price and a higher quantity — read straight off the diagram."
+     },
+     {
+      "t": "Step 2 is the part a diagram cannot give you, which is why the determinants are the thing to learn."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 changes-in-supply screencast"
+   }
+  },
+  {
+   "id": "m4.four.n37",
+   "skill": "m4.four",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "A determinant has shifted demand from $D_1$ to $D_2$. What is $D_1$ doing on your finished diagram?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Describing the buyers who did not change",
+      "correct": false,
+      "feedback": "A shift is a statement about the market as a whole at every price, not a split between two groups of buyers."
+     },
+     {
+      "id": "o2",
+      "text": "Waiting to be crossed with $S_1$ for a second answer",
+      "correct": false,
+      "feedback": "That crossing is the old equilibrium. There is one answer, at the new curves."
+     },
+     {
+      "id": "o3",
+      "text": "Showing a reader where the analysis started",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Setting a floor the market cannot fall below",
+      "correct": false,
+      "feedback": "An old curve constrains nothing. It describes a market that no longer exists."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask which curves describe the market after the change.",
+     "reveals": "orient"
+    },
+    {
+     "t": "A shift replaces the curve; the market runs on the new one.",
+     "reveals": "rule"
+    },
+    {
+     "t": "If the old curve is not part of the market, ask who it is for.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "The market is now $D_2$ against $S_1$; $D_1$ technically no longer exists and stays on the page only to record where you began.",
+    "steps": [
+     {
+      "t": "A determinant change replaces the curve rather than adding to it."
+     },
+     {
+      "t": "After the shift the market is described by $D_2$ and $S_1$."
+     },
+     {
+      "t": "The old curve is kept because the reader needs to see the direction of the change."
+     },
+     {
+      "t": "That is also why both curves are labelled: the labels are what make the direction readable."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 changes-in-demand screencast"
+   }
+  },
+  {
+   "id": "m4.four.n38",
+   "skill": "m4.four",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Consumer income rises in the bicycle market. The middle of her chain reads:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Bike prices rise, so quantity demanded falls",
+      "correct": false,
+      "feedback": "Nothing has happened to the price of bikes yet. That comes out of the diagram at the end."
+     },
+     {
+      "id": "o2",
+      "text": "Bike supply rises, so more bikes are available",
+      "correct": false,
+      "feedback": "Income is a demand determinant. The supply curve does not move in this scenario."
+     },
+     {
+      "id": "o3",
+      "text": "Savings rise, so spending on bikes is delayed",
+      "correct": false,
+      "feedback": "For a normal good, higher income raises demand now rather than postponing it."
+     },
+     {
+      "id": "o4",
+      "text": "Purchasing power rises, so demand for bikes rises",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "The chain has a step between the event and the shift. Ask what it is.",
+     "reveals": "orient"
+    },
+    {
+     "t": "Name the determinant first, then say what it does to the buyer.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options move the wrong curve or the wrong variable. Rule those out first.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Income rises -> purchasing power rises -> demand for bikes rises -> $D_1$ shifts right.",
+    "steps": [
+     {
+      "t": "Step 2: income is a demand determinant, so the demand curve is the one that moves."
+     },
+     {
+      "t": "The middle step is what the extra income does: it raises purchasing power."
+     },
+     {
+      "t": "Higher purchasing power means more bikes bought at every price, so demand increases."
+     },
+     {
+      "t": "That is a rightward shift, and only then do $P*$ and $Q*$ change."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 changes-in-demand screencast"
+   }
+  },
+  {
+   "id": "m4.both.n39",
+   "skill": "m4.both",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Two changes happen at once. You shift demand right, and $D_2$ now crosses $S_1$. That crossing is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Not an equilibrium: one shift is still to come",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "The new equilibrium, ready to be read off",
+      "correct": false,
+      "feedback": "Only after every change is on the diagram. One shift in, the picture is half-built."
+     },
+     {
+      "id": "o3",
+      "text": "An intermediate equilibrium the market passes through",
+      "correct": false,
+      "feedback": "The market never sits there. Both changes are happening at the same time, not in sequence."
+     },
+     {
+      "id": "o4",
+      "text": "Where price settles if the two shifts are equal",
+      "correct": false,
+      "feedback": "Equal shifts are a drawing convention. They do not make a half-finished diagram into an answer."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask whether the diagram is finished.",
+     "reveals": "orient"
+    },
+    {
+     "t": "An equilibrium is where the curves that describe the market now cross.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Count how many of the two changes are on the page at that moment.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "With two simultaneous changes, the crossing after the first shift is not a stopping point. Run both shifts, then identify one new equilibrium.",
+    "steps": [
+     {
+      "t": "Both determinants change at once, so both curves move."
+     },
+     {
+      "t": "After one shift the diagram describes a market that never existed."
+     },
+     {
+      "t": "She says it explicitly: this is not an equilibrium and not a stopping point."
+     },
+     {
+      "t": "Shift the second curve, then read the crossing of $D_2$ and $S_2$."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 simultaneous-changes screencast"
+   }
+  },
+  {
+   "id": "m4.both.n40",
+   "skill": "m4.both",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Why does she draw the two shifts the same size?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Because unequal shifts would break the four-step method",
+      "correct": false,
+      "feedback": "The method handles any magnitudes. The convention is about what the finished picture shows."
+     },
+     {
+      "id": "o2",
+      "text": "So the offsetting variable comes out visibly unchanged",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Because real shifts are usually about equal in size",
+      "correct": false,
+      "feedback": "She says the opposite — in the real world one is usually bigger, which is why that variable is called ambiguous."
+     },
+     {
+      "id": "o4",
+      "text": "To make the new crossing point easier to find on paper",
+      "correct": false,
+      "feedback": "Finding the crossing is a labelling problem, and equal shifts do not help with it."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask what the equal-size drawing does to the variable the two shifts disagree about.",
+     "reveals": "orient"
+    },
+    {
+     "t": "One shift raises price, the other lowers it. Size decides which wins.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Make the two exactly equal and say what the net effect on that variable is.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Equal shifts make the two opposing pushes cancel exactly, so the undetermined variable appears unchanged and the determined one is obvious.",
+    "steps": [
+     {
+      "t": "One variable gets pushed the same way by both shifts; the other gets pushed both ways."
+     },
+     {
+      "t": "Drawing the shifts equal makes the two opposing pushes cancel."
+     },
+     {
+      "t": "So that variable comes out at its original level and reads as relatively constant."
+     },
+     {
+      "t": "It is a convention for legibility, not a claim that real shifts are equal."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 simultaneous-changes screencast"
+   }
+  },
+  {
+   "id": "m4.both.n41",
+   "skill": "m4.both",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Consumer income rises while state and local governments give tech firms tax breaks. In the laptop market:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Both rise, since both changes are favourable",
+      "correct": false,
+      "feedback": "Favourable to different sides. The supply increase pushes price down while the demand increase pushes it up."
+     },
+     {
+      "id": "o2",
+      "text": "Both are ambiguous without the exact magnitudes",
+      "correct": false,
+      "feedback": "Only one of them is. Both shifts push quantity the same way, so quantity is settled."
+     },
+     {
+      "id": "o3",
+      "text": "Quantity rises, and price is relatively constant",
+      "correct": true
+     },
+     {
+      "id": "o4",
+      "text": "Price rises, and quantity is relatively constant",
+      "correct": false,
+      "feedback": "That is the pattern for shifts in opposite directions. Both curves move right here."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Work each change separately before combining them.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The variable both shifts push the same way is the determined one.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Both curves move the same direction here. Check which variable that agrees on.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Income up shifts demand right; a tax cut lowers costs and shifts supply right. Both push quantity up, and they push price in opposite directions.",
+    "steps": [
+     {
+      "t": "Income is a demand determinant: purchasing power up, demand right."
+     },
+     {
+      "t": "Tax breaks cut the cost of production, so profit rises and supply shifts right."
+     },
+     {
+      "t": "Demand right raises quantity; supply right raises quantity — so quantity definitely rises."
+     },
+     {
+      "t": "Demand right raises price; supply right lowers it — so price is relatively constant, or ambiguous."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 simultaneous-changes screencast"
+   }
+  },
+  {
+   "id": "m4.both.n42",
+   "skill": "m4.both",
+   "unit": "markets",
+   "difficulty": 3,
+   "type": "choice",
+   "prompt": "Office rents fall for carmakers, and buyers expect car prices to drop next year. What comes out determined?",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Quantity falls; price is the ambiguous one",
+      "correct": false,
+      "feedback": "That would be the answer if both curves moved the same way. Here they move opposite ways."
+     },
+     {
+      "id": "o2",
+      "text": "Both fall, since each change is unfavourable",
+      "correct": false,
+      "feedback": "The rent cut is favourable to sellers and raises supply. Only the demand change is a decrease."
+     },
+     {
+      "id": "o3",
+      "text": "Neither, because the curves move opposite ways",
+      "correct": false,
+      "feedback": "Opposite directions settle one variable rather than none — they agree about price."
+     },
+     {
+      "id": "o4",
+      "text": "Price falls; quantity is the ambiguous one",
+      "correct": true
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Two determinants, one on each side. Work them separately.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The variable both shifts push the same way is determined; the other is not.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Check the direction of each shift before deciding which pattern applies.",
+     "reveals": "setup"
+    },
+    {
+     "t": "These two curves move opposite ways, which inverts the usual answer.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Lower rent is a cost of production, so supply shifts right. Buyers waiting shifts demand left. Both push price down; they disagree about quantity.",
+    "steps": [
+     {
+      "t": "Office rent is a cost of production: cost down, profit up, supply right."
+     },
+     {
+      "t": "Expecting a lower price later makes buyers wait, so demand today shifts left."
+     },
+     {
+      "t": "Supply right lowers price; demand left lowers price — both agree, so price definitely falls."
+     },
+     {
+      "t": "Supply right raises quantity; demand left lowers it — they disagree, so quantity is relatively constant."
+     },
+     {
+      "t": "Opposite-direction shifts always pin down price and leave quantity open."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 simultaneous-changes screencast"
+   }
+  },
+  {
+   "id": "m4.both.n43",
+   "skill": "m4.both",
+   "unit": "markets",
+   "difficulty": 2,
+   "type": "choice",
+   "prompt": "Your hand-drawn shifts came out slightly unequal, so the new crossing sits a little above the old price. Her instruction is to:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Thicken the dot and call the variable constant",
+      "correct": true
+     },
+     {
+      "id": "o2",
+      "text": "Report the small rise you have drawn as the result",
+      "correct": false,
+      "feedback": "That reads a drawing error as economics. The directions alone do not determine that variable."
+     },
+     {
+      "id": "o3",
+      "text": "Redraw the whole diagram until the shifts match",
+      "correct": false,
+      "feedback": "Not necessary, and it treats a legibility convention as an accuracy requirement."
+     },
+     {
+      "id": "o4",
+      "text": "Move one curve until the crossing point lines up",
+      "correct": false,
+      "feedback": "Adjusting a curve to produce the answer you want is fitting the diagram to the conclusion."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Ask whether the small difference came from the economics or from the drawing.",
+     "reveals": "orient"
+    },
+    {
+     "t": "When two shifts disagree about a variable, the directions alone cannot settle it.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Choose the response that neither invents a result nor wastes the diagram.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "A small drawing inequality is not a result. Thicken the intersection and report the variable as relatively constant.",
+    "steps": [
+     {
+      "t": "Equal shifts are a convention for making the answer legible by hand."
+     },
+     {
+      "t": "Drawn by hand, they will rarely be exactly equal."
+     },
+     {
+      "t": "The small gap that produces is an artefact of your pen, not a finding about the market."
+     },
+     {
+      "t": "So mark the crossing generously and report that variable as relatively constant."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 simultaneous-changes screencast"
+   }
+  },
+  {
+   "id": "m4.both.n44",
+   "skill": "m4.both",
+   "unit": "markets",
+   "difficulty": 1,
+   "type": "choice",
+   "prompt": "Both curves shift right by the same amount. The right thing to say about equilibrium price is that it is:",
+   "payload": {
+    "options": [
+     {
+      "id": "o1",
+      "text": "Impossible to show on one diagram",
+      "correct": false,
+      "feedback": "One diagram holds both shifts. It is the direction of the price change that is unsettled."
+     },
+     {
+      "id": "o2",
+      "text": "Relatively constant, or ambiguous",
+      "correct": true
+     },
+     {
+      "id": "o3",
+      "text": "Certain to rise, because demand rose",
+      "correct": false,
+      "feedback": "Only half the story. The supply increase is pushing price the other way at the same time."
+     },
+     {
+      "id": "o4",
+      "text": "Certain to fall, because supply rose",
+      "correct": false,
+      "feedback": "Also half the story. The demand increase is pushing price up at the same time."
+     }
+    ],
+    "shuffle": true
+   },
+   "hints": [
+    {
+     "t": "Two pushes, opposite ways. Ask what the answer can honestly be.",
+     "reveals": "orient"
+    },
+    {
+     "t": "The variable the two shifts disagree about is not determined by the directions.",
+     "reveals": "rule"
+    },
+    {
+     "t": "Two options commit to a direction; pick from the two that do not.",
+     "reveals": "method"
+    }
+   ],
+   "solution": {
+    "summary": "Her wording for the variable the two shifts disagree about is \"relatively constant\", with \"ambiguous\" as the alternative.",
+    "steps": [
+     {
+      "t": "Demand right pushes price up; supply right pushes price down."
+     },
+     {
+      "t": "Drawn with equal shifts, the two cancel and price returns to where it started."
+     },
+     {
+      "t": "In the real world one shift is usually larger, so the direction is not guaranteed."
+     },
+     {
+      "t": "Say relatively constant, or ambiguous, and never pick a direction."
+     }
+    ]
+   },
+   "provenance": {
+    "level": "source",
+    "notesRef": "Module 4 simultaneous-changes screencast"
    }
   }
  ]

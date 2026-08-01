@@ -113,6 +113,14 @@ test('starred equilibrium values render', () => {
   assert.equal(text('$P*$ and $Q*$'), 'P∗ and Q∗');
 });
 
+test('a starred value can also carry a subscript, written either way round', () => {
+  // The course writes the starting equilibrium as both "P star one" and "P1 star". Accepting
+  // only one order rendered the other's underscore literally, and the page still drew.
+  assert.equal(text('$P*_1$'), 'P∗1');
+  assert.equal(text('$P_1*$'), 'P∗1');
+  assert.equal(text('$Q*_2 -> Q*_1$'), 'Q∗2 → Q∗1');
+});
+
 test('fractions stack', () => {
   const out = render('$MC = frac(Delta TC, Delta Q)$');
   assert.ok(classesIn(out).some((c) => c.includes('emk-frac')));

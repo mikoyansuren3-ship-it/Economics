@@ -1,8 +1,8 @@
 /**
  * Shift versus movement.
  *
- * The chapter calls this the number-one mistake students make, and the course tests it in
- * every module that follows. The rule is one sentence — a change in the good's own price
+ * The chapter names this as a common mistake in applying the whole model, and the course
+ * tests it in every module that follows. The rule is one sentence — a change in the good's own price
  * moves you along the curve, a change in anything else moves the whole curve — and students
  * still get it wrong, because reading the sentence never makes you *watch* the difference.
  *
